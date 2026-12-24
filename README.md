@@ -1,6 +1,6 @@
 # InvoiceMatch
 
-InvoiceMatch checks German supplier invoices against purchase orders. It reads PDFs and e-invoices (ZUGFeRD, XRechnung), checks the fields § 14 UStG asks for, and compares every line with what was ordered and received. Clean invoices are booked into a DATEV file. The rest wait on a review screen until someone decides. This is a portfolio project.
+InvoiceMatch checks German supplier invoices against purchase orders. It reads PDFs and e-invoices (ZUGFeRD, XRechnung), checks the fields § 14 UStG asks for, and compares every line with what was ordered and received. Clean invoices are booked into a DATEV file. The rest are sent to a review screen for a human decision. This is a portfolio project.
 
 > **What is real and what is not:** all companies, people and invoices are made up. The 140 PDF invoices were processed using the real Azure Document Intelligence service. The resulting responses are saved in the repository so the demo and tests can run without credentials. The purchase orders in the results are **local files in SAP OData format, not live SAP orders**; a separate client for the SAP sandbox exists and is described below.
 
