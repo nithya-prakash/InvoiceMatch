@@ -1,0 +1,89 @@
+{
+ "file": "0019.pdf",
+ "channel": "digital",
+ "layout": "twopage",
+ "fields": {
+  "supplier_name": "Beispiel Elektrotechnik GmbH",
+  "supplier_address": "Beispielweg 4, 00322 Beispielstadt",
+  "vat_id": "DE999001029",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "EL-2026-12444",
+  "invoice_date": "2026-11-18",
+  "delivery_date": "2026-11-17",
+  "po_number": "4500004885",
+  "lines": [
+   {
+    "material": "EL-520",
+    "description": "Netzteil, Größe M",
+    "quantity": "9",
+    "unit_price": "125.30"
+   },
+   {
+    "material": "EL-210",
+    "description": "Sicherungsautomat, Größe S",
+    "quantity": "11",
+    "unit_price": "11.20"
+   },
+   {
+    "material": "EL-310",
+    "description": "Steuerleitung, Größe S",
+    "quantity": "14",
+    "unit_price": "64.90"
+   },
+   {
+    "material": "EL-540",
+    "description": "Netzteil, Größe XL",
+    "quantity": "1",
+    "unit_price": "232.70"
+   },
+   {
+    "material": "EL-410",
+    "description": "Kabelbinder, Größe S",
+    "quantity": "338",
+    "unit_price": "0.08"
+   },
+   {
+    "material": "EL-110",
+    "description": "Schütz, Größe S",
+    "quantity": "1",
+    "unit_price": "38.75"
+   },
+   {
+    "material": "EL-130",
+    "description": "Schütz, Größe L",
+    "quantity": "3",
+    "unit_price": "73.63"
+   },
+   {
+    "material": "EL-230",
+    "description": "Sicherungsautomat, Größe L",
+    "quantity": "1",
+    "unit_price": "21.28"
+   },
+   {
+    "material": "EL-120",
+    "description": "Schütz, Größe M",
+    "quantity": "1",
+    "unit_price": "54.25"
+   },
+   {
+    "material": "EL-320",
+    "description": "Steuerleitung, Größe M",
+    "quantity": "1",
+    "unit_price": "90.86"
+   }
+  ],
+  "net": "2845.27",
+  "vat_rate": "19",
+  "vat_amount": "540.60",
+  "gross": "3385.87",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

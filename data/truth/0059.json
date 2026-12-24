@@ -1,0 +1,41 @@
+{
+ "file": "0059.pdf",
+ "channel": "digital",
+ "layout": "classic",
+ "fields": {
+  "supplier_name": "Muster Metallbau GmbH",
+  "supplier_address": "Musterstraße 12, 00211 Musterhausen",
+  "vat_id": "DE999001011",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "MB-2026-46495",
+  "invoice_date": "2026-10-23",
+  "delivery_date": "2026-10-19",
+  "po_number": "4500004848",
+  "lines": [
+   {
+    "material": "MB-310",
+    "description": "Vierkantrohr, Größe S",
+    "quantity": "1",
+    "unit_price": "33.15"
+   },
+   {
+    "material": "MB-540",
+    "description": "Gewindestange, Größe XL",
+    "quantity": "8",
+    "unit_price": "16.77"
+   }
+  ],
+  "net": "167.31",
+  "vat_rate": "19",
+  "vat_amount": "31.79",
+  "gross": "199.10",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

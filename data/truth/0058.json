@@ -1,0 +1,47 @@
+{
+ "file": "0058.pdf",
+ "channel": "digital",
+ "layout": "modern",
+ "fields": {
+  "supplier_name": "Fantasia Reinigungsbedarf GmbH",
+  "supplier_address": "Fantasiaring 16, 00988 Fantasiental",
+  "vat_id": "DE999001086",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "RB-2026-82050",
+  "invoice_date": "2026-09-11",
+  "delivery_date": "2026-09-05",
+  "po_number": "4500003257",
+  "lines": [
+   {
+    "material": "RB-220",
+    "description": "Putztuchrolle, Größe M",
+    "quantity": "18",
+    "unit_price": "30.94"
+   },
+   {
+    "material": "RB-120",
+    "description": "Industriereiniger, Größe M",
+    "quantity": "4",
+    "unit_price": "47.88"
+   },
+   {
+    "material": "RB-230",
+    "description": "Putztuchrolle, Größe L",
+    "quantity": "16",
+    "unit_price": "41.99"
+   }
+  ],
+  "net": "1420.28",
+  "vat_rate": "19",
+  "vat_amount": "269.85",
+  "gross": "1690.13",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

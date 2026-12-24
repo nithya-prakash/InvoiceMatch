@@ -1,0 +1,53 @@
+{
+ "file": "0123.pdf",
+ "channel": "zugferd",
+ "layout": "dense",
+ "fields": {
+  "supplier_name": "Probe Bürobedarf GmbH",
+  "supplier_address": "Probeplatz 3, 00544 Probstadt",
+  "vat_id": "DE999001045",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "BB-2026-21085",
+  "invoice_date": "2026-11-19",
+  "delivery_date": "2026-11-18",
+  "po_number": "4500003775",
+  "lines": [
+   {
+    "material": "BB-440",
+    "description": "Kugelschreiber, Größe XL",
+    "quantity": "200",
+    "unit_price": "1.27"
+   },
+   {
+    "material": "BB-220",
+    "description": "Tonerkartusche, Größe M",
+    "quantity": "12",
+    "unit_price": "109.76"
+   },
+   {
+    "material": "BB-420",
+    "description": "Kugelschreiber, Größe M",
+    "quantity": "50",
+    "unit_price": "0.69"
+   },
+   {
+    "material": "BB-510",
+    "description": "Whiteboard, Größe S",
+    "quantity": "18",
+    "unit_price": "112.00"
+   }
+  ],
+  "net": "3621.62",
+  "vat_rate": "19",
+  "vat_amount": "688.11",
+  "gross": "4309.73",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "file": "0015.pdf",
+ "channel": "digital",
+ "layout": "classic",
+ "fields": {
+  "supplier_name": "Muster Metallbau GmbH",
+  "supplier_address": "Musterstraße 12, 00211 Musterhausen",
+  "vat_id": "DE999001011",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "MB-2026-39219",
+  "invoice_date": "2026-09-06",
+  "delivery_date": "2026-09-02",
+  "po_number": "4500001333",
+  "lines": [
+   {
+    "material": "MB-310",
+    "description": "Vierkantrohr, Größe S",
+    "quantity": "20",
+    "unit_price": "33.15"
+   },
+   {
+    "material": "MB-340",
+    "description": "Vierkantrohr, Größe XL",
+    "quantity": "20",
+    "unit_price": "86.19"
+   },
+   {
+    "material": "MB-210",
+    "description": "Lochblech, Größe S",
+    "quantity": "16",
+    "unit_price": "27.90"
+   },
+   {
+    "material": "MB-110",
+    "description": "Stahlwinkel, Größe S",
+    "quantity": "6",
+    "unit_price": "48.30"
+   },
+   {
+    "material": "MB-330",
+    "description": "Vierkantrohr, Größe L",
+    "quantity": "18",
+    "unit_price": "62.99"
+   }
+  ],
+  "net": "4256.82",
+  "vat_rate": "19",
+  "vat_amount": "808.80",
+  "gross": "5065.62",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

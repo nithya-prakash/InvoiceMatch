@@ -1,0 +1,35 @@
+{
+ "file": "0187.pdf",
+ "channel": "scan",
+ "layout": "dense",
+ "fields": {
+  "supplier_name": "Probe Bürobedarf GmbH",
+  "supplier_address": "Probeplatz 3, 00544 Probstadt",
+  "vat_id": "DE999001045",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "BB-2026-14461",
+  "invoice_date": "2026-11-07",
+  "delivery_date": "2026-11-02",
+  "po_number": "4500003109",
+  "lines": [
+   {
+    "material": "BB-140",
+    "description": "Kopierpapier, Größe XL",
+    "quantity": "14",
+    "unit_price": "64.87"
+   }
+  ],
+  "net": "908.18",
+  "vat_rate": "19",
+  "vat_amount": "172.55",
+  "gross": "1080.73",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

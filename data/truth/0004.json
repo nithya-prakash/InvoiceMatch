@@ -1,0 +1,65 @@
+{
+ "file": "0004.pdf",
+ "channel": "scan",
+ "layout": "classic",
+ "fields": {
+  "supplier_name": "Muster Metallbau GmbH",
+  "supplier_address": "Musterstraße 12, 00211 Musterhausen",
+  "vat_id": "DE999001011",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "MB-2026-45478",
+  "invoice_date": "2026-10-20",
+  "delivery_date": "2026-10-14",
+  "po_number": "4500002665",
+  "lines": [
+   {
+    "material": "MB-140",
+    "description": "Stahlwinkel, Größe XL",
+    "quantity": "14",
+    "unit_price": "125.58"
+   },
+   {
+    "material": "MB-230",
+    "description": "Lochblech, Größe L",
+    "quantity": "18",
+    "unit_price": "53.01"
+   },
+   {
+    "material": "MB-110",
+    "description": "Stahlwinkel, Größe S",
+    "quantity": "18",
+    "unit_price": "48.30"
+   },
+   {
+    "material": "MB-430",
+    "description": "Unterlegscheibe, Größe L",
+    "quantity": "150",
+    "unit_price": "0.23"
+   },
+   {
+    "material": "MB-240",
+    "description": "Lochblech, Größe XL",
+    "quantity": "18",
+    "unit_price": "72.54"
+   },
+   {
+    "material": "MB-540",
+    "description": "Gewindestange, Größe XL",
+    "quantity": "8",
+    "unit_price": "16.77"
+   }
+  ],
+  "net": "5056.08",
+  "vat_rate": "19",
+  "vat_amount": "960.66",
+  "gross": "6016.74",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

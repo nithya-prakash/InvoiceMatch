@@ -1,0 +1,71 @@
+{
+ "file": "0125.pdf",
+ "channel": "scan",
+ "layout": "classic",
+ "fields": {
+  "supplier_name": "Exempel Fachbuch GmbH",
+  "supplier_address": "Exempelstraße 9, 00766 Exempelburg",
+  "vat_id": "DE999001060",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "FB-2026-29058",
+  "invoice_date": "2026-10-06",
+  "delivery_date": "2026-09-30",
+  "po_number": "4500006553",
+  "lines": [
+   {
+    "material": "FB-410",
+    "description": "Lernheft CNC, Größe S",
+    "quantity": "12",
+    "unit_price": "12.40"
+   },
+   {
+    "material": "FB-440",
+    "description": "Lernheft CNC, Größe XL",
+    "quantity": "14",
+    "unit_price": "32.24"
+   },
+   {
+    "material": "FB-120",
+    "description": "Tabellenbuch Metall, Größe M",
+    "quantity": "16",
+    "unit_price": "41.72"
+   },
+   {
+    "material": "FB-310",
+    "description": "Normensammlung, Größe S",
+    "quantity": "18",
+    "unit_price": "98.00"
+   },
+   {
+    "material": "FB-110",
+    "description": "Tabellenbuch Metall, Größe S",
+    "quantity": "4",
+    "unit_price": "29.80"
+   },
+   {
+    "material": "FB-240",
+    "description": "Fachkunde Mechatronik, Größe XL",
+    "quantity": "16",
+    "unit_price": "120.90"
+   }
+  ],
+  "net": "5085.28",
+  "vat_rate": "7",
+  "vat_amount": "355.97",
+  "gross": "5441.25",
+  "exemption_note": null
+ },
+ "planted_error": {
+  "type": "po_typo",
+  "variant": "wrong_digit",
+  "duplicate_of": null
+ },
+ "expected": {
+  "decision": "review",
+  "codes": [
+   "NO_PO"
+  ]
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "file": "0014.pdf",
+ "channel": "digital",
+ "layout": "twopage",
+ "fields": {
+  "supplier_name": "Musterplast Kunststofftechnik AG",
+  "supplier_address": "Kunstweg 30, 00199 Mustertal",
+  "vat_id": "DE999001094",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "KT-2026-76672",
+  "invoice_date": "2026-11-29",
+  "delivery_date": "2026-11-26",
+  "po_number": "4500003627",
+  "lines": [
+   {
+    "material": "KT-410",
+    "description": "Führungsschiene, Größe S",
+    "quantity": "8",
+    "unit_price": "52.10"
+   },
+   {
+    "material": "KT-240",
+    "description": "Dichtring, Größe XL",
+    "quantity": "500",
+    "unit_price": "0.70"
+   },
+   {
+    "material": "KT-330",
+    "description": "Abdeckhaube, Größe L",
+    "quantity": "18",
+    "unit_price": "69.16"
+   },
+   {
+    "material": "KT-220",
+    "description": "Dichtring, Größe M",
+    "quantity": "250",
+    "unit_price": "0.38"
+   },
+   {
+    "material": "KT-140",
+    "description": "Spritzgussgehäuse, Größe XL",
+    "quantity": "18",
+    "unit_price": "66.56"
+   },
+   {
+    "material": "KT-440",
+    "description": "Führungsschiene, Größe XL",
+    "quantity": "18",
+    "unit_price": "135.46"
+   },
+   {
+    "material": "KT-230",
+    "description": "Dichtring, Größe L",
+    "quantity": "350",
+    "unit_price": "0.51"
+   },
+   {
+    "material": "KT-130",
+    "description": "Spritzgussgehäuse, Größe L",
+    "quantity": "10",
+    "unit_price": "48.64"
+   },
+   {
+    "material": "KT-320",
+    "description": "Abdeckhaube, Größe M",
+    "quantity": "12",
+    "unit_price": "50.96"
+   },
+   {
+    "material": "KT-510",
+    "description": "Griffschale, Größe S",
+    "quantity": "400",
+    "unit_price": "4.85"
+   },
+   {
+    "material": "KT-310",
+    "description": "Abdeckhaube, Größe S",
+    "quantity": "8",
+    "unit_price": "36.40"
+   },
+   {
+    "material": "KT-420",
+    "description": "Führungsschiene, Größe M",
+    "quantity": "6",
+    "unit_price": "72.94"
+   }
+  ],
+  "net": "9688.30",
+  "vat_rate": "19",
+  "vat_amount": "1840.78",
+  "gross": "11529.08",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

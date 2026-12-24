@@ -1,0 +1,71 @@
+{
+ "file": "0172.pdf",
+ "channel": "scan",
+ "layout": "dense",
+ "fields": {
+  "supplier_name": "Platzhalter Lebensmittel GmbH",
+  "supplier_address": "Platzhalterweg 5, 00877 Platzhalten",
+  "vat_id": "DE999001078",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "LM-2026-11471",
+  "invoice_date": "2026-12-10",
+  "delivery_date": "2026-12-07",
+  "po_number": "4500002887",
+  "lines": [
+   {
+    "material": "LM-430",
+    "description": "Vollmilch Karton, Größe L",
+    "quantity": "8",
+    "unit_price": "25.08"
+   },
+   {
+    "material": "LM-520",
+    "description": "Nussmischung, Größe M",
+    "quantity": "4",
+    "unit_price": "37.45"
+   },
+   {
+    "material": "LM-440",
+    "description": "Vollmilch Karton, Größe XL",
+    "quantity": "4",
+    "unit_price": "34.32"
+   },
+   {
+    "material": "LM-130",
+    "description": "Kaffeebohnen, Größe L",
+    "quantity": "12",
+    "unit_price": "45.41"
+   },
+   {
+    "material": "LM-230",
+    "description": "Teebeutel Karton, Größe L",
+    "quantity": "20",
+    "unit_price": "40.76"
+   },
+   {
+    "material": "LM-340",
+    "description": "Haferkekse, Größe XL",
+    "quantity": "6",
+    "unit_price": "8.06"
+   }
+  ],
+  "net": "1896.20",
+  "vat_rate": "7",
+  "vat_amount": "132.73",
+  "gross": "2028.93",
+  "exemption_note": null
+ },
+ "planted_error": {
+  "type": "duplicate",
+  "variant": "same_amount",
+  "duplicate_of": "0164.pdf"
+ },
+ "expected": {
+  "decision": "review",
+  "codes": [
+   "DUPLICATE"
+  ]
+ }
+}

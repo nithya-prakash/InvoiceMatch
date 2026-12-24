@@ -1,0 +1,41 @@
+{
+ "file": "0030.pdf",
+ "channel": "zugferd",
+ "layout": "classic",
+ "fields": {
+  "supplier_name": "Muster Metallbau GmbH",
+  "supplier_address": "Musterstraße 12, 00211 Musterhausen",
+  "vat_id": "DE999001011",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "MB-2026-28804",
+  "invoice_date": "2026-10-04",
+  "delivery_date": "2026-09-29",
+  "po_number": "4500002332",
+  "lines": [
+   {
+    "material": "MB-520",
+    "description": "Gewindestange, Größe M",
+    "quantity": "8",
+    "unit_price": "9.03"
+   },
+   {
+    "material": "MB-310",
+    "description": "Vierkantrohr, Größe S",
+    "quantity": "12",
+    "unit_price": "33.15"
+   }
+  ],
+  "net": "470.04",
+  "vat_rate": "19",
+  "vat_amount": "89.31",
+  "gross": "559.35",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

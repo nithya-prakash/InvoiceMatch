@@ -1,0 +1,41 @@
+{
+ "file": "0111.pdf",
+ "channel": "digital",
+ "layout": "classic",
+ "fields": {
+  "supplier_name": "Muster Metallbau GmbH",
+  "supplier_address": "Musterstraße 12, 00211 Musterhausen",
+  "vat_id": "DE999001011",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "MB-2026-88064",
+  "invoice_date": "2026-10-20",
+  "delivery_date": "2026-10-16",
+  "po_number": "4500007253",
+  "lines": [
+   {
+    "material": "MB-140",
+    "description": "Stahlwinkel, Größe XL",
+    "quantity": "14",
+    "unit_price": "125.58"
+   }
+  ],
+  "net": "1758.12",
+  "vat_rate": "19",
+  "vat_amount": "334.04",
+  "gross": "2101.16",
+  "exemption_note": null
+ },
+ "planted_error": {
+  "type": "total",
+  "variant": "gross",
+  "duplicate_of": null
+ },
+ "expected": {
+  "decision": "review",
+  "codes": [
+   "TOTAL_MISMATCH"
+  ]
+ }
+}

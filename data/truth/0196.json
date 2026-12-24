@@ -1,0 +1,41 @@
+{
+ "file": "0196.pdf",
+ "channel": "digital",
+ "layout": "dense",
+ "fields": {
+  "supplier_name": "Probe Bürobedarf GmbH",
+  "supplier_address": "Probeplatz 3, 00544 Probstadt",
+  "vat_id": "DE999001045",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "BB-2026-45839",
+  "invoice_date": "2026-10-02",
+  "delivery_date": "2026-09-30",
+  "po_number": null,
+  "lines": [
+   {
+    "material": "BB-520",
+    "description": "Whiteboard, Größe M",
+    "quantity": "4",
+    "unit_price": "156.80"
+   }
+  ],
+  "net": "627.20",
+  "vat_rate": "19",
+  "vat_amount": "119.17",
+  "gross": "746.37",
+  "exemption_note": null
+ },
+ "planted_error": {
+  "type": "missing_po",
+  "variant": "no_number",
+  "duplicate_of": null
+ },
+ "expected": {
+  "decision": "review",
+  "codes": [
+   "NO_PO"
+  ]
+ }
+}

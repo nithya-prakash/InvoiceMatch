@@ -1,0 +1,95 @@
+{
+ "file": "0008.xml",
+ "channel": "xrechnung_ubl",
+ "layout": null,
+ "fields": {
+  "supplier_name": "Beispiel Elektrotechnik GmbH",
+  "supplier_address": "Beispielweg 4, 00322 Beispielstadt",
+  "vat_id": "DE999001029",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "EL-2026-25310",
+  "invoice_date": "2026-10-20",
+  "delivery_date": "2026-10-15",
+  "po_number": "4500005329",
+  "lines": [
+   {
+    "material": "EL-120",
+    "description": "Schütz, Größe M",
+    "quantity": "6",
+    "unit_price": "56.96"
+   },
+   {
+    "material": "EL-230",
+    "description": "Sicherungsautomat, Größe L",
+    "quantity": "2",
+    "unit_price": "21.28"
+   },
+   {
+    "material": "EL-110",
+    "description": "Schütz, Größe S",
+    "quantity": "12",
+    "unit_price": "38.75"
+   },
+   {
+    "material": "EL-210",
+    "description": "Sicherungsautomat, Größe S",
+    "quantity": "4",
+    "unit_price": "11.20"
+   },
+   {
+    "material": "EL-220",
+    "description": "Sicherungsautomat, Größe M",
+    "quantity": "4",
+    "unit_price": "15.68"
+   },
+   {
+    "material": "EL-440",
+    "description": "Kabelbinder, Größe XL",
+    "quantity": "250",
+    "unit_price": "0.21"
+   },
+   {
+    "material": "EL-520",
+    "description": "Netzteil, Größe M",
+    "quantity": "18",
+    "unit_price": "125.30"
+   },
+   {
+    "material": "EL-130",
+    "description": "Schütz, Größe L",
+    "quantity": "6",
+    "unit_price": "73.63"
+   },
+   {
+    "material": "EL-540",
+    "description": "Netzteil, Größe XL",
+    "quantity": "20",
+    "unit_price": "232.70"
+   },
+   {
+    "material": "EL-430",
+    "description": "Kabelbinder, Größe L",
+    "quantity": "250",
+    "unit_price": "0.15"
+   }
+  ],
+  "net": "8398.02",
+  "vat_rate": "19",
+  "vat_amount": "1595.62",
+  "gross": "9993.64",
+  "exemption_note": null
+ },
+ "planted_error": {
+  "type": "price",
+  "variant": "plus_5_percent",
+  "duplicate_of": null
+ },
+ "expected": {
+  "decision": "review",
+  "codes": [
+   "PRICE_VARIANCE"
+  ]
+ }
+}

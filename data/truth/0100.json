@@ -1,0 +1,35 @@
+{
+ "file": "0100.pdf",
+ "channel": "scan",
+ "layout": "modern",
+ "fields": {
+  "supplier_name": "Fiktiv Verpackungen KG",
+  "supplier_address": "Fiktivgasse 7, 00433 Fiktivdorf",
+  "vat_id": "DE999001037",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "VP-2026-32914",
+  "invoice_date": "2026-09-04",
+  "delivery_date": "2026-08-31",
+  "po_number": "4500003738",
+  "lines": [
+   {
+    "material": "VP-240",
+    "description": "Stretchfolie, Größe XL",
+    "quantity": "8",
+    "unit_price": "60.84"
+   }
+  ],
+  "net": "486.72",
+  "vat_rate": "19",
+  "vat_amount": "92.48",
+  "gross": "579.20",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

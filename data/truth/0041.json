@@ -1,0 +1,47 @@
+{
+ "file": "0041.pdf",
+ "channel": "digital",
+ "layout": "dense",
+ "fields": {
+  "supplier_name": "Probe Bürobedarf GmbH",
+  "supplier_address": "Probeplatz 3, 00544 Probstadt",
+  "vat_id": "DE999001045",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "BB-2026-34202",
+  "invoice_date": "2026-09-15",
+  "delivery_date": "2026-09-12",
+  "po_number": "4500007068",
+  "lines": [
+   {
+    "material": "BB-330",
+    "description": "Ordner, Größe L",
+    "quantity": "500",
+    "unit_price": "4.47"
+   },
+   {
+    "material": "BB-240",
+    "description": "Tonerkartusche, Größe XL",
+    "quantity": "18",
+    "unit_price": "203.84"
+   }
+  ],
+  "net": "5904.12",
+  "vat_rate": "7",
+  "vat_amount": "413.29",
+  "gross": "6317.41",
+  "exemption_note": null
+ },
+ "planted_error": {
+  "type": "vat",
+  "variant": "reduced_rate",
+  "duplicate_of": null
+ },
+ "expected": {
+  "decision": "review",
+  "codes": [
+   "VAT_MISMATCH"
+  ]
+ }
+}

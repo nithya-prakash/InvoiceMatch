@@ -1,0 +1,35 @@
+{
+ "file": "0122.xml",
+ "channel": "xrechnung_ubl",
+ "layout": null,
+ "fields": {
+  "supplier_name": "Exempel Fachbuch GmbH",
+  "supplier_address": "Exempelstraße 9, 00766 Exempelburg",
+  "vat_id": "DE999001060",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "FB-2026-62548",
+  "invoice_date": "2026-10-22",
+  "delivery_date": "2026-10-21",
+  "po_number": "4500003183",
+  "lines": [
+   {
+    "material": "FB-140",
+    "description": "Tabellenbuch Metall, Größe XL",
+    "quantity": "14",
+    "unit_price": "77.48"
+   }
+  ],
+  "net": "1084.72",
+  "vat_rate": "7",
+  "vat_amount": "75.93",
+  "gross": "1160.65",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

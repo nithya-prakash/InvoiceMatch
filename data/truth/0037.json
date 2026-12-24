@@ -1,0 +1,65 @@
+{
+ "file": "0037.xml",
+ "channel": "xrechnung_ubl",
+ "layout": null,
+ "fields": {
+  "supplier_name": "Probe Bürobedarf GmbH",
+  "supplier_address": "Probeplatz 3, 00544 Probstadt",
+  "vat_id": "DE999001045",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "BB-2026-82845",
+  "invoice_date": "2026-09-29",
+  "delivery_date": "2026-09-23",
+  "po_number": "4500002443",
+  "lines": [
+   {
+    "material": "BB-140",
+    "description": "Kopierpapier, Größe XL",
+    "quantity": "16",
+    "unit_price": "64.87"
+   },
+   {
+    "material": "BB-310",
+    "description": "Ordner, Größe S",
+    "quantity": "450",
+    "unit_price": "2.35"
+   },
+   {
+    "material": "BB-330",
+    "description": "Ordner, Größe L",
+    "quantity": "250",
+    "unit_price": "4.47"
+   },
+   {
+    "material": "BB-110",
+    "description": "Kopierpapier, Größe S",
+    "quantity": "20",
+    "unit_price": "24.95"
+   },
+   {
+    "material": "BB-230",
+    "description": "Tonerkartusche, Größe L",
+    "quantity": "12",
+    "unit_price": "148.96"
+   },
+   {
+    "material": "BB-410",
+    "description": "Kugelschreiber, Größe S",
+    "quantity": "100",
+    "unit_price": "0.49"
+   }
+  ],
+  "net": "5548.44",
+  "vat_rate": "19",
+  "vat_amount": "1054.20",
+  "gross": "6602.64",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

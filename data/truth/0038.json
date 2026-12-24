@@ -1,0 +1,107 @@
+{
+ "file": "0038.pdf",
+ "channel": "zugferd",
+ "layout": "twopage",
+ "fields": {
+  "supplier_name": "Musterplast Kunststofftechnik AG",
+  "supplier_address": "Kunstweg 30, 00199 Mustertal",
+  "vat_id": "DE999001094",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "KT-2026-49296",
+  "invoice_date": "2026-10-05",
+  "delivery_date": "2026-10-03",
+  "po_number": "4500006809",
+  "lines": [
+   {
+    "material": "KT-210",
+    "description": "Dichtring, Größe S",
+    "quantity": "250",
+    "unit_price": "0.27"
+   },
+   {
+    "material": "KT-520",
+    "description": "Griffschale, Größe M",
+    "quantity": "8",
+    "unit_price": "6.79"
+   },
+   {
+    "material": "KT-440",
+    "description": "Führungsschiene, Größe XL",
+    "quantity": "2",
+    "unit_price": "135.46"
+   },
+   {
+    "material": "KT-530",
+    "description": "Griffschale, Größe L",
+    "quantity": "20",
+    "unit_price": "9.22"
+   },
+   {
+    "material": "KT-140",
+    "description": "Spritzgussgehäuse, Größe XL",
+    "quantity": "14",
+    "unit_price": "66.56"
+   },
+   {
+    "material": "KT-510",
+    "description": "Griffschale, Größe S",
+    "quantity": "250",
+    "unit_price": "4.85"
+   },
+   {
+    "material": "KT-130",
+    "description": "Spritzgussgehäuse, Größe L",
+    "quantity": "6",
+    "unit_price": "48.64"
+   },
+   {
+    "material": "KT-340",
+    "description": "Abdeckhaube, Größe XL",
+    "quantity": "18",
+    "unit_price": "94.64"
+   },
+   {
+    "material": "KT-240",
+    "description": "Dichtring, Größe XL",
+    "quantity": "150",
+    "unit_price": "0.70"
+   },
+   {
+    "material": "KT-540",
+    "description": "Griffschale, Größe XL",
+    "quantity": "10",
+    "unit_price": "12.61"
+   },
+   {
+    "material": "KT-330",
+    "description": "Abdeckhaube, Größe L",
+    "quantity": "8",
+    "unit_price": "69.16"
+   },
+   {
+    "material": "KT-110",
+    "description": "Spritzgussgehäuse, Größe S",
+    "quantity": "4",
+    "unit_price": "25.60"
+   }
+  ],
+  "net": "5603.62",
+  "vat_rate": "19",
+  "vat_amount": "1072.09",
+  "gross": "6675.71",
+  "exemption_note": null
+ },
+ "planted_error": {
+  "type": "vat",
+  "variant": "amount",
+  "duplicate_of": null
+ },
+ "expected": {
+  "decision": "review",
+  "codes": [
+   "VAT_MISMATCH"
+  ]
+ }
+}

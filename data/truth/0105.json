@@ -1,0 +1,101 @@
+{
+ "file": "0105.pdf",
+ "channel": "scan",
+ "layout": "twopage",
+ "fields": {
+  "supplier_name": "Phantasie Werkzeuge GmbH & Co. KG",
+  "supplier_address": "Phantasieweg 21, 00655 Phantasiehafen",
+  "vat_id": "DE999001053",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "WZ-2026-65667",
+  "invoice_date": "2026-11-06",
+  "delivery_date": "2026-11-05",
+  "po_number": "4500006957",
+  "lines": [
+   {
+    "material": "WZ-120",
+    "description": "Hartmetallbohrer, Größe M",
+    "quantity": "18",
+    "unit_price": "59.92"
+   },
+   {
+    "material": "WZ-220",
+    "description": "Wendeschneidplatte, Größe M",
+    "quantity": "6",
+    "unit_price": "13.65"
+   },
+   {
+    "material": "WZ-210",
+    "description": "Wendeschneidplatte, Größe S",
+    "quantity": "8",
+    "unit_price": "9.75"
+   },
+   {
+    "material": "WZ-410",
+    "description": "Sägeblatt, Größe S",
+    "quantity": "8",
+    "unit_price": "21.60"
+   },
+   {
+    "material": "WZ-330",
+    "description": "Drehmomentschlüssel, Größe L",
+    "quantity": "18",
+    "unit_price": "254.60"
+   },
+   {
+    "material": "WZ-520",
+    "description": "Feile, Größe M",
+    "quantity": "10",
+    "unit_price": "10.22"
+   },
+   {
+    "material": "WZ-320",
+    "description": "Drehmomentschlüssel, Größe M",
+    "quantity": "8",
+    "unit_price": "187.60"
+   },
+   {
+    "material": "WZ-510",
+    "description": "Feile, Größe S",
+    "quantity": "2",
+    "unit_price": "7.30"
+   },
+   {
+    "material": "WZ-110",
+    "description": "Hartmetallbohrer, Größe S",
+    "quantity": "12",
+    "unit_price": "42.80"
+   },
+   {
+    "material": "WZ-310",
+    "description": "Drehmomentschlüssel, Größe S",
+    "quantity": "20",
+    "unit_price": "134.00"
+   },
+   {
+    "material": "WZ-420",
+    "description": "Sägeblatt, Größe M",
+    "quantity": "2",
+    "unit_price": "30.24"
+   }
+  ],
+  "net": "10865.74",
+  "vat_rate": "7",
+  "vat_amount": "760.60",
+  "gross": "11626.34",
+  "exemption_note": null
+ },
+ "planted_error": {
+  "type": "vat",
+  "variant": "reduced_rate",
+  "duplicate_of": null
+ },
+ "expected": {
+  "decision": "review",
+  "codes": [
+   "VAT_MISMATCH"
+  ]
+ }
+}

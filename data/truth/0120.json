@@ -1,0 +1,35 @@
+{
+ "file": "0120.pdf",
+ "channel": "scan",
+ "layout": "modern",
+ "fields": {
+  "supplier_name": "Fiktiv Verpackungen KG",
+  "supplier_address": "Fiktivgasse 7, 00433 Fiktivdorf",
+  "vat_id": "DE999001037",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "VP-2026-30428",
+  "invoice_date": "2026-11-14",
+  "delivery_date": "2026-11-10",
+  "po_number": "4500004922",
+  "lines": [
+   {
+    "material": "VP-520",
+    "description": "Holzkiste, Größe M",
+    "quantity": "3",
+    "unit_price": "79.80"
+   }
+  ],
+  "net": "239.40",
+  "vat_rate": "19",
+  "vat_amount": "45.49",
+  "gross": "284.89",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

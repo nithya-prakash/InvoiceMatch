@@ -1,0 +1,53 @@
+{
+ "file": "0166.pdf",
+ "channel": "digital",
+ "layout": "dense",
+ "fields": {
+  "supplier_name": "Platzhalter Lebensmittel GmbH",
+  "supplier_address": "Platzhalterweg 5, 00877 Platzhalten",
+  "vat_id": "DE999001078",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "LM-2026-68272",
+  "invoice_date": "2026-10-04",
+  "delivery_date": "2026-10-03",
+  "po_number": "4500001555",
+  "lines": [
+   {
+    "material": "LM-440",
+    "description": "Vollmilch Karton, Größe XL",
+    "quantity": "6",
+    "unit_price": "34.32"
+   },
+   {
+    "material": "LM-420",
+    "description": "Vollmilch Karton, Größe M",
+    "quantity": "12",
+    "unit_price": "18.48"
+   },
+   {
+    "material": "LM-320",
+    "description": "Haferkekse, Größe M",
+    "quantity": "450",
+    "unit_price": "4.34"
+   },
+   {
+    "material": "LM-430",
+    "description": "Vollmilch Karton, Größe L",
+    "quantity": "16",
+    "unit_price": "25.08"
+   }
+  ],
+  "net": "2781.96",
+  "vat_rate": "7",
+  "vat_amount": "194.74",
+  "gross": "2976.70",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

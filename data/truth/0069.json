@@ -1,0 +1,35 @@
+{
+ "file": "0069.pdf",
+ "channel": "scan",
+ "layout": "classic",
+ "fields": {
+  "supplier_name": "Erika Beispiel Schilderwerkstatt",
+  "supplier_address": "Hinterhof 2, 00288 Beispielheim",
+  "vat_id": null,
+  "tax_number": "000/000/00010",
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "SW-2026-54947",
+  "invoice_date": "2026-09-07",
+  "delivery_date": "2026-09-05",
+  "po_number": "4500005107",
+  "lines": [
+   {
+    "material": "SW-140",
+    "description": "Warnschild, Größe XL",
+    "quantity": "6",
+    "unit_price": "58.50"
+   }
+  ],
+  "net": "351.00",
+  "vat_rate": "0",
+  "vat_amount": "0.00",
+  "gross": "351.00",
+  "exemption_note": "Gemäß § 19 UStG wird keine Umsatzsteuer berechnet."
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

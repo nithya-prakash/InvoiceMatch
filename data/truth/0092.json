@@ -1,0 +1,53 @@
+{
+ "file": "0092.pdf",
+ "channel": "scan",
+ "layout": "dense",
+ "fields": {
+  "supplier_name": "Platzhalter Lebensmittel GmbH",
+  "supplier_address": "Platzhalterweg 5, 00877 Platzhalten",
+  "vat_id": "DE999001078",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "LM-2026-51230",
+  "invoice_date": "2026-09-28",
+  "delivery_date": "2026-09-27",
+  "po_number": "4500006069",
+  "lines": [
+   {
+    "material": "LM-330",
+    "description": "Haferkekse, Größe L",
+    "quantity": "2",
+    "unit_price": "5.89"
+   },
+   {
+    "material": "LM-210",
+    "description": "Teebeutel Karton, Größe S",
+    "quantity": "14",
+    "unit_price": "21.45"
+   },
+   {
+    "material": "LM-420",
+    "description": "Vollmilch Karton, Größe M",
+    "quantity": "10",
+    "unit_price": "18.48"
+   }
+  ],
+  "net": "496.88",
+  "vat_rate": "7",
+  "vat_amount": "34.78",
+  "gross": "531.66",
+  "exemption_note": null
+ },
+ "planted_error": {
+  "type": "quantity",
+  "variant": "over_received",
+  "duplicate_of": null
+ },
+ "expected": {
+  "decision": "review",
+  "codes": [
+   "QTY_OVER"
+  ]
+ }
+}

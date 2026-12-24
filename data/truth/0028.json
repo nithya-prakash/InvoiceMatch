@@ -1,0 +1,101 @@
+{
+ "file": "0028.pdf",
+ "channel": "digital",
+ "layout": "twopage",
+ "fields": {
+  "supplier_name": "Phantasie Werkzeuge GmbH & Co. KG",
+  "supplier_address": "Phantasieweg 21, 00655 Phantasiehafen",
+  "vat_id": "DE999001053",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "WZ-2026-65675",
+  "invoice_date": "2026-10-07",
+  "delivery_date": "2026-10-02",
+  "po_number": "4500001814",
+  "lines": [
+   {
+    "material": "WZ-320",
+    "description": "Drehmomentschlüssel, Größe M",
+    "quantity": "4",
+    "unit_price": "187.60"
+   },
+   {
+    "material": "WZ-140",
+    "description": "Hartmetallbohrer, Größe XL",
+    "quantity": "6",
+    "unit_price": "111.28"
+   },
+   {
+    "material": "WZ-540",
+    "description": "Feile, Größe XL",
+    "quantity": "20",
+    "unit_price": "18.98"
+   },
+   {
+    "material": "WZ-420",
+    "description": "Sägeblatt, Größe M",
+    "quantity": "4",
+    "unit_price": "30.24"
+   },
+   {
+    "material": "WZ-330",
+    "description": "Drehmomentschlüssel, Größe L",
+    "quantity": "4",
+    "unit_price": "254.60"
+   },
+   {
+    "material": "WZ-520",
+    "description": "Feile, Größe M",
+    "quantity": "2",
+    "unit_price": "10.22"
+   },
+   {
+    "material": "WZ-110",
+    "description": "Hartmetallbohrer, Größe S",
+    "quantity": "6",
+    "unit_price": "42.80"
+   },
+   {
+    "material": "WZ-310",
+    "description": "Drehmomentschlüssel, Größe S",
+    "quantity": "18",
+    "unit_price": "134.00"
+   },
+   {
+    "material": "WZ-220",
+    "description": "Wendeschneidplatte, Größe M",
+    "quantity": "12",
+    "unit_price": "13.65"
+   },
+   {
+    "material": "WZ-530",
+    "description": "Feile, Größe L",
+    "quantity": "20",
+    "unit_price": "13.87"
+   },
+   {
+    "material": "WZ-410",
+    "description": "Sägeblatt, Größe S",
+    "quantity": "10",
+    "unit_price": "21.60"
+   },
+   {
+    "material": "WZ-510",
+    "description": "Feile, Größe S",
+    "quantity": "2",
+    "unit_price": "7.30"
+   }
+  ],
+  "net": "6298.08",
+  "vat_rate": "19",
+  "vat_amount": "1196.64",
+  "gross": "7494.72",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

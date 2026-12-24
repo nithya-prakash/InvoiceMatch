@@ -1,0 +1,53 @@
+{
+ "file": "0189.pdf",
+ "channel": "digital",
+ "layout": "classic",
+ "fields": {
+  "supplier_name": "Exempel Fachbuch GmbH",
+  "supplier_address": "Exempelstraße 9, 00766 Exempelburg",
+  "vat_id": "DE999001060",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "FB-2026-58657",
+  "invoice_date": "2026-10-26",
+  "delivery_date": "2026-10-22",
+  "po_number": null,
+  "lines": [
+   {
+    "material": "FB-110",
+    "description": "Tabellenbuch Metall, Größe S",
+    "quantity": "14",
+    "unit_price": "29.80"
+   },
+   {
+    "material": "FB-330",
+    "description": "Normensammlung, Größe L",
+    "quantity": "4",
+    "unit_price": "186.20"
+   },
+   {
+    "material": "FB-220",
+    "description": "Fachkunde Mechatronik, Größe M",
+    "quantity": "8",
+    "unit_price": "65.10"
+   }
+  ],
+  "net": "1682.80",
+  "vat_rate": "7",
+  "vat_amount": "117.80",
+  "gross": "1800.60",
+  "exemption_note": null
+ },
+ "planted_error": {
+  "type": "missing_po",
+  "variant": "no_number",
+  "duplicate_of": null
+ },
+ "expected": {
+  "decision": "review",
+  "codes": [
+   "NO_PO"
+  ]
+ }
+}

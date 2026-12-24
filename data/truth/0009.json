@@ -1,0 +1,65 @@
+{
+ "file": "0009.pdf",
+ "channel": "scan",
+ "layout": "classic",
+ "fields": {
+  "supplier_name": "Erika Beispiel Schilderwerkstatt",
+  "supplier_address": "Hinterhof 2, 00288 Beispielheim",
+  "vat_id": null,
+  "tax_number": "000/000/00010",
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "SW-2026-62630",
+  "invoice_date": "2026-09-05",
+  "delivery_date": "2026-09-04",
+  "po_number": "4500005181",
+  "lines": [
+   {
+    "material": "SW-210",
+    "description": "Typenschild, Größe S",
+    "quantity": "4",
+    "unit_price": "5.40"
+   },
+   {
+    "material": "SW-120",
+    "description": "Warnschild, Größe M",
+    "quantity": "6",
+    "unit_price": "31.50"
+   },
+   {
+    "material": "SW-340",
+    "description": "Türschild, Größe XL",
+    "quantity": "4",
+    "unit_price": "72.80"
+   },
+   {
+    "material": "SW-320",
+    "description": "Türschild, Größe M",
+    "quantity": "8",
+    "unit_price": "39.20"
+   },
+   {
+    "material": "SW-230",
+    "description": "Typenschild, Größe L",
+    "quantity": "18",
+    "unit_price": "10.26"
+   },
+   {
+    "material": "SW-330",
+    "description": "Türschild, Größe L",
+    "quantity": "12",
+    "unit_price": "53.20"
+   }
+  ],
+  "net": "1638.48",
+  "vat_rate": "0",
+  "vat_amount": "0.00",
+  "gross": "1638.48",
+  "exemption_note": "Gemäß § 19 UStG wird keine Umsatzsteuer berechnet."
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

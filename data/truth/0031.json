@@ -1,0 +1,41 @@
+{
+ "file": "0031.pdf",
+ "channel": "scan",
+ "layout": "dense",
+ "fields": {
+  "supplier_name": "Probe Bürobedarf GmbH",
+  "supplier_address": "Probeplatz 3, 00544 Probstadt",
+  "vat_id": "DE999001045",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "BB-2026-76000",
+  "invoice_date": "2026-10-08",
+  "delivery_date": "2026-10-04",
+  "po_number": "4500004959",
+  "lines": [
+   {
+    "material": "BB-120",
+    "description": "Kopierpapier, Größe M",
+    "quantity": "12",
+    "unit_price": "34.93"
+   },
+   {
+    "material": "BB-340",
+    "description": "Ordner, Größe XL",
+    "quantity": "1",
+    "unit_price": "6.11"
+   }
+  ],
+  "net": "425.27",
+  "vat_rate": "19",
+  "vat_amount": "80.80",
+  "gross": "506.07",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

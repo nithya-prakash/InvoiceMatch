@@ -1,0 +1,35 @@
+{
+ "file": "0089.pdf",
+ "channel": "digital",
+ "layout": "modern",
+ "fields": {
+  "supplier_name": "Fiktiv Verpackungen KG",
+  "supplier_address": "Fiktivgasse 7, 00433 Fiktivdorf",
+  "vat_id": "DE999001037",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "VP-2026-52960",
+  "invoice_date": "2026-10-16",
+  "delivery_date": "2026-10-10",
+  "po_number": "4500001407",
+  "lines": [
+   {
+    "material": "VP-510",
+    "description": "Holzkiste, Größe S",
+    "quantity": "16",
+    "unit_price": "57.00"
+   }
+  ],
+  "net": "912.00",
+  "vat_rate": "19",
+  "vat_amount": "173.28",
+  "gross": "1085.28",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

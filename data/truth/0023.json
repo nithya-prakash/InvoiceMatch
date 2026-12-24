@@ -1,0 +1,113 @@
+{
+ "file": "0023.pdf",
+ "channel": "digital",
+ "layout": "twopage",
+ "fields": {
+  "supplier_name": "Phantasie Werkzeuge GmbH & Co. KG",
+  "supplier_address": "Phantasieweg 21, 00655 Phantasiehafen",
+  "vat_id": "DE999001053",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "WZ-2026-77248",
+  "invoice_date": "2026-11-29",
+  "delivery_date": "2026-11-25",
+  "po_number": "4500006580",
+  "lines": [
+   {
+    "material": "WZ-410",
+    "description": "Sägeblatt, Größe S",
+    "quantity": "12",
+    "unit_price": "21.60"
+   },
+   {
+    "material": "WZ-320",
+    "description": "Drehmomentschlüssel, Größe M",
+    "quantity": "18",
+    "unit_price": "187.60"
+   },
+   {
+    "material": "WZ-130",
+    "description": "Hartmetallbohrer, Größe L",
+    "quantity": "2",
+    "unit_price": "81.32"
+   },
+   {
+    "material": "WZ-220",
+    "description": "Wendeschneidplatte, Größe M",
+    "quantity": "6",
+    "unit_price": "13.65"
+   },
+   {
+    "material": "WZ-210",
+    "description": "Wendeschneidplatte, Größe S",
+    "quantity": "12",
+    "unit_price": "9.75"
+   },
+   {
+    "material": "WZ-430",
+    "description": "Sägeblatt, Größe L",
+    "quantity": "16",
+    "unit_price": "41.04"
+   },
+   {
+    "material": "WZ-110",
+    "description": "Hartmetallbohrer, Größe S",
+    "quantity": "20",
+    "unit_price": "42.80"
+   },
+   {
+    "material": "WZ-520",
+    "description": "Feile, Größe M",
+    "quantity": "16",
+    "unit_price": "10.22"
+   },
+   {
+    "material": "WZ-310",
+    "description": "Drehmomentschlüssel, Größe S",
+    "quantity": "18",
+    "unit_price": "134.00"
+   },
+   {
+    "material": "WZ-440",
+    "description": "Sägeblatt, Größe XL",
+    "quantity": "4",
+    "unit_price": "56.16"
+   },
+   {
+    "material": "WZ-340",
+    "description": "Drehmomentschlüssel, Größe XL",
+    "quantity": "16",
+    "unit_price": "348.40"
+   },
+   {
+    "material": "WZ-510",
+    "description": "Feile, Größe S",
+    "quantity": "14",
+    "unit_price": "7.30"
+   },
+   {
+    "material": "WZ-540",
+    "description": "Feile, Größe XL",
+    "quantity": "18",
+    "unit_price": "18.98"
+   }
+  ],
+  "net": "14328.58",
+  "vat_rate": "19",
+  "vat_amount": "2722.43",
+  "gross": "17051.01",
+  "exemption_note": null
+ },
+ "planted_error": {
+  "type": "po_typo",
+  "variant": "wrong_digit",
+  "duplicate_of": null
+ },
+ "expected": {
+  "decision": "review",
+  "codes": [
+   "NO_PO"
+  ]
+ }
+}

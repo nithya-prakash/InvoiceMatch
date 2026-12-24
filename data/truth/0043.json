@@ -1,0 +1,53 @@
+{
+ "file": "0043.pdf",
+ "channel": "digital",
+ "layout": "dense",
+ "fields": {
+  "supplier_name": "Platzhalter Lebensmittel GmbH",
+  "supplier_address": "Platzhalterweg 5, 00877 Platzhalten",
+  "vat_id": "DE999001078",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "LM-2026-33402",
+  "invoice_date": "2026-10-07",
+  "delivery_date": "2026-10-06",
+  "po_number": "4500005588",
+  "lines": [
+   {
+    "material": "LM-320",
+    "description": "Haferkekse, Größe M",
+    "quantity": "50",
+    "unit_price": "4.34"
+   },
+   {
+    "material": "LM-410",
+    "description": "Vollmilch Karton, Größe S",
+    "quantity": "8",
+    "unit_price": "13.20"
+   },
+   {
+    "material": "LM-540",
+    "description": "Nussmischung, Größe XL",
+    "quantity": "16",
+    "unit_price": "73.03"
+   }
+  ],
+  "net": "1491.08",
+  "vat_rate": "7",
+  "vat_amount": "104.38",
+  "gross": "1595.46",
+  "exemption_note": null
+ },
+ "planted_error": {
+  "type": "price",
+  "variant": "plus_5_percent",
+  "duplicate_of": null
+ },
+ "expected": {
+  "decision": "review",
+  "codes": [
+   "PRICE_VARIANCE"
+  ]
+ }
+}

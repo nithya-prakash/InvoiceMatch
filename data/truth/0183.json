@@ -1,0 +1,35 @@
+{
+ "file": "0183.pdf",
+ "channel": "zugferd",
+ "layout": "dense",
+ "fields": {
+  "supplier_name": "Platzhalter Lebensmittel GmbH",
+  "supplier_address": "Platzhalterweg 5, 00877 Platzhalten",
+  "vat_id": "DE999001078",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "LM-2026-27162",
+  "invoice_date": "2026-10-30",
+  "delivery_date": "2026-10-29",
+  "po_number": "4500003886",
+  "lines": [
+   {
+    "material": "LM-520",
+    "description": "Nussmischung, Größe M",
+    "quantity": "14",
+    "unit_price": "37.45"
+   }
+  ],
+  "net": "524.30",
+  "vat_rate": "7",
+  "vat_amount": "36.70",
+  "gross": "561.00",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

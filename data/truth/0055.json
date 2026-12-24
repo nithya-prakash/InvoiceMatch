@@ -1,0 +1,53 @@
+{
+ "file": "0055.pdf",
+ "channel": "scan",
+ "layout": "dense",
+ "fields": {
+  "supplier_name": "Probe Bürobedarf GmbH",
+  "supplier_address": "Probeplatz 3, 00544 Probstadt",
+  "vat_id": "DE999001045",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "BB-2026-87497",
+  "invoice_date": "2026-10-09",
+  "delivery_date": "2026-10-04",
+  "po_number": "4500001444",
+  "lines": [
+   {
+    "material": "BB-330",
+    "description": "Ordner, Größe L",
+    "quantity": "500",
+    "unit_price": "4.47"
+   },
+   {
+    "material": "BB-140",
+    "description": "Kopierpapier, Größe XL",
+    "quantity": "20",
+    "unit_price": "64.87"
+   },
+   {
+    "material": "BB-440",
+    "description": "Kugelschreiber, Größe XL",
+    "quantity": "150",
+    "unit_price": "1.27"
+   },
+   {
+    "material": "BB-430",
+    "description": "Kugelschreiber, Größe L",
+    "quantity": "150",
+    "unit_price": "0.93"
+   }
+  ],
+  "net": "3862.40",
+  "vat_rate": "19",
+  "vat_amount": "733.86",
+  "gross": "4596.26",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

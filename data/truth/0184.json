@@ -1,0 +1,71 @@
+{
+ "file": "0184.pdf",
+ "channel": "digital",
+ "layout": "modern",
+ "fields": {
+  "supplier_name": "Fiktiv Verpackungen KG",
+  "supplier_address": "Fiktivgasse 7, 00433 Fiktivdorf",
+  "vat_id": "DE999001037",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "VP-2026-25263",
+  "invoice_date": "2026-11-22",
+  "delivery_date": "2026-11-18",
+  "po_number": "4500001074",
+  "lines": [
+   {
+    "material": "VP-530",
+    "description": "Holzkiste, Größe L",
+    "quantity": "14",
+    "unit_price": "108.30"
+   },
+   {
+    "material": "VP-320",
+    "description": "Palettenhaube, Größe M",
+    "quantity": "4",
+    "unit_price": "44.24"
+   },
+   {
+    "material": "VP-110",
+    "description": "Faltkarton, Größe S",
+    "quantity": "350",
+    "unit_price": "0.85"
+   },
+   {
+    "material": "VP-340",
+    "description": "Palettenhaube, Größe XL",
+    "quantity": "20",
+    "unit_price": "82.16"
+   },
+   {
+    "material": "VP-510",
+    "description": "Holzkiste, Größe S",
+    "quantity": "18",
+    "unit_price": "57.00"
+   },
+   {
+    "material": "VP-240",
+    "description": "Stretchfolie, Größe XL",
+    "quantity": "16",
+    "unit_price": "60.84"
+   }
+  ],
+  "net": "5633.30",
+  "vat_rate": "19",
+  "vat_amount": "1070.33",
+  "gross": "6703.63",
+  "exemption_note": null
+ },
+ "planted_error": {
+  "type": "duplicate",
+  "variant": "same_number",
+  "duplicate_of": "0182.pdf"
+ },
+ "expected": {
+  "decision": "review",
+  "codes": [
+   "DUPLICATE"
+  ]
+ }
+}

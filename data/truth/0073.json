@@ -1,0 +1,53 @@
+{
+ "file": "0073.pdf",
+ "channel": "scan",
+ "layout": "dense",
+ "fields": {
+  "supplier_name": "Platzhalter Lebensmittel GmbH",
+  "supplier_address": "Platzhalterweg 5, 00877 Platzhalten",
+  "vat_id": "DE999001078",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "LM-2026-78019",
+  "invoice_date": "2026-09-10",
+  "delivery_date": "2026-09-08",
+  "po_number": "4500002221",
+  "lines": [
+   {
+    "material": "LM-310",
+    "description": "Haferkekse, Größe S",
+    "quantity": "400",
+    "unit_price": "3.10"
+   },
+   {
+    "material": "LM-320",
+    "description": "Haferkekse, Größe M",
+    "quantity": "400",
+    "unit_price": "4.34"
+   },
+   {
+    "material": "LM-140",
+    "description": "Kaffeebohnen, Größe XL",
+    "quantity": "4",
+    "unit_price": "62.14"
+   },
+   {
+    "material": "LM-340",
+    "description": "Haferkekse, Größe XL",
+    "quantity": "18",
+    "unit_price": "8.06"
+   }
+  ],
+  "net": "3369.64",
+  "vat_rate": "7",
+  "vat_amount": "235.87",
+  "gross": "3605.51",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "file": "0083.xml",
+ "channel": "xrechnung_cii",
+ "layout": null,
+ "fields": {
+  "supplier_name": "Probe Bürobedarf GmbH",
+  "supplier_address": "Probeplatz 3, 00544 Probstadt",
+  "vat_id": "DE999001045",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "BB-2026-52533",
+  "invoice_date": "2026-11-02",
+  "delivery_date": "2026-10-31",
+  "po_number": "4500002776",
+  "lines": [
+   {
+    "material": "BB-110",
+    "description": "Kopierpapier, Größe S",
+    "quantity": "18",
+    "unit_price": "24.95"
+   },
+   {
+    "material": "BB-320",
+    "description": "Ordner, Größe M",
+    "quantity": "100",
+    "unit_price": "3.29"
+   },
+   {
+    "material": "BB-240",
+    "description": "Tonerkartusche, Größe XL",
+    "quantity": "16",
+    "unit_price": "203.84"
+   },
+   {
+    "material": "BB-510",
+    "description": "Whiteboard, Größe S",
+    "quantity": "14",
+    "unit_price": "112.00"
+   },
+   {
+    "material": "BB-340",
+    "description": "Ordner, Größe XL",
+    "quantity": "6",
+    "unit_price": "6.11"
+   }
+  ],
+  "net": "5644.20",
+  "vat_rate": "19",
+  "vat_amount": "1072.40",
+  "gross": "6716.60",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

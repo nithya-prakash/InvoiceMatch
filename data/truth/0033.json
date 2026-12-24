@@ -1,0 +1,47 @@
+{
+ "file": "0033.pdf",
+ "channel": "scan",
+ "layout": "modern",
+ "fields": {
+  "supplier_name": "Fiktiv Verpackungen KG",
+  "supplier_address": "Fiktivgasse 7, 00433 Fiktivdorf",
+  "vat_id": "DE999001037",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "VP-2026-35042",
+  "invoice_date": "2026-11-10",
+  "delivery_date": "2026-11-08",
+  "po_number": "4500004404",
+  "lines": [
+   {
+    "material": "VP-140",
+    "description": "Faltkarton, Größe XL",
+    "quantity": "500",
+    "unit_price": "2.21"
+   },
+   {
+    "material": "VP-410",
+    "description": "Klebeband, Größe S",
+    "quantity": "400",
+    "unit_price": "2.15"
+   },
+   {
+    "material": "VP-310",
+    "description": "Palettenhaube, Größe S",
+    "quantity": "12",
+    "unit_price": "31.60"
+   }
+  ],
+  "net": "2344.20",
+  "vat_rate": "19",
+  "vat_amount": "445.40",
+  "gross": "2789.60",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

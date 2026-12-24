@@ -1,0 +1,47 @@
+{
+ "file": "0170.pdf",
+ "channel": "scan",
+ "layout": "classic",
+ "fields": {
+  "supplier_name": "Exempel Fachbuch GmbH",
+  "supplier_address": "Exempelstraße 9, 00766 Exempelburg",
+  "vat_id": "DE999001060",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "FB-2026-74162",
+  "invoice_date": "2026-10-08",
+  "delivery_date": "2026-10-05",
+  "po_number": "4500001185",
+  "lines": [
+   {
+    "material": "FB-110",
+    "description": "Tabellenbuch Metall, Größe S",
+    "quantity": "20",
+    "unit_price": "29.80"
+   },
+   {
+    "material": "FB-440",
+    "description": "Lernheft CNC, Größe XL",
+    "quantity": "16",
+    "unit_price": "32.24"
+   },
+   {
+    "material": "FB-130",
+    "description": "Tabellenbuch Metall, Größe L",
+    "quantity": "18",
+    "unit_price": "56.62"
+   }
+  ],
+  "net": "2131.00",
+  "vat_rate": "7",
+  "vat_amount": "149.17",
+  "gross": "2280.17",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

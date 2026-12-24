@@ -1,0 +1,53 @@
+{
+ "file": "0006.pdf",
+ "channel": "scan",
+ "layout": "dense",
+ "fields": {
+  "supplier_name": "Platzhalter Lebensmittel GmbH",
+  "supplier_address": "Platzhalterweg 5, 00877 Platzhalten",
+  "vat_id": "DE999001078",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "LM-2026-76094",
+  "invoice_date": "2026-10-09",
+  "delivery_date": "2026-10-04",
+  "po_number": "4500007290",
+  "lines": [
+   {
+    "material": "LM-430",
+    "description": "Vollmilch Karton, Größe L",
+    "quantity": "8",
+    "unit_price": "25.08"
+   },
+   {
+    "material": "LM-540",
+    "description": "Nussmischung, Größe XL",
+    "quantity": "16",
+    "unit_price": "69.55"
+   },
+   {
+    "material": "LM-510",
+    "description": "Nussmischung, Größe S",
+    "quantity": "14",
+    "unit_price": "26.75"
+   }
+  ],
+  "net": "1687.94",
+  "vat_rate": "7",
+  "vat_amount": "118.16",
+  "gross": "1804.30",
+  "exemption_note": null
+ },
+ "planted_error": {
+  "type": "total",
+  "variant": "gross",
+  "duplicate_of": null
+ },
+ "expected": {
+  "decision": "review",
+  "codes": [
+   "TOTAL_MISMATCH"
+  ]
+ }
+}

@@ -1,0 +1,7 @@
+.venv/
+.env
+__pycache__/
+.*_cache/
+.DS_Store
+output/
+data/azure_raw/

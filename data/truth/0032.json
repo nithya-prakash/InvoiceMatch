@@ -1,0 +1,59 @@
+{
+ "file": "0032.pdf",
+ "channel": "digital",
+ "layout": "modern",
+ "fields": {
+  "supplier_name": "Fiktiv Verpackungen KG",
+  "supplier_address": "Fiktivgasse 7, 00433 Fiktivdorf",
+  "vat_id": "DE999001037",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "VP-2026-75725",
+  "invoice_date": "2026-10-05",
+  "delivery_date": "2026-10-04",
+  "po_number": null,
+  "lines": [
+   {
+    "material": "VP-320",
+    "description": "Palettenhaube, Größe M",
+    "quantity": "12",
+    "unit_price": "44.24"
+   },
+   {
+    "material": "VP-310",
+    "description": "Palettenhaube, Größe S",
+    "quantity": "20",
+    "unit_price": "31.60"
+   },
+   {
+    "material": "VP-510",
+    "description": "Holzkiste, Größe S",
+    "quantity": "10",
+    "unit_price": "57.00"
+   },
+   {
+    "material": "VP-110",
+    "description": "Faltkarton, Größe S",
+    "quantity": "500",
+    "unit_price": "0.85"
+   }
+  ],
+  "net": "2157.88",
+  "vat_rate": "19",
+  "vat_amount": "410.00",
+  "gross": "2567.88",
+  "exemption_note": null
+ },
+ "planted_error": {
+  "type": "missing_po",
+  "variant": "no_number",
+  "duplicate_of": null
+ },
+ "expected": {
+  "decision": "review",
+  "codes": [
+   "NO_PO"
+  ]
+ }
+}

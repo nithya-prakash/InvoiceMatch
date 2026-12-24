@@ -1,0 +1,65 @@
+{
+ "file": "0155.pdf",
+ "channel": "digital",
+ "layout": "modern",
+ "fields": {
+  "supplier_name": "Fantasia Reinigungsbedarf GmbH",
+  "supplier_address": "Fantasiaring 16, 00988 Fantasiental",
+  "vat_id": "DE999001086",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "RB-2026-97870",
+  "invoice_date": "2026-11-07",
+  "delivery_date": "2026-11-05",
+  "po_number": "4500001592",
+  "lines": [
+   {
+    "material": "RB-310",
+    "description": "Handschuhe, Größe S",
+    "quantity": "4",
+    "unit_price": "8.90"
+   },
+   {
+    "material": "RB-140",
+    "description": "Industriereiniger, Größe XL",
+    "quantity": "16",
+    "unit_price": "88.92"
+   },
+   {
+    "material": "RB-230",
+    "description": "Putztuchrolle, Größe L",
+    "quantity": "12",
+    "unit_price": "41.99"
+   },
+   {
+    "material": "RB-240",
+    "description": "Putztuchrolle, Größe XL",
+    "quantity": "14",
+    "unit_price": "57.46"
+   },
+   {
+    "material": "RB-110",
+    "description": "Industriereiniger, Größe S",
+    "quantity": "18",
+    "unit_price": "34.20"
+   }
+  ],
+  "net": "3382.24",
+  "vat_rate": "19",
+  "vat_amount": "642.63",
+  "gross": "4024.87",
+  "exemption_note": null
+ },
+ "planted_error": {
+  "type": "duplicate",
+  "variant": "same_number",
+  "duplicate_of": "0054.pdf"
+ },
+ "expected": {
+  "decision": "review",
+  "codes": [
+   "DUPLICATE"
+  ]
+ }
+}

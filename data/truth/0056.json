@@ -1,0 +1,41 @@
+{
+ "file": "0056.pdf",
+ "channel": "digital",
+ "layout": "modern",
+ "fields": {
+  "supplier_name": "Fantasia Reinigungsbedarf GmbH",
+  "supplier_address": "Fantasiaring 16, 00988 Fantasiental",
+  "vat_id": "DE999001086",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "RB-2026-72762",
+  "invoice_date": "2026-09-19",
+  "delivery_date": "2026-09-15",
+  "po_number": "4500001925",
+  "lines": [
+   {
+    "material": "RB-110",
+    "description": "Industriereiniger, Größe S",
+    "quantity": "10",
+    "unit_price": "34.20"
+   },
+   {
+    "material": "RB-540",
+    "description": "Bodenwischer, Größe XL",
+    "quantity": "18",
+    "unit_price": "106.60"
+   }
+  ],
+  "net": "2260.80",
+  "vat_rate": "19",
+  "vat_amount": "429.55",
+  "gross": "2690.35",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

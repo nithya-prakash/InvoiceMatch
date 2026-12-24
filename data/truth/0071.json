@@ -1,0 +1,35 @@
+{
+ "file": "0071.pdf",
+ "channel": "digital",
+ "layout": "classic",
+ "fields": {
+  "supplier_name": "Exempel Fachbuch GmbH",
+  "supplier_address": "Exempelstraße 9, 00766 Exempelburg",
+  "vat_id": "DE999001060",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "FB-2026-29581",
+  "invoice_date": "2026-09-16",
+  "delivery_date": "2026-09-12",
+  "po_number": "4500003849",
+  "lines": [
+   {
+    "material": "FB-340",
+    "description": "Normensammlung, Größe XL",
+    "quantity": "8",
+    "unit_price": "254.80"
+   }
+  ],
+  "net": "2038.40",
+  "vat_rate": "7",
+  "vat_amount": "142.69",
+  "gross": "2181.09",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

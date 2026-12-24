@@ -1,0 +1,41 @@
+{
+ "file": "0124.pdf",
+ "channel": "scan",
+ "layout": "dense",
+ "fields": {
+  "supplier_name": "Probe Bürobedarf GmbH",
+  "supplier_address": "Probeplatz 3, 00544 Probstadt",
+  "vat_id": "DE999001045",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "BB-2026-84191",
+  "invoice_date": "2026-10-06",
+  "delivery_date": "2026-09-30",
+  "po_number": "4500007623",
+  "lines": [
+   {
+    "material": "RB-540",
+    "description": "Bodenwischer, Größe XL",
+    "quantity": "20",
+    "unit_price": "106.60"
+   }
+  ],
+  "net": "2132.00",
+  "vat_rate": "19",
+  "vat_amount": "405.08",
+  "gross": "2537.08",
+  "exemption_note": null
+ },
+ "planted_error": {
+  "type": "supplier",
+  "variant": "other_suppliers_po",
+  "duplicate_of": null
+ },
+ "expected": {
+  "decision": "review",
+  "codes": [
+   "SUPPLIER_MISMATCH"
+  ]
+ }
+}

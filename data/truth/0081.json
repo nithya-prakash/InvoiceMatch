@@ -1,0 +1,101 @@
+{
+ "file": "0081.xml",
+ "channel": "xrechnung_ubl",
+ "layout": null,
+ "fields": {
+  "supplier_name": "Muster Metallbau GmbH",
+  "supplier_address": "Musterstraße 12, 00211 Musterhausen",
+  "vat_id": "DE999001011",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "MB-2026-84339",
+  "invoice_date": "2026-09-08",
+  "delivery_date": "2026-09-03",
+  "po_number": "4500007586",
+  "lines": [
+   {
+    "material": "EL-410",
+    "description": "Kabelbinder, Größe S",
+    "quantity": "350",
+    "unit_price": "0.08"
+   },
+   {
+    "material": "EL-540",
+    "description": "Netzteil, Größe XL",
+    "quantity": "20",
+    "unit_price": "232.70"
+   },
+   {
+    "material": "EL-220",
+    "description": "Sicherungsautomat, Größe M",
+    "quantity": "16",
+    "unit_price": "15.68"
+   },
+   {
+    "material": "EL-430",
+    "description": "Kabelbinder, Größe L",
+    "quantity": "100",
+    "unit_price": "0.15"
+   },
+   {
+    "material": "EL-510",
+    "description": "Netzteil, Größe S",
+    "quantity": "14",
+    "unit_price": "89.50"
+   },
+   {
+    "material": "EL-140",
+    "description": "Schütz, Größe XL",
+    "quantity": "20",
+    "unit_price": "100.75"
+   },
+   {
+    "material": "EL-230",
+    "description": "Sicherungsautomat, Größe L",
+    "quantity": "16",
+    "unit_price": "21.28"
+   },
+   {
+    "material": "EL-240",
+    "description": "Sicherungsautomat, Größe XL",
+    "quantity": "8",
+    "unit_price": "29.12"
+   },
+   {
+    "material": "EL-330",
+    "description": "Steuerleitung, Größe L",
+    "quantity": "4",
+    "unit_price": "123.31"
+   },
+   {
+    "material": "EL-420",
+    "description": "Kabelbinder, Größe M",
+    "quantity": "350",
+    "unit_price": "0.11"
+   },
+   {
+    "material": "EL-340",
+    "description": "Steuerleitung, Größe XL",
+    "quantity": "10",
+    "unit_price": "168.74"
+   }
+  ],
+  "net": "11008.46",
+  "vat_rate": "19",
+  "vat_amount": "2091.61",
+  "gross": "13100.07",
+  "exemption_note": null
+ },
+ "planted_error": {
+  "type": "supplier",
+  "variant": "other_suppliers_po",
+  "duplicate_of": null
+ },
+ "expected": {
+  "decision": "review",
+  "codes": [
+   "SUPPLIER_MISMATCH"
+  ]
+ }
+}

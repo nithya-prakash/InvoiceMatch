@@ -1,0 +1,95 @@
+{
+ "file": "0084.xml",
+ "channel": "xrechnung_ubl",
+ "layout": null,
+ "fields": {
+  "supplier_name": "Beispiel Elektrotechnik GmbH",
+  "supplier_address": "Beispielweg 4, 00322 Beispielstadt",
+  "vat_id": "DE999001029",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "EL-2026-57638",
+  "invoice_date": "2026-10-14",
+  "delivery_date": "2026-10-08",
+  "po_number": "4500006846",
+  "lines": [
+   {
+    "material": "EL-510",
+    "description": "Netzteil, Größe S",
+    "quantity": "10",
+    "unit_price": "89.50"
+   },
+   {
+    "material": "EL-230",
+    "description": "Sicherungsautomat, Größe L",
+    "quantity": "4",
+    "unit_price": "21.28"
+   },
+   {
+    "material": "EL-540",
+    "description": "Netzteil, Größe XL",
+    "quantity": "12",
+    "unit_price": "232.70"
+   },
+   {
+    "material": "EL-140",
+    "description": "Schütz, Größe XL",
+    "quantity": "18",
+    "unit_price": "100.75"
+   },
+   {
+    "material": "EL-320",
+    "description": "Steuerleitung, Größe M",
+    "quantity": "14",
+    "unit_price": "90.86"
+   },
+   {
+    "material": "EL-340",
+    "description": "Steuerleitung, Größe XL",
+    "quantity": "14",
+    "unit_price": "168.74"
+   },
+   {
+    "material": "EL-440",
+    "description": "Kabelbinder, Größe XL",
+    "quantity": "150",
+    "unit_price": "0.21"
+   },
+   {
+    "material": "EL-220",
+    "description": "Sicherungsautomat, Größe M",
+    "quantity": "16",
+    "unit_price": "15.68"
+   },
+   {
+    "material": "EL-240",
+    "description": "Sicherungsautomat, Größe XL",
+    "quantity": "4",
+    "unit_price": "29.12"
+   },
+   {
+    "material": "EL-210",
+    "description": "Sicherungsautomat, Größe S",
+    "quantity": "6",
+    "unit_price": "11.20"
+   }
+  ],
+  "net": "9686.48",
+  "vat_rate": "7",
+  "vat_amount": "678.05",
+  "gross": "10364.53",
+  "exemption_note": null
+ },
+ "planted_error": {
+  "type": "vat",
+  "variant": "reduced_rate",
+  "duplicate_of": null
+ },
+ "expected": {
+  "decision": "review",
+  "codes": [
+   "VAT_MISMATCH"
+  ]
+ }
+}

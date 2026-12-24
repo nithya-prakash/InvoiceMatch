@@ -1,0 +1,89 @@
+{
+ "file": "0145.pdf",
+ "channel": "scan",
+ "layout": "twopage",
+ "fields": {
+  "supplier_name": "Musterplast Kunststofftechnik AG",
+  "supplier_address": "Kunstweg 30, 00199 Mustertal",
+  "vat_id": "DE999001094",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "KT-2026-93066",
+  "invoice_date": "2026-11-21",
+  "delivery_date": "2026-11-20",
+  "po_number": "4500003960",
+  "lines": [
+   {
+    "material": "KT-310",
+    "description": "Abdeckhaube, Größe S",
+    "quantity": "20",
+    "unit_price": "36.40"
+   },
+   {
+    "material": "KT-520",
+    "description": "Griffschale, Größe M",
+    "quantity": "20",
+    "unit_price": "6.79"
+   },
+   {
+    "material": "KT-510",
+    "description": "Griffschale, Größe S",
+    "quantity": "250",
+    "unit_price": "4.85"
+   },
+   {
+    "material": "KT-240",
+    "description": "Dichtring, Größe XL",
+    "quantity": "250",
+    "unit_price": "0.70"
+   },
+   {
+    "material": "KT-420",
+    "description": "Führungsschiene, Größe M",
+    "quantity": "14",
+    "unit_price": "72.94"
+   },
+   {
+    "material": "KT-120",
+    "description": "Spritzgussgehäuse, Größe M",
+    "quantity": "4",
+    "unit_price": "35.84"
+   },
+   {
+    "material": "KT-220",
+    "description": "Dichtring, Größe M",
+    "quantity": "200",
+    "unit_price": "0.38"
+   },
+   {
+    "material": "KT-130",
+    "description": "Spritzgussgehäuse, Größe L",
+    "quantity": "12",
+    "unit_price": "48.64"
+   },
+   {
+    "material": "KT-110",
+    "description": "Spritzgussgehäuse, Größe S",
+    "quantity": "4",
+    "unit_price": "25.60"
+   },
+   {
+    "material": "KT-410",
+    "description": "Führungsschiene, Größe S",
+    "quantity": "14",
+    "unit_price": "52.10"
+   }
+  ],
+  "net": "4907.30",
+  "vat_rate": "19",
+  "vat_amount": "932.39",
+  "gross": "5839.69",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "file": "0157.pdf",
+ "channel": "scan",
+ "layout": "classic",
+ "fields": {
+  "supplier_name": "Muster Metallbau GmbH",
+  "supplier_address": "Musterstraße 12, 00211 Musterhausen",
+  "vat_id": "DE999001011",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "MB-2026-68756",
+  "invoice_date": "2026-11-17",
+  "delivery_date": "2026-11-14",
+  "po_number": "4500007216",
+  "lines": [
+   {
+    "material": "MB-240",
+    "description": "Lochblech, Größe XL",
+    "quantity": "4",
+    "unit_price": "72.54"
+   }
+  ],
+  "net": "290.16",
+  "vat_rate": "19",
+  "vat_amount": "55.13",
+  "gross": "354.29",
+  "exemption_note": null
+ },
+ "planted_error": {
+  "type": "total",
+  "variant": "gross",
+  "duplicate_of": null
+ },
+ "expected": {
+  "decision": "review",
+  "codes": [
+   "TOTAL_MISMATCH"
+  ]
+ }
+}

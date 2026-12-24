@@ -1,0 +1,47 @@
+{
+ "file": "0169.pdf",
+ "channel": "scan",
+ "layout": "dense",
+ "fields": {
+  "supplier_name": "Platzhalter Lebensmittel GmbH",
+  "supplier_address": "Platzhalterweg 5, 00877 Platzhalten",
+  "vat_id": "DE999001078",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "LM-2026-78977",
+  "invoice_date": "2026-11-15",
+  "delivery_date": "2026-11-13",
+  "po_number": "4500005995",
+  "lines": [
+   {
+    "material": "LM-220",
+    "description": "Teebeutel Karton, Größe M",
+    "quantity": "4",
+    "unit_price": "30.03"
+   },
+   {
+    "material": "LM-430",
+    "description": "Vollmilch Karton, Größe L",
+    "quantity": "8",
+    "unit_price": "25.08"
+   }
+  ],
+  "net": "320.76",
+  "vat_rate": "7",
+  "vat_amount": "22.45",
+  "gross": "343.21",
+  "exemption_note": null
+ },
+ "planted_error": {
+  "type": "quantity",
+  "variant": "over_received",
+  "duplicate_of": null
+ },
+ "expected": {
+  "decision": "review",
+  "codes": [
+   "QTY_OVER"
+  ]
+ }
+}

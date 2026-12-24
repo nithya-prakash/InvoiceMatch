@@ -1,0 +1,53 @@
+{
+ "file": "0115.pdf",
+ "channel": "scan",
+ "layout": "modern",
+ "fields": {
+  "supplier_name": "Fiktiv Verpackungen KG",
+  "supplier_address": "Fiktivgasse 7, 00433 Fiktivdorf",
+  "vat_id": "DE999001037",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "VP-2026-82078",
+  "invoice_date": "2026-10-21",
+  "delivery_date": "2026-10-20",
+  "po_number": "4500004737",
+  "lines": [
+   {
+    "material": "VP-340",
+    "description": "Palettenhaube, Größe XL",
+    "quantity": "10",
+    "unit_price": "82.16"
+   },
+   {
+    "material": "VP-230",
+    "description": "Stretchfolie, Größe L",
+    "quantity": "12",
+    "unit_price": "44.46"
+   },
+   {
+    "material": "VP-520",
+    "description": "Holzkiste, Größe M",
+    "quantity": "8",
+    "unit_price": "79.80"
+   },
+   {
+    "material": "VP-440",
+    "description": "Klebeband, Größe XL",
+    "quantity": "12",
+    "unit_price": "5.59"
+   }
+  ],
+  "net": "2060.60",
+  "vat_rate": "19",
+  "vat_amount": "391.51",
+  "gross": "2452.11",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

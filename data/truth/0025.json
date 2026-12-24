@@ -1,0 +1,65 @@
+{
+ "file": "0025.pdf",
+ "channel": "scan",
+ "layout": "modern",
+ "fields": {
+  "supplier_name": "Fantasia Reinigungsbedarf GmbH",
+  "supplier_address": "Fantasiaring 16, 00988 Fantasiental",
+  "vat_id": "DE999001086",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "RB-2026-33777",
+  "invoice_date": "2026-09-03",
+  "delivery_date": "2026-08-30",
+  "po_number": "4500003923",
+  "lines": [
+   {
+    "material": "RB-430",
+    "description": "Müllsack, Größe L",
+    "quantity": "400",
+    "unit_price": "0.67"
+   },
+   {
+    "material": "RB-420",
+    "description": "Müllsack, Größe M",
+    "quantity": "400",
+    "unit_price": "0.49"
+   },
+   {
+    "material": "RB-130",
+    "description": "Industriereiniger, Größe L",
+    "quantity": "12",
+    "unit_price": "64.98"
+   },
+   {
+    "material": "RB-540",
+    "description": "Bodenwischer, Größe XL",
+    "quantity": "4",
+    "unit_price": "106.60"
+   },
+   {
+    "material": "RB-440",
+    "description": "Müllsack, Größe XL",
+    "quantity": "50",
+    "unit_price": "0.91"
+   },
+   {
+    "material": "RB-110",
+    "description": "Industriereiniger, Größe S",
+    "quantity": "14",
+    "unit_price": "34.20"
+   }
+  ],
+  "net": "2194.46",
+  "vat_rate": "19",
+  "vat_amount": "416.95",
+  "gross": "2611.41",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

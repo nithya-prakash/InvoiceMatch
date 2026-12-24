@@ -1,0 +1,107 @@
+{
+ "file": "0086.xml",
+ "channel": "xrechnung_cii",
+ "layout": null,
+ "fields": {
+  "supplier_name": "Musterplast Kunststofftechnik AG",
+  "supplier_address": "Kunstweg 30, 00199 Mustertal",
+  "vat_id": "DE999001094",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "KT-2026-21951",
+  "invoice_date": "2026-10-06",
+  "delivery_date": "2026-10-04",
+  "po_number": "4500006772",
+  "lines": [
+   {
+    "material": "KT-140",
+    "description": "Spritzgussgehäuse, Größe XL",
+    "quantity": "8",
+    "unit_price": "66.56"
+   },
+   {
+    "material": "KT-310",
+    "description": "Abdeckhaube, Größe S",
+    "quantity": "14",
+    "unit_price": "36.40"
+   },
+   {
+    "material": "KT-230",
+    "description": "Dichtring, Größe L",
+    "quantity": "350",
+    "unit_price": "0.51"
+   },
+   {
+    "material": "KT-330",
+    "description": "Abdeckhaube, Größe L",
+    "quantity": "16",
+    "unit_price": "69.16"
+   },
+   {
+    "material": "KT-540",
+    "description": "Griffschale, Größe XL",
+    "quantity": "10",
+    "unit_price": "12.61"
+   },
+   {
+    "material": "KT-120",
+    "description": "Spritzgussgehäuse, Größe M",
+    "quantity": "16",
+    "unit_price": "35.84"
+   },
+   {
+    "material": "KT-220",
+    "description": "Dichtring, Größe M",
+    "quantity": "100",
+    "unit_price": "0.38"
+   },
+   {
+    "material": "KT-320",
+    "description": "Abdeckhaube, Größe M",
+    "quantity": "10",
+    "unit_price": "50.96"
+   },
+   {
+    "material": "KT-440",
+    "description": "Führungsschiene, Größe XL",
+    "quantity": "16",
+    "unit_price": "135.46"
+   },
+   {
+    "material": "KT-240",
+    "description": "Dichtring, Größe XL",
+    "quantity": "200",
+    "unit_price": "0.70"
+   },
+   {
+    "material": "KT-530",
+    "description": "Griffschale, Größe L",
+    "quantity": "6",
+    "unit_price": "9.22"
+   },
+   {
+    "material": "KT-510",
+    "description": "Griffschale, Größe S",
+    "quantity": "200",
+    "unit_price": "4.85"
+   }
+  ],
+  "net": "6906.96",
+  "vat_rate": "16",
+  "vat_amount": "1105.11",
+  "gross": "8012.07",
+  "exemption_note": null
+ },
+ "planted_error": {
+  "type": "vat",
+  "variant": "rate_16",
+  "duplicate_of": null
+ },
+ "expected": {
+  "decision": "review",
+  "codes": [
+   "VAT_MISMATCH"
+  ]
+ }
+}

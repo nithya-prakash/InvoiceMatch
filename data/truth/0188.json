@@ -1,0 +1,47 @@
+{
+ "file": "0188.xml",
+ "channel": "xrechnung_ubl",
+ "layout": null,
+ "fields": {
+  "supplier_name": "Probe Bürobedarf GmbH",
+  "supplier_address": "Probeplatz 3, 00544 Probstadt",
+  "vat_id": "DE999001045",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "BB-2026-34732",
+  "invoice_date": "2026-09-21",
+  "delivery_date": "2026-09-15",
+  "po_number": "4500002110",
+  "lines": [
+   {
+    "material": "BB-320",
+    "description": "Ordner, Größe M",
+    "quantity": "300",
+    "unit_price": "3.29"
+   },
+   {
+    "material": "BB-520",
+    "description": "Whiteboard, Größe M",
+    "quantity": "6",
+    "unit_price": "156.80"
+   },
+   {
+    "material": "BB-540",
+    "description": "Whiteboard, Größe XL",
+    "quantity": "14",
+    "unit_price": "291.20"
+   }
+  ],
+  "net": "6004.60",
+  "vat_rate": "19",
+  "vat_amount": "1140.87",
+  "gross": "7145.47",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

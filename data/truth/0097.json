@@ -1,0 +1,53 @@
+{
+ "file": "0097.pdf",
+ "channel": "digital",
+ "layout": "modern",
+ "fields": {
+  "supplier_name": "Fiktiv Verpackungen KG",
+  "supplier_address": "Fiktivgasse 7, 00433 Fiktivdorf",
+  "vat_id": "DE999001037",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "VP-2026-60019",
+  "invoice_date": "2026-09-06",
+  "delivery_date": "2026-09-02",
+  "po_number": "4500003072",
+  "lines": [
+   {
+    "material": "VP-240",
+    "description": "Stretchfolie, Größe XL",
+    "quantity": "4",
+    "unit_price": "60.84"
+   },
+   {
+    "material": "VP-220",
+    "description": "Stretchfolie, Größe M",
+    "quantity": "20",
+    "unit_price": "32.76"
+   },
+   {
+    "material": "VP-430",
+    "description": "Klebeband, Größe L",
+    "quantity": "400",
+    "unit_price": "4.09"
+   },
+   {
+    "material": "VP-230",
+    "description": "Stretchfolie, Größe L",
+    "quantity": "20",
+    "unit_price": "44.46"
+   }
+  ],
+  "net": "3423.76",
+  "vat_rate": "19",
+  "vat_amount": "650.51",
+  "gross": "4074.27",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

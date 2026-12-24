@@ -1,0 +1,41 @@
+{
+ "file": "0130.pdf",
+ "channel": "digital",
+ "layout": "dense",
+ "fields": {
+  "supplier_name": "Probe Bürobedarf GmbH",
+  "supplier_address": "Probeplatz 3, 00544 Probstadt",
+  "vat_id": null,
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "BB-2026-73081",
+  "invoice_date": "2026-09-24",
+  "delivery_date": "2026-09-23",
+  "po_number": "4500007475",
+  "lines": [
+   {
+    "material": "BB-530",
+    "description": "Whiteboard, Größe L",
+    "quantity": "18",
+    "unit_price": "212.80"
+   }
+  ],
+  "net": "3830.40",
+  "vat_rate": "19",
+  "vat_amount": "727.78",
+  "gross": "4558.18",
+  "exemption_note": null
+ },
+ "planted_error": {
+  "type": "missing_field",
+  "variant": "tax_id",
+  "duplicate_of": null
+ },
+ "expected": {
+  "decision": "review",
+  "codes": [
+   "MISSING_MANDATORY_FIELD"
+  ]
+ }
+}

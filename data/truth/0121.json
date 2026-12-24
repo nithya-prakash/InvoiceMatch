@@ -1,0 +1,89 @@
+{
+ "file": "0121.pdf",
+ "channel": "zugferd",
+ "layout": "twopage",
+ "fields": {
+  "supplier_name": "Phantasie Werkzeuge GmbH & Co. KG",
+  "supplier_address": "Phantasieweg 21, 00655 Phantasiehafen",
+  "vat_id": "DE999001053",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "WZ-2026-63439",
+  "invoice_date": "2026-11-08",
+  "delivery_date": "2026-11-05",
+  "po_number": "4500003479",
+  "lines": [
+   {
+    "material": "WZ-110",
+    "description": "Hartmetallbohrer, Größe S",
+    "quantity": "18",
+    "unit_price": "42.80"
+   },
+   {
+    "material": "WZ-330",
+    "description": "Drehmomentschlüssel, Größe L",
+    "quantity": "16",
+    "unit_price": "254.60"
+   },
+   {
+    "material": "WZ-220",
+    "description": "Wendeschneidplatte, Größe M",
+    "quantity": "4",
+    "unit_price": "13.65"
+   },
+   {
+    "material": "WZ-430",
+    "description": "Sägeblatt, Größe L",
+    "quantity": "4",
+    "unit_price": "41.04"
+   },
+   {
+    "material": "WZ-140",
+    "description": "Hartmetallbohrer, Größe XL",
+    "quantity": "6",
+    "unit_price": "111.28"
+   },
+   {
+    "material": "WZ-440",
+    "description": "Sägeblatt, Größe XL",
+    "quantity": "2",
+    "unit_price": "56.16"
+   },
+   {
+    "material": "WZ-530",
+    "description": "Feile, Größe L",
+    "quantity": "20",
+    "unit_price": "13.87"
+   },
+   {
+    "material": "WZ-240",
+    "description": "Wendeschneidplatte, Größe XL",
+    "quantity": "18",
+    "unit_price": "25.35"
+   },
+   {
+    "material": "WZ-130",
+    "description": "Hartmetallbohrer, Größe L",
+    "quantity": "10",
+    "unit_price": "81.32"
+   },
+   {
+    "material": "WZ-320",
+    "description": "Drehmomentschlüssel, Größe M",
+    "quantity": "6",
+    "unit_price": "187.60"
+   }
+  ],
+  "net": "8515.26",
+  "vat_rate": "19",
+  "vat_amount": "1617.90",
+  "gross": "10133.16",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

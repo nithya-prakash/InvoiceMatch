@@ -1,0 +1,47 @@
+{
+ "file": "0135.pdf",
+ "channel": "scan",
+ "layout": "modern",
+ "fields": {
+  "supplier_name": "Fantasia Reinigungsbedarf GmbH",
+  "supplier_address": "Fantasiaring 16, 00988 Fantasiental",
+  "vat_id": "DE999001086",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "RB-2026-99808",
+  "invoice_date": "2026-11-27",
+  "delivery_date": "2026-11-23",
+  "po_number": "4500004589",
+  "lines": [
+   {
+    "material": "RB-520",
+    "description": "Bodenwischer, Größe M",
+    "quantity": "12",
+    "unit_price": "57.40"
+   },
+   {
+    "material": "RB-240",
+    "description": "Putztuchrolle, Größe XL",
+    "quantity": "20",
+    "unit_price": "57.46"
+   },
+   {
+    "material": "RB-120",
+    "description": "Industriereiniger, Größe M",
+    "quantity": "16",
+    "unit_price": "47.88"
+   }
+  ],
+  "net": "2604.08",
+  "vat_rate": "19",
+  "vat_amount": "494.78",
+  "gross": "3098.86",
+  "exemption_note": null
+ },
+ "planted_error": null,
+ "expected": {
+  "decision": "auto_approve",
+  "codes": []
+ }
+}

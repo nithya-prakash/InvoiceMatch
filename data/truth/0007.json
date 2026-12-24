@@ -1,0 +1,41 @@
+{
+ "file": "0007.xml",
+ "channel": "xrechnung_ubl",
+ "layout": null,
+ "fields": {
+  "supplier_name": "Fiktiv Verpackungen KG",
+  "supplier_address": "Fiktivgasse 7, 00433 Fiktivdorf",
+  "vat_id": "DE999001037",
+  "tax_number": null,
+  "buyer_name": "Musterwerk Maschinenbau GmbH",
+  "buyer_address": "Musterallee 1, 00100 Musterstadt",
+  "invoice_number": "VP-2026-92373",
+  "invoice_date": "2026-09-22",
+  "delivery_date": "2026-09-18",
+  "po_number": "4500005773",
+  "lines": [
+   {
+    "material": "VP-210",
+    "description": "Stretchfolie, Größe S",
+    "quantity": "4",
+    "unit_price": "23.40"
+   }
+  ],
+  "net": "93.60",
+  "vat_rate": "19",
+  "vat_amount": "17.78",
+  "gross": "111.38",
+  "exemption_note": null
+ },
+ "planted_error": {
+  "type": "quantity",
+  "variant": "over_received",
+  "duplicate_of": null
+ },
+ "expected": {
+  "decision": "review",
+  "codes": [
+   "QTY_OVER"
+  ]
+ }
+}
