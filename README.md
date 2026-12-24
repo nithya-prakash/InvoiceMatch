@@ -1,6 +1,6 @@
 # InvoiceMatch
 
-Invoice-to-PO matching for German accounts payable. It reads supplier invoices (PDF, ZUGFeRD, XRechnung), checks them against § 14 UStG and the purchase order, books the clean ones into a DATEV file and sends everything else to a person. A portfolio project, not a product.
+InvoiceMatch checks German supplier invoices against purchase orders. It reads PDFs and e-invoices (ZUGFeRD, XRechnung), checks the fields § 14 UStG asks for, and compares every line with what was ordered and received. Clean invoices are booked into a DATEV file. The rest wait on a review screen until someone decides. This is a portfolio project.
 
 > **What is real and what is not:** all companies, people and invoices are made up. The 140 PDF invoices were processed using the real Azure Document Intelligence service. The resulting responses are saved in the repository so the demo and tests can run without credentials. The purchase orders in the results are **local files in SAP OData format, not live SAP orders**; a separate client for the SAP sandbox exists and is described below.
 
@@ -38,9 +38,11 @@ The most important number is false approvals: wrong invoices approved without a 
 | Line description | 371 of 371 | 434 of 443 | 371 of 371 |
 | Clean invoices approved | 36 of 36 | 40 of 42 | 41 of 42 |
 
-- **E-invoices need no OCR** and had no reading error, so every clean one was approved.
-- **The three clean invoices that went to review:** in two, Azure returned no material number for some lines, and descriptions like "Größe L" and "Größe XL" are too similar to match safely. In one, the order number was read with confidence 0.78, below the limit of 0.80. The rules were not loosened to win these back.
-- **These numbers are optimistic.** The invoices come from a generator with four layouts, and the "scans" are only slightly rotated and noisy. Real paper would read worse.
+E-invoices skip OCR completely, had no reading errors, and every clean one was approved.
+
+Three clean invoices still ended up in review. In two of them Azure returned no material number for some lines, and descriptions like "Größe L" and "Größe XL" are too similar to match safely. In the third, the order number was read with confidence 0.78, just under the limit of 0.80. I left the rules as they were, since loosening them for three invoices would only tune them to my own test data.
+
+Expect worse numbers on real paper. My invoices come from a generator with four layouts, and the "scans" are only slightly rotated and noisy.
 
 <details><summary>Recall per exception type</summary>
 
@@ -121,14 +123,18 @@ Only new PDFs need Azure. Put `AZURE_DI_ENDPOINT` and `AZURE_DI_KEY` into a git-
 
 ## Design decisions
 
-- **Fail closed.** A missing value, a crashed check, SAP or Azure being down, or an unreadable file all lead to review. While one file is unread, later invoices wait too, because they could be duplicates of it.
-- **The ground truth never touches the pipeline.** The generator writes the expected result from its own scenario, and separate test code recalculates every invoice.
-- **Money is `Decimal` everywhere.** Azure returns amounts as floats, so they are taken from the printed text instead.
-- **Low confidence on table lines is accepted only with proof:** quantity × price must give every line total, and the lines must add up to the net amount to the cent. Azure often scores correct table cells low.
-- **Services sit behind small interfaces.** Local orders, the SAP sandbox and recorded answers are interchangeable, which is why CI runs without keys.
-- **The audit log is the only state.** Every entry carries the hash of the one before it, and a separate checkpoint file shows when entries are missing at the end.
-- **Each invoice is exported to DATEV once.** Every export gets a new number and holds only what no earlier export had. Finished files are never written again.
-- **Untrusted input.** XML with a DOCTYPE is refused, files have a size limit, PDFs are shown as pictures, and Excel never reads invoice text as a formula.
+The goal behind most of the code is that a wrong invoice should never be approved. If a value is missing, a check crashes, or SAP or Azure is down, the invoice goes to review. An unreadable file even holds up the invoices after it, because any of them could be its duplicate. That is strict, and one broken file can block a whole batch until someone deals with it.
+
+The generator writes the expected result for each invoice from its own scenario and never imports pipeline code. Separate test code recalculates every invoice, so a bug in the checks can't hide in the ground truth.
+
+Some smaller choices:
+
+- Amounts are `Decimal` throughout. Azure returns floats, so I parse the printed text instead.
+- Azure often gives low confidence to table cells it has read correctly. I accept those only if quantity × price matches every line total and the lines add up to the net amount to the cent.
+- Orders and PDF reading sit behind small interfaces. That is how CI runs without keys: it uses local orders and saved Azure answers.
+- DATEV and Excel output come from the audit log. Its entries are chained by hash, and a checkpoint file shows if entries are missing at the end.
+- An invoice is exported to DATEV once. Each export gets a new number, and finished files are never rewritten.
+- Invoices count as untrusted input: XML with a DOCTYPE is refused, file size is limited, PDFs are shown as pictures, and Excel treats invoice text as plain text.
 
 ## Compliance notes
 
@@ -138,16 +144,17 @@ Only new PDFs need Azure. Put `AZURE_DI_ENDPOINT` and `AZURE_DI_KEY` into a git-
 
 ## Limitations
 
-- Synthetic data only, made by the person who built the pipeline. There is no independent test set, each faulty invoice has only one error, and other kinds of errors or fraud were not tested.
-- The scans are easy: four layouts, slight rotation and noise, no stamps, handwriting or photos.
-- No run against a productive SAP system. The automated tests use made-up SAP answers, so they would not notice if SAP changed its format. SAP sandbox suppliers have no DATEV creditor number, so their invoices always go to review.
-- The DATEV files follow the published format but were not imported into a real DATEV system. The program cannot stop someone from importing the same file twice.
-- Passing the KoSIT validator is a technical check of the XML, not a certification. The pipeline itself does not run it on incoming invoices. The ZUGFeRD PDFs were not checked for PDF/A-3.
-- Credit notes, foreign currency and invoices with several VAT rates always go to review.
-- A reviewer cannot correct a misread field, only approve or reject.
-- **The review screen is a local demonstration.** It has no login, roles or encryption, only answers on the same computer, and does not verify the reviewer's name. Do not put it on a network.
-- The audit log shows tampering, it does not prevent it. Someone who can rewrite the log and its checkpoint together leaves no trace, unless the last hash, which every run prints, is kept elsewhere.
-- The notes on the AI Act, GoBD and GDPR are my own reading, not legal advice.
+**Data.** Everything is synthetic, and I made both the data and the pipeline, so there is no independent test set. The scans are easy: no stamps, handwriting or photos. Each faulty invoice has exactly one error. I didn't test combinations, other kinds of errors, or fraud.
+
+**SAP and DATEV.** Neither has been tried with a productive system. The SAP tests use made-up answers and wouldn't notice a change in SAP's format. Suppliers from the SAP sandbox have no DATEV creditor number, so their invoices always go to review. The DATEV files follow the published format, but I never imported one into DATEV, and nothing stops a person from importing the same file twice.
+
+**E-invoices.** The KoSIT validator is a technical check of the XML and doesn't certify anything. I ran it on the sample invoices; the pipeline doesn't run it on incoming ones. The ZUGFeRD PDFs weren't checked for PDF/A-3.
+
+**Scope.** Credit notes, foreign currency and invoices with several VAT rates always go to review. Reviewers can approve or reject, but can't correct a misread field.
+
+**Security.** The review screen is a local demonstration and must not be put on a network. It only answers on the same computer, has no login, roles or encryption, and doesn't verify the reviewer's name. The audit log makes tampering visible but can't prevent it: someone who rewrites both the log and its checkpoint leaves no trace, unless the last hash, which every run prints, is kept elsewhere.
+
+The notes on the AI Act, GoBD and GDPR are my own reading and no legal advice.
 
 ## License
 
