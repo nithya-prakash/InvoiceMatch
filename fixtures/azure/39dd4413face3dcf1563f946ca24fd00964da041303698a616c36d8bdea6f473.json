@@ -1,0 +1,188 @@
+{
+ "pages": 1,
+ "content": "Platzhalter Lebensmittel GmbH\nPlatzhalter Lebensmittel GmbH · Platzhalterweg 5, 00877 Platzhalten\nMusterwerk Maschinenbau GmbH\nMusterallee 1\n00100 Musterstadt\nRechnung\nBeleg-Nr .:\nLM-2026-78019\nBelegdatum:\n10.09.2026\nLieferdatum:\n08.09.2026\nBestell-Nr .:\n4500002221\nPos.\nMaterial-Nr.\nMenge Bezeichnung\nE-Preis\nG-Preis\n1\nLM-310\n400 Stk Haferkekse, Größe S\n3,10\n1.240,00\n2\nLM-320\n400 Stk Haferkekse, Größe M\n4,34\n1.736,00\n3\nLM-140\n4 Stk Kaffeebohnen, Größe XL\n62,14\n248,56\n4\nLM-340\n18 Stk Haferkekse, Größe XL\n8,06\n145,08\nNettobetrag\n3.369,64 €\nUmsatzsteuer 7 %\n235,87 €\nRechnungsbetrag\n3.605,51 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nPlatzhalter Lebensmittel GmbH · Platzhalterweg 5, 00877 Platzhalten · USt-IdNr. DE999001078\nIBAN DE86000000000000070007 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.926
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.937
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.937
+  },
+  "InvoiceDate": {
+   "content": "10.09.2026",
+   "confidence": 0.969
+  },
+  "InvoiceId": {
+   "content": "LM-2026-78019",
+   "confidence": 0.966
+  },
+  "InvoiceTotal": {
+   "content": "3.605,51 €",
+   "confidence": 0.942
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "1.240,00",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Haferkekse, Größe S",
+     "confidence": 0.952
+    },
+    "ProductCode": {
+     "content": "LM-310",
+     "confidence": 0.599
+    },
+    "Quantity": {
+     "content": "400",
+     "confidence": 0.956
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.955
+    },
+    "UnitPrice": {
+     "content": "3,10",
+     "confidence": 0.958
+    }
+   },
+   {
+    "Amount": {
+     "content": "1.736,00",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Haferkekse, Größe M",
+     "confidence": 0.951
+    },
+    "ProductCode": {
+     "content": "LM-320",
+     "confidence": 0.599
+    },
+    "Quantity": {
+     "content": "400",
+     "confidence": 0.956
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.954
+    },
+    "UnitPrice": {
+     "content": "4,34",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "248,56",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Kaffeebohnen, Größe XL",
+     "confidence": 0.952
+    },
+    "ProductCode": {
+     "content": "LM-140",
+     "confidence": 0.606
+    },
+    "Quantity": {
+     "content": "4",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.955
+    },
+    "UnitPrice": {
+     "content": "62,14",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "145,08",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Haferkekse, Größe XL",
+     "confidence": 0.952
+    },
+    "ProductCode": {
+     "content": "LM-340",
+     "confidence": 0.612
+    },
+    "Quantity": {
+     "content": "18",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.956
+    },
+    "UnitPrice": {
+     "content": "8,06",
+     "confidence": 0.957
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE86000000000000070007",
+     "confidence": 0.988
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.59
+  },
+  "PurchaseOrder": {
+   "content": "4500002221",
+   "confidence": 0.936
+  },
+  "SubTotal": {
+   "content": "3.369,64 €",
+   "confidence": 0.943
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "235,87 €",
+     "confidence": 0.952
+    },
+    "Rate": {
+     "content": "7 %",
+     "confidence": 0.951
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "235,87 €",
+   "confidence": 0.941
+  },
+  "VendorAddress": {
+   "content": "Platzhalterweg 5, 00877 Platzhalten",
+   "confidence": 0.926
+  },
+  "VendorAddressRecipient": {
+   "content": "Platzhalter Lebensmittel GmbH",
+   "confidence": 0.937
+  },
+  "VendorName": {
+   "content": "Platzhalter Lebensmittel GmbH",
+   "confidence": 0.932
+  },
+  "VendorTaxId": {
+   "content": "DE999001078",
+   "confidence": 0.957
+  }
+ }
+}

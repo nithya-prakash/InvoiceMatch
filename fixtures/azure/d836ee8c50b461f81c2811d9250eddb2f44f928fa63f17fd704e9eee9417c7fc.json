@@ -1,0 +1,162 @@
+{
+ "pages": 1,
+ "content": "Fantasia Reinigungsbedarf GmbH\nFantasia Reinigungsbedarf GmbH · Fantasiaring 16, 00988 Fantasiental\nMusterwerk Maschinenbau GmbH\nRechnung Nr .:\nRB-2026-66608\nMusterallee 1\nDatum:\n27.10.2026\n00100 Musterstadt\nLeistungsdatum:\n21.10.2026\nIhre Bestellung:\n4500005847\nRechnung\nPos. Bezeichnung\nMaterial-Nr.\nMenge\nEinzelpreis\nBetrag\n1\nIndustriereiniger, Größe XL\nRB-140\n6 Stk\n88,92\n533,52\n2\nMüllsack, Größe S\nRB-410\n200 Stk\n0,35\n70,00\n3\nHandschuhe, Größe S\nRB-310\n4 Stk\n8,90\n35,60\nNettobetrag\n639,12 €\nUmsatzsteuer 19 %\n121,43 €\nRechnungsbetrag\n760,55 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nFantasia Reinigungsbedarf GmbH · Fantasiaring 16, 00988 Fantasiental · USt-IdNr. DE999001086\nIBAN DE59000000000000070008 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.935
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.94
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.94
+  },
+  "InvoiceDate": {
+   "content": "27.10.2026",
+   "confidence": 0.974
+  },
+  "InvoiceId": {
+   "content": "RB-2026-66608",
+   "confidence": 0.974
+  },
+  "InvoiceTotal": {
+   "content": "760,55 €",
+   "confidence": 0.95
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "533,52",
+     "confidence": 0.958
+    },
+    "Description": {
+     "content": "Industriereiniger, Größe XL",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "RB-140",
+     "confidence": 0.956
+    },
+    "Quantity": {
+     "content": "6",
+     "confidence": 0.958
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.749
+    },
+    "UnitPrice": {
+     "content": "88,92",
+     "confidence": 0.958
+    }
+   },
+   {
+    "Amount": {
+     "content": "70,00",
+     "confidence": 0.958
+    },
+    "Description": {
+     "content": "Müllsack, Größe S",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "RB-410",
+     "confidence": 0.956
+    },
+    "Quantity": {
+     "content": "200",
+     "confidence": 0.958
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.719
+    },
+    "UnitPrice": {
+     "content": "0,35",
+     "confidence": 0.958
+    }
+   },
+   {
+    "Amount": {
+     "content": "35,60",
+     "confidence": 0.958
+    },
+    "Description": {
+     "content": "Handschuhe, Größe S",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "RB-310",
+     "confidence": 0.955
+    },
+    "Quantity": {
+     "content": "4",
+     "confidence": 0.958
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.718
+    },
+    "UnitPrice": {
+     "content": "8,90",
+     "confidence": 0.958
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE59000000000000070008",
+     "confidence": 0.984
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.786
+  },
+  "PurchaseOrder": {
+   "content": "4500005847",
+   "confidence": 0.964
+  },
+  "SubTotal": {
+   "content": "639,12 €",
+   "confidence": 0.956
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "121,43 €",
+     "confidence": 0.957
+    },
+    "Rate": {
+     "content": "19 %",
+     "confidence": 0.957
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "121,43 €",
+   "confidence": 0.95
+  },
+  "VendorAddress": {
+   "content": "Fantasiaring 16, 00988 Fantasiental",
+   "confidence": 0.936
+  },
+  "VendorAddressRecipient": {
+   "content": "Fantasia Reinigungsbedarf GmbH",
+   "confidence": 0.94
+  },
+  "VendorName": {
+   "content": "Fantasia Reinigungsbedarf GmbH",
+   "confidence": 0.938
+  },
+  "VendorTaxId": {
+   "content": "DE999001086",
+   "confidence": 0.967
+  }
+ }
+}

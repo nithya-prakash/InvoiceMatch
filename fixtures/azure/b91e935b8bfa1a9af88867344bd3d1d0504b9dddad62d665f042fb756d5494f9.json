@@ -1,0 +1,110 @@
+{
+ "pages": 1,
+ "content": "Platzhalter Lebensmittel GmbH\nPlatzhalter Lebensmittel GmbH · Platzhalterweg 5, 00877 Platzhalten\nMusterwerk Maschinenbau GmbH\nMusterallee 1\n00100 Musterstadt\nRechnung\nBeleg-Nr .:\nLM-2026-83642\nBelegdatum:\n20.10.2026\nLieferdatum:\n14.10.2026\nBestell-Nr .:\n4500004219\nPos.\nMaterial-Nr.\nMenge Bezeichnung\nE-Preis\nG-Preis\n1\nLM-210\n16 Stk Teebeutel Karton, Größe S\n21,45\n343,20\nNettobetrag\n343,20 €\nUmsatzsteuer 7 %\n24,02 €\nRechnungsbetrag\n367,22 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nPlatzhalter Lebensmittel GmbH . Platzhalterweg 5, 00877 Platzhalten . USt-IdNr. DE999001078\nIBAN DE86000000000000070007 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.931
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.939
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.939
+  },
+  "InvoiceDate": {
+   "content": "20.10.2026",
+   "confidence": 0.981
+  },
+  "InvoiceId": {
+   "content": "LM-2026-83642",
+   "confidence": 0.976
+  },
+  "InvoiceTotal": {
+   "content": "367,22 €",
+   "confidence": 0.952
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "343,20",
+     "confidence": 0.875
+    },
+    "Description": {
+     "content": "Teebeutel Karton, Größe S",
+     "confidence": 0.841
+    },
+    "ProductCode": {
+     "content": "LM-210",
+     "confidence": 0.372
+    },
+    "Quantity": {
+     "content": "16",
+     "confidence": 0.87
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.86
+    },
+    "UnitPrice": {
+     "content": "21,45",
+     "confidence": 0.874
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE86000000000000070007",
+     "confidence": 0.986
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.748
+  },
+  "PurchaseOrder": {
+   "content": "4500004219",
+   "confidence": 0.969
+  },
+  "SubTotal": {
+   "content": "343,20 €",
+   "confidence": 0.952
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "24,02 €",
+     "confidence": 0.852
+    },
+    "Rate": {
+     "content": "7 %",
+     "confidence": 0.852
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "24,02 €",
+   "confidence": 0.95
+  },
+  "VendorAddress": {
+   "content": "Platzhalterweg 5, 00877 Platzhalten",
+   "confidence": 0.934
+  },
+  "VendorAddressRecipient": {
+   "content": "Platzhalter Lebensmittel GmbH",
+   "confidence": 0.94
+  },
+  "VendorName": {
+   "content": "Platzhalter Lebensmittel GmbH",
+   "confidence": 0.938
+  },
+  "VendorTaxId": {
+   "content": "DE999001078",
+   "confidence": 0.974
+  }
+ }
+}

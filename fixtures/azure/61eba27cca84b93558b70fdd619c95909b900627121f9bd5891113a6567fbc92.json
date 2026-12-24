@@ -1,0 +1,402 @@
+{
+ "pages": 2,
+ "content": "Musterplast Kunststofftechnik AG\nMusterplast Kunststofftechnik AG . Kunstweg 30, 00199 Mustertal\nMusterwerk Maschinenbau GmbH\nRechnungs-Nr .:\nKT-2026-34313\nMusterallee 1\nRechnungsdatum:\n04.09.2026\n00100 Musterstadt\nTag der Lieferung:\n29.08.2026\nBestellnummer:\n4500001629\nRechnung\nPos.\nMaterial-Nr.\nBezeichnung\nMenge\nEinzelpreis\nGesamt\n1\nKT-220\nDichtring, Größe M\n500 Stk\n0,38\n190,00\n2\nKT-340\nAbdeckhaube, Größe XL\n10 Stk\n94,64\n946,40\n3\nKT-520\nGriffschale, Größe M\n18 Stk\n6,79\n122,22\n4\nKT-230\nDichtring, Größe L\n150 Stk\n0,51\n76,50\n5\nKT-140\nSpritzgussgehäuse, Größe XL\n4 Stk\n66,56\n266,24\n6\nKT-320\nAbdeckhaube, Größe M\n10 Stk\n50,96\n509,60\n7\nKT-530\nGriffschale, Größe L\n4 Stk\n9,22\n36,88\n8\nKT-210\nDichtring, Größe S\n350 Stk\n0,27\n94,50\n9\nKT-310\nAbdeckhaube, Größe S\n6 Stk\n36,40\n218,40\nÜbertrag 2.460,74 €\nMusterplast Kunststofftechnik AG · Kunstweg 30, 00199 Mustertal · USt-IdNr. DE999001094\nIBAN DE32000000000000070009 · Seite 1\nMusterplast Kunststofftechnik AG . Rechnung KT-2026-34313 . Seite 2\nÜbertrag 2.460,74 €\nPos.\nMaterial-Nr.\nBezeichnung\nMenge\nEinzelpreis\nGesamt\n10\nKT-430\nFührungsschiene, Größe L\n4 Stk\n98,99\n395,96\n11\nKT-440\nFührungsschiene, Größe XL\n2 Stk\n135,46\n270,92\n12\nKT-410\nFührungsschiene, Größe S\n12 Stk\n52,10\n625,20\nNettobetrag\n3.752,82 €\nUmsatzsteuer 19 %\n713,04 €\nRechnungsbetrag\n4.465,86 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nMusterplast Kunststofftechnik AG . Kunstweg 30, 00199 Mustertal . USt-IdNr. DE999001094\nIBAN DE32000000000000070009 · Seite 2",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.928
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "InvoiceDate": {
+   "content": "04.09.2026",
+   "confidence": 0.975
+  },
+  "InvoiceId": {
+   "content": "KT-2026-34313",
+   "confidence": 0.975
+  },
+  "InvoiceTotal": {
+   "content": "4.465,86 €",
+   "confidence": 0.95
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "190,00",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Dichtring, Größe M",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "KT-220",
+     "confidence": 0.772
+    },
+    "Quantity": {
+     "content": "500",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.744
+    },
+    "UnitPrice": {
+     "content": "0,38",
+     "confidence": 0.958
+    }
+   },
+   {
+    "Amount": {
+     "content": "946,40",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Abdeckhaube, Größe XL",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "KT-340",
+     "confidence": 0.783
+    },
+    "Quantity": {
+     "content": "10",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.634
+    },
+    "UnitPrice": {
+     "content": "94,64",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "122,22",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Griffschale, Größe M",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "KT-520",
+     "confidence": 0.788
+    },
+    "Quantity": {
+     "content": "18",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.631
+    },
+    "UnitPrice": {
+     "content": "6,79",
+     "confidence": 0.958
+    }
+   },
+   {
+    "Amount": {
+     "content": "76,50",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Dichtring, Größe L",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "KT-230",
+     "confidence": 0.776
+    },
+    "Quantity": {
+     "content": "150",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.668
+    },
+    "UnitPrice": {
+     "content": "0,51",
+     "confidence": 0.958
+    }
+   },
+   {
+    "Amount": {
+     "content": "266,24",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Spritzgussgehäuse, Größe XL",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "KT-140",
+     "confidence": 0.781
+    },
+    "Quantity": {
+     "content": "4",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.63
+    },
+    "UnitPrice": {
+     "content": "66,56",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "509,60",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Abdeckhaube, Größe M",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "KT-320",
+     "confidence": 0.767
+    },
+    "Quantity": {
+     "content": "10",
+     "confidence": 0.958
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.637
+    },
+    "UnitPrice": {
+     "content": "50,96",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "36,88",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Griffschale, Größe L",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "KT-530",
+     "confidence": 0.774
+    },
+    "Quantity": {
+     "content": "4",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.63
+    },
+    "UnitPrice": {
+     "content": "9,22",
+     "confidence": 0.958
+    }
+   },
+   {
+    "Amount": {
+     "content": "94,50",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Dichtring, Größe S",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "KT-210",
+     "confidence": 0.78
+    },
+    "Quantity": {
+     "content": "350",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.67
+    },
+    "UnitPrice": {
+     "content": "0,27",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "218,40",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Abdeckhaube, Größe S",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "KT-310",
+     "confidence": 0.944
+    },
+    "Quantity": {
+     "content": "6",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.661
+    },
+    "UnitPrice": {
+     "content": "36,40",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "395,96",
+     "confidence": 0.978
+    },
+    "Description": {
+     "content": "Führungsschiene, Größe L",
+     "confidence": 0.97
+    },
+    "ProductCode": {
+     "content": "KT-430",
+     "confidence": 0.971
+    },
+    "Quantity": {
+     "content": "4",
+     "confidence": 0.978
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.976
+    },
+    "UnitPrice": {
+     "content": "98,99",
+     "confidence": 0.978
+    }
+   },
+   {
+    "Amount": {
+     "content": "270,92",
+     "confidence": 0.978
+    },
+    "Description": {
+     "content": "Führungsschiene, Größe XL",
+     "confidence": 0.97
+    },
+    "ProductCode": {
+     "content": "KT-440",
+     "confidence": 0.902
+    },
+    "Quantity": {
+     "content": "2",
+     "confidence": 0.978
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.976
+    },
+    "UnitPrice": {
+     "content": "135,46",
+     "confidence": 0.978
+    }
+   },
+   {
+    "Amount": {
+     "content": "625,20",
+     "confidence": 0.978
+    },
+    "Description": {
+     "content": "Führungsschiene, Größe S",
+     "confidence": 0.97
+    },
+    "ProductCode": {
+     "content": "KT-410",
+     "confidence": 0.972
+    },
+    "Quantity": {
+     "content": "12",
+     "confidence": 0.978
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.976
+    },
+    "UnitPrice": {
+     "content": "52,10",
+     "confidence": 0.978
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE32000000000000070009",
+     "confidence": 0.991
+    }
+   },
+   {
+    "IBAN": {
+     "content": "DE32000000000000070009",
+     "confidence": 0.982
+    }
+   }
+  ],
+  "PurchaseOrder": {
+   "content": "4500001629",
+   "confidence": 0.971
+  },
+  "VendorAddress": {
+   "content": "Kunstweg 30, 00199 Mustertal",
+   "confidence": 0.929
+  },
+  "VendorAddressRecipient": {
+   "content": "Musterplast Kunststofftechnik AG",
+   "confidence": 0.938
+  },
+  "VendorName": {
+   "content": "Musterplast Kunststofftechnik AG",
+   "confidence": 0.938
+  },
+  "VendorTaxId": {
+   "content": "DE999001094",
+   "confidence": 0.959
+  },
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.72
+  },
+  "SubTotal": {
+   "content": "3.752,82 €",
+   "confidence": 0.95
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "713,04 €",
+     "confidence": 0.971
+    },
+    "Rate": {
+     "content": "19 %",
+     "confidence": 0.971
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "713,04 €",
+   "confidence": 0.95
+  }
+ }
+}

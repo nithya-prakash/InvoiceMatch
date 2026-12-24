@@ -1,0 +1,136 @@
+{
+ "pages": 1,
+ "content": "Platzhalter Lebensmittel GmbH\nPlatzhalter Lebensmittel GmbH · Platzhalterweg 5, 00877 Platzhalten\nMusterwerk Maschinenbau GmbH\nMusterallee 1\n00100 Musterstadt\nRechnung\nBeleg-Nr .:\nLM-2026-44916\nBelegdatum:\n02.10.2026\nLieferdatum:\n29.09.2026\nBestell-Nr .:\n4500003220\nPos.\nMaterial-Nr.\nMenge Bezeichnung\nE-Preis\nG-Preis\n1\nLM-120\n6 Stk Kaffeebohnen, Größe M\n33,46\n200,76\n2\nLM-310\n450 Stk Haferkekse, Größe S\n3,10\n1.395,00\nNettobetrag\n1.595,76 €\nUmsatzsteuer 7 %\n111,70 €\nRechnungsbetrag\n1.707,46 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nPlatzhalter Lebensmittel GmbH . Platzhalterweg 5, 00877 Platzhalten . USt-IdNr. DE999001078\nIBAN DE86000000000000070007 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.93
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.939
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.939
+  },
+  "InvoiceDate": {
+   "content": "02.10.2026",
+   "confidence": 0.976
+  },
+  "InvoiceId": {
+   "content": "LM-2026-44916",
+   "confidence": 0.975
+  },
+  "InvoiceTotal": {
+   "content": "1.707,46 €",
+   "confidence": 0.95
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "200,76",
+     "confidence": 0.935
+    },
+    "Description": {
+     "content": "Kaffeebohnen, Größe M",
+     "confidence": 0.914
+    },
+    "ProductCode": {
+     "content": "LM-120",
+     "confidence": 0.64
+    },
+    "Quantity": {
+     "content": "6",
+     "confidence": 0.935
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.926
+    },
+    "UnitPrice": {
+     "content": "33,46",
+     "confidence": 0.936
+    }
+   },
+   {
+    "Amount": {
+     "content": "1.395,00",
+     "confidence": 0.936
+    },
+    "Description": {
+     "content": "Haferkekse, Größe S",
+     "confidence": 0.916
+    },
+    "ProductCode": {
+     "content": "LM-310",
+     "confidence": 0.629
+    },
+    "Quantity": {
+     "content": "450",
+     "confidence": 0.933
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.927
+    },
+    "UnitPrice": {
+     "content": "3,10",
+     "confidence": 0.937
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE86000000000000070007",
+     "confidence": 0.989
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.709
+  },
+  "PurchaseOrder": {
+   "content": "4500003220",
+   "confidence": 0.846
+  },
+  "SubTotal": {
+   "content": "1.595,76 €",
+   "confidence": 0.955
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "111,70 €",
+     "confidence": 0.921
+    },
+    "Rate": {
+     "content": "7 %",
+     "confidence": 0.921
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "111,70 €",
+   "confidence": 0.95
+  },
+  "VendorAddress": {
+   "content": "Platzhalterweg 5, 00877 Platzhalten",
+   "confidence": 0.933
+  },
+  "VendorAddressRecipient": {
+   "content": "Platzhalter Lebensmittel GmbH",
+   "confidence": 0.94
+  },
+  "VendorName": {
+   "content": "Platzhalter Lebensmittel GmbH",
+   "confidence": 0.938
+  },
+  "VendorTaxId": {
+   "content": "DE999001078",
+   "confidence": 0.974
+  }
+ }
+}

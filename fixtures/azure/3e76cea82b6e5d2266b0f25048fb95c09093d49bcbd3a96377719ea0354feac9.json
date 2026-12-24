@@ -1,0 +1,162 @@
+{
+ "pages": 1,
+ "content": "Exempel Fachbuch GmbH\nExempel Fachbuch GmbH · Exempelstraße 9, 00766 Exempelburg\nMusterwerk Maschinenbau GmbH\nRechnungsnummer:\nFB-2026-74162\nMusterallee 1\nRechnungsdatum:\n08.10.2026\n00100 Musterstadt\nLieferdatum:\n05.10.2026\nBestellnummer:\n4500001185\nRechnung\nPos.\nMaterial-Nr.\nBezeichnung\nMenge\nEinzelpreis\nGesamt\n1\nFB-110\nTabellenbuch Metall, Größe S\n20 Stk\n29,80\n596,00\n2\nFB-440\nLernheft CNC, Größe XL\n16 Stk\n32,24\n515,84\n3\nFB-130\nTabellenbuch Metall, Größe L\n18 Stk\n56,62\n1.019,16\nNettobetrag\n2.131,00 €\nUmsatzsteuer 7 %\n149,17 €\nRechnungsbetrag\n2.280,17 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nExempel Fachbuch GmbH · Exempelstraße 9, 00766 Exempelburg · USt-IdNr. DE999001060\nIBAN DE16000000000000070006 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.927
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "InvoiceDate": {
+   "content": "08.10.2026",
+   "confidence": 0.972
+  },
+  "InvoiceId": {
+   "content": "FB-2026-74162",
+   "confidence": 0.972
+  },
+  "InvoiceTotal": {
+   "content": "2.280,17 €",
+   "confidence": 0.943
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "596,00",
+     "confidence": 0.903
+    },
+    "Description": {
+     "content": "Tabellenbuch Metall, Größe S",
+     "confidence": 0.852
+    },
+    "ProductCode": {
+     "content": "FB-110",
+     "confidence": 0.852
+    },
+    "Quantity": {
+     "content": "20",
+     "confidence": 0.909
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.365
+    },
+    "UnitPrice": {
+     "content": "29,80",
+     "confidence": 0.902
+    }
+   },
+   {
+    "Amount": {
+     "content": "515,84",
+     "confidence": 0.903
+    },
+    "Description": {
+     "content": "Lernheft CNC, Größe XL",
+     "confidence": 0.852
+    },
+    "ProductCode": {
+     "content": "FB-440",
+     "confidence": 0.852
+    },
+    "Quantity": {
+     "content": "16",
+     "confidence": 0.901
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.371
+    },
+    "UnitPrice": {
+     "content": "32,24",
+     "confidence": 0.903
+    }
+   },
+   {
+    "Amount": {
+     "content": "1.019,16",
+     "confidence": 0.903
+    },
+    "Description": {
+     "content": "Tabellenbuch Metall, Größe L",
+     "confidence": 0.852
+    },
+    "ProductCode": {
+     "content": "FB-130",
+     "confidence": 0.852
+    },
+    "Quantity": {
+     "content": "18",
+     "confidence": 0.899
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.372
+    },
+    "UnitPrice": {
+     "content": "56,62",
+     "confidence": 0.903
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE16000000000000070006",
+     "confidence": 0.983
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.713
+  },
+  "PurchaseOrder": {
+   "content": "4500001185",
+   "confidence": 0.969
+  },
+  "SubTotal": {
+   "content": "2.131,00 €",
+   "confidence": 0.945
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "149,17 €",
+     "confidence": 0.856
+    },
+    "Rate": {
+     "content": "7 %",
+     "confidence": 0.853
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "149,17 €",
+   "confidence": 0.943
+  },
+  "VendorAddress": {
+   "content": "Exempelstraße 9, 00766 Exempelburg",
+   "confidence": 0.927
+  },
+  "VendorAddressRecipient": {
+   "content": "Exempel Fachbuch GmbH",
+   "confidence": 0.938
+  },
+  "VendorName": {
+   "content": "Exempel Fachbuch GmbH",
+   "confidence": 0.936
+  },
+  "VendorTaxId": {
+   "content": "DE999001060",
+   "confidence": 0.963
+  }
+ }
+}

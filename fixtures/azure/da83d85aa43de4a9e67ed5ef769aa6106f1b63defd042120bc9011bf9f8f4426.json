@@ -1,0 +1,162 @@
+{
+ "pages": 1,
+ "content": "Platzhalter Lebensmittel GmbH\nPlatzhalter Lebensmittel GmbH · Platzhalterweg 5, 00877 Platzhalten\nMusterwerk Maschinenbau GmbH\nMusterallee 1\n00100 Musterstadt\nRechnung\nBeleg-Nr .:\nLM-2026-76094\nBelegdatum:\n09.10.2026\nLieferdatum:\n04.10.2026\nBestell-Nr .:\n4500007290\nPos.\nMaterial-Nr.\nMenge Bezeichnung\nE-Preis\nG-Preis\n1\nLM-430\n8 Stk Vollmilch Karton, Größe L\n25,08\n200,64\n2\nLM-540\n16 Stk Nussmischung, Größe XL\n69,55\n1.112,80\n3\nLM-510\n14 Stk Nussmischung, Größe S\n26,75\n374,50\nNettobetrag\n1.687,94 €\nUmsatzsteuer 7 %\n118,16 €\nRechnungsbetrag\n1.804,30 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nPlatzhalter Lebensmittel GmbH · Platzhalterweg 5, 00877 Platzhalten · USt-IdNr. DE999001078\nIBAN DE86000000000000070007 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.926
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "InvoiceDate": {
+   "content": "09.10.2026",
+   "confidence": 0.977
+  },
+  "InvoiceId": {
+   "content": "LM-2026-76094",
+   "confidence": 0.975
+  },
+  "InvoiceTotal": {
+   "content": "1.804,30 €",
+   "confidence": 0.947
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "200,64",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Vollmilch Karton, Größe L",
+     "confidence": 0.953
+    },
+    "ProductCode": {
+     "content": "LM-430",
+     "confidence": 0.68
+    },
+    "Quantity": {
+     "content": "8",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.954
+    },
+    "UnitPrice": {
+     "content": "25,08",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "1.112,80",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Nussmischung, Größe XL",
+     "confidence": 0.953
+    },
+    "ProductCode": {
+     "content": "LM-540",
+     "confidence": 0.68
+    },
+    "Quantity": {
+     "content": "16",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.955
+    },
+    "UnitPrice": {
+     "content": "69,55",
+     "confidence": 0.958
+    }
+   },
+   {
+    "Amount": {
+     "content": "374,50",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Nussmischung, Größe S",
+     "confidence": 0.953
+    },
+    "ProductCode": {
+     "content": "LM-510",
+     "confidence": 0.6
+    },
+    "Quantity": {
+     "content": "14",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.954
+    },
+    "UnitPrice": {
+     "content": "26,75",
+     "confidence": 0.957
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE86000000000000070007",
+     "confidence": 0.986
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.57
+  },
+  "PurchaseOrder": {
+   "content": "4500007290",
+   "confidence": 0.971
+  },
+  "SubTotal": {
+   "content": "1.687,94 €",
+   "confidence": 0.949
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "118,16 €",
+     "confidence": 0.954
+    },
+    "Rate": {
+     "content": "7 %",
+     "confidence": 0.953
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "118,16 €",
+   "confidence": 0.943
+  },
+  "VendorAddress": {
+   "content": "Platzhalterweg 5, 00877 Platzhalten",
+   "confidence": 0.927
+  },
+  "VendorAddressRecipient": {
+   "content": "Platzhalter Lebensmittel GmbH",
+   "confidence": 0.938
+  },
+  "VendorName": {
+   "content": "Platzhalter Lebensmittel GmbH",
+   "confidence": 0.937
+  },
+  "VendorTaxId": {
+   "content": "DE999001078",
+   "confidence": 0.975
+  }
+ }
+}

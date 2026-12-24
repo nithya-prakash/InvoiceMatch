@@ -1,0 +1,110 @@
+{
+ "pages": 1,
+ "content": "Muster Metallbau GmbH\nMuster Metallbau GmbH · Musterstraße 12, 00211 Musterhausen\nMusterwerk Maschinenbau GmbH\nRechnungsnummer:\nMB-2026-68756\nMusterallee 1\nRechnungsdatum:\n17.11.2026\n00100 Musterstadt\nLieferdatum:\n14.11.2026\nBestellnummer:\n4500007216\nRechnung\nPos.\nMaterial-Nr.\nBezeichnung\nMenge\nEinzelpreis\nGesamt\n1\nMB-240\nLochblech, Größe XL\n4 Stk\n72,54\n290,16\nNettobetrag\n290,16 €\nUmsatzsteuer 19 %\n55,13 €\nRechnungsbetrag\n354,29 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nMuster Metallbau GmbH · Musterstraße 12, 00211 Musterhausen · USt-IdNr. DE999001011\nIBAN DE54000000000000070001 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.926
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.937
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.937
+  },
+  "InvoiceDate": {
+   "content": "17.11.2026",
+   "confidence": 0.975
+  },
+  "InvoiceId": {
+   "content": "MB-2026-68756",
+   "confidence": 0.975
+  },
+  "InvoiceTotal": {
+   "content": "354,29 €",
+   "confidence": 0.947
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "290,16",
+     "confidence": 0.955
+    },
+    "Description": {
+     "content": "Lochblech, Größe XL",
+     "confidence": 0.948
+    },
+    "ProductCode": {
+     "content": "MB-240",
+     "confidence": 0.92
+    },
+    "Quantity": {
+     "content": "4",
+     "confidence": 0.955
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.952
+    },
+    "UnitPrice": {
+     "content": "72,54",
+     "confidence": 0.955
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE54000000000000070001",
+     "confidence": 0.979
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.747
+  },
+  "PurchaseOrder": {
+   "content": "4500007216",
+   "confidence": 0.969
+  },
+  "SubTotal": {
+   "content": "290,16 €",
+   "confidence": 0.948
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "55,13 €",
+     "confidence": 0.948
+    },
+    "Rate": {
+     "content": "19 %",
+     "confidence": 0.947
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "55,13 €",
+   "confidence": 0.945
+  },
+  "VendorAddress": {
+   "content": "Musterstraße 12, 00211 Musterhausen",
+   "confidence": 0.926
+  },
+  "VendorAddressRecipient": {
+   "content": "Muster Metallbau GmbH",
+   "confidence": 0.938
+  },
+  "VendorName": {
+   "content": "Muster Metallbau GmbH",
+   "confidence": 0.936
+  },
+  "VendorTaxId": {
+   "content": "DE999001011",
+   "confidence": 0.959
+  }
+ }
+}

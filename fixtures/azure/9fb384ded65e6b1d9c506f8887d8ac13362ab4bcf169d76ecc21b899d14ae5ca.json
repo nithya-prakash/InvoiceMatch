@@ -1,0 +1,188 @@
+{
+ "pages": 1,
+ "content": "Probe Bürobedarf GmbH\nProbe Bürobedarf GmbH · Probeplatz 3, 00544 Probstadt\nMusterwerk Maschinenbau GmbH\nMusterallee 1\n00100 Musterstadt\nRechnung\nBeleg-Nr .:\nBB-2026-87497\nBelegdatum:\n09.10.2026\nLieferdatum:\n04.10.2026\nBestell-Nr .:\n4500001444\nPos.\nMaterial-Nr.\nMenge Bezeichnung\nE-Preis\nG-Preis\n1\nBB-330\n500 Stk Ordner, Größe L\n4,47\n2.235,00\n2\nBB-140\n20 Stk Kopierpapier, Größe XL\n64,87\n1.297,40\n3\nBB-440\n150 Stk Kugelschreiber, Größe XL\n1,27\n190,50\n4\nBB-430\n150 Stk Kugelschreiber, Größe L\n0,93\n139,50\nNettobetrag\n3.862,40 €\nUmsatzsteuer 19 %\n733,86 €\nRechnungsbetrag\n4.596,26 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nProbe Bürobedarf GmbH · Probeplatz 3, 00544 Probstadt · USt-IdNr. DE999001045\nIBAN DE70000000000000070004 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.937
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.942
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.942
+  },
+  "InvoiceDate": {
+   "content": "09.10.2026",
+   "confidence": 0.983
+  },
+  "InvoiceId": {
+   "content": "BB-2026-87497",
+   "confidence": 0.982
+  },
+  "InvoiceTotal": {
+   "content": "4.596,26 €",
+   "confidence": 0.957
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "2.235,00",
+     "confidence": 0.945
+    },
+    "Description": {
+     "content": "Ordner, Größe L",
+     "confidence": 0.946
+    },
+    "ProductCode": {
+     "content": "BB-330",
+     "confidence": 0.899
+    },
+    "Quantity": {
+     "content": "500",
+     "confidence": 0.944
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.925
+    },
+    "UnitPrice": {
+     "content": "4,47",
+     "confidence": 0.945
+    }
+   },
+   {
+    "Amount": {
+     "content": "1.297,40",
+     "confidence": 0.945
+    },
+    "Description": {
+     "content": "Kopierpapier, Größe XL",
+     "confidence": 0.946
+    },
+    "ProductCode": {
+     "content": "BB-140",
+     "confidence": 0.897
+    },
+    "Quantity": {
+     "content": "20",
+     "confidence": 0.944
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.678
+    },
+    "UnitPrice": {
+     "content": "64,87",
+     "confidence": 0.945
+    }
+   },
+   {
+    "Amount": {
+     "content": "190,50",
+     "confidence": 0.945
+    },
+    "Description": {
+     "content": "Kugelschreiber, Größe XL",
+     "confidence": 0.946
+    },
+    "ProductCode": {
+     "content": "BB-440",
+     "confidence": 0.912
+    },
+    "Quantity": {
+     "content": "150",
+     "confidence": 0.944
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.922
+    },
+    "UnitPrice": {
+     "content": "1,27",
+     "confidence": 0.945
+    }
+   },
+   {
+    "Amount": {
+     "content": "139,50",
+     "confidence": 0.951
+    },
+    "Description": {
+     "content": "Kugelschreiber, Größe L",
+     "confidence": 0.946
+    },
+    "ProductCode": {
+     "content": "BB-430",
+     "confidence": 0.889
+    },
+    "Quantity": {
+     "content": "150",
+     "confidence": 0.944
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.921
+    },
+    "UnitPrice": {
+     "content": "0,93",
+     "confidence": 0.951
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE70000000000000070004",
+     "confidence": 0.984
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.721
+  },
+  "PurchaseOrder": {
+   "content": "4500001444",
+   "confidence": 0.976
+  },
+  "SubTotal": {
+   "content": "3.862,40 €",
+   "confidence": 0.957
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "733,86 €",
+     "confidence": 0.945
+    },
+    "Rate": {
+     "content": "19 %",
+     "confidence": 0.944
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "733,86 €",
+   "confidence": 0.956
+  },
+  "VendorAddress": {
+   "content": "Probeplatz 3, 00544 Probstadt",
+   "confidence": 0.927
+  },
+  "VendorAddressRecipient": {
+   "content": "Probe Bürobedarf GmbH",
+   "confidence": 0.942
+  },
+  "VendorName": {
+   "content": "Probe Bürobedarf GmbH",
+   "confidence": 0.939
+  },
+  "VendorTaxId": {
+   "content": "DE999001045",
+   "confidence": 0.981
+  }
+ }
+}

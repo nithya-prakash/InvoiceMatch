@@ -1,0 +1,110 @@
+{
+ "pages": 1,
+ "content": "Exempel Fachbuch GmbH\nExempel Fachbuch GmbH . Exempelstraße 9, 00766 Exempelburg\nMusterwerk Maschinenbau GmbH\nRechnungsnummer:\nFB-2026-29581\nMusterallee 1\nRechnungsdatum:\n16.09.2026\n00100 Musterstadt\nLieferdatum:\n12.09.2026\nBestellnummer:\n4500003849\nRechnung\nPos. Material-Nr.\nBezeichnung\nMenge\nEinzelpreis\nGesamt\n1\nFB-340\nNormensammlung, Größe XL\n8 Stk\n254,80\n2.038,40\nNettobetrag\n2.038,40 €\nUmsatzsteuer 7 %\n142,69 €\nRechnungsbetrag\n2.181,09 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nExempel Fachbuch GmbH . Exempelstraße 9, 00766 Exempelburg . USt-IdNr. DE999001060\nIBAN DE16000000000000070006 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.93
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.939
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.939
+  },
+  "InvoiceDate": {
+   "content": "16.09.2026",
+   "confidence": 0.976
+  },
+  "InvoiceId": {
+   "content": "FB-2026-29581",
+   "confidence": 0.976
+  },
+  "InvoiceTotal": {
+   "content": "2.181,09 €",
+   "confidence": 0.95
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "2.038,40",
+     "confidence": 0.959
+    },
+    "Description": {
+     "content": "Normensammlung, Größe XL",
+     "confidence": 0.958
+    },
+    "ProductCode": {
+     "content": "FB-340",
+     "confidence": 0.957
+    },
+    "Quantity": {
+     "content": "8",
+     "confidence": 0.959
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.958
+    },
+    "UnitPrice": {
+     "content": "254,80",
+     "confidence": 0.959
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE16000000000000070006",
+     "confidence": 0.988
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.885
+  },
+  "PurchaseOrder": {
+   "content": "4500003849",
+   "confidence": 0.975
+  },
+  "SubTotal": {
+   "content": "2.038,40 €",
+   "confidence": 0.95
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "142,69 €",
+     "confidence": 0.957
+    },
+    "Rate": {
+     "content": "7 %",
+     "confidence": 0.957
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "142,69 €",
+   "confidence": 0.95
+  },
+  "VendorAddress": {
+   "content": "Exempelstraße 9, 00766 Exempelburg",
+   "confidence": 0.93
+  },
+  "VendorAddressRecipient": {
+   "content": "Exempel Fachbuch GmbH",
+   "confidence": 0.939
+  },
+  "VendorName": {
+   "content": "Exempel Fachbuch GmbH",
+   "confidence": 0.938
+  },
+  "VendorTaxId": {
+   "content": "DE999001060",
+   "confidence": 0.969
+  }
+ }
+}

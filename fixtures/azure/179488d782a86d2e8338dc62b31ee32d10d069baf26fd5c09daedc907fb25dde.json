@@ -1,0 +1,110 @@
+{
+ "pages": 1,
+ "content": "Probe Bürobedarf GmbH\nProbe Bürobedarf GmbH - Probeplatz 3, 00544 Probstadt\nMusterwerk Maschinenbau GmbH\nMusterallee 1\n00100 Musterstadt\nRechnung\nBeleg-Nr .:\nBB-2026-84191\nBelegdatum:\n06.10.2026\nLieferdatum:\n30.09.2026\nBestell-Nr .:\n4500007623\nPos.\nMaterial-Nr.\nMenge Bezeichnung\nE-Preis\nG-Preis\n1\nRB-540\n20 Stk Bodenwischer, Größe XL\n106,60\n2.132,00\nNettobetrag\n2.132,00 €\nUmsatzsteuer 19 %\n405,08 €\nRechnungsbetrag\n2.537,08 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nProbe Bürobedarf GmbH · Probeplatz 3, 00544 Probstadt · USt-IdNr. DE999001045\nIBAN DE70000000000000070004 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.926
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "InvoiceDate": {
+   "content": "06.10.2026",
+   "confidence": 0.972
+  },
+  "InvoiceId": {
+   "content": "BB-2026-84191",
+   "confidence": 0.971
+  },
+  "InvoiceTotal": {
+   "content": "2.537,08 €",
+   "confidence": 0.947
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "2.132,00",
+     "confidence": 0.96
+    },
+    "Description": {
+     "content": "Bodenwischer, Größe XL",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "RB-540",
+     "confidence": 0.948
+    },
+    "Quantity": {
+     "content": "20",
+     "confidence": 0.959
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.958
+    },
+    "UnitPrice": {
+     "content": "106,60",
+     "confidence": 0.96
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE70000000000000070004",
+     "confidence": 0.978
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.722
+  },
+  "PurchaseOrder": {
+   "content": "4500007623",
+   "confidence": 0.946
+  },
+  "SubTotal": {
+   "content": "2.132,00 €",
+   "confidence": 0.949
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "405,08 €",
+     "confidence": 0.957
+    },
+    "Rate": {
+     "content": "19 %",
+     "confidence": 0.957
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "405,08 €",
+   "confidence": 0.948
+  },
+  "VendorAddress": {
+   "content": "Probeplatz 3, 00544 Probstadt",
+   "confidence": 0.927
+  },
+  "VendorAddressRecipient": {
+   "content": "Probe Bürobedarf GmbH",
+   "confidence": 0.938
+  },
+  "VendorName": {
+   "content": "Probe Bürobedarf GmbH",
+   "confidence": 0.933
+  },
+  "VendorTaxId": {
+   "content": "DE999001045",
+   "confidence": 0.967
+  }
+ }
+}

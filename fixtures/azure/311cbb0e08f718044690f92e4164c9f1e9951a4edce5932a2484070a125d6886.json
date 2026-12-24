@@ -1,0 +1,110 @@
+{
+ "pages": 1,
+ "content": "Platzhalter Lebensmittel GmbH\nPlatzhalter Lebensmittel GmbH · Platzhalterweg 5, 00877 Platzhalten\nMusterwerk Maschinenbau GmbH\nMusterallee 1\n00100 Musterstadt\nRechnung\nBeleg-Nr .:\nLM-2026-62017\nBelegdatum:\n09.11.2026\nLieferdatum:\n06.11.2026\nBestell-Nr .:\n4500001888\nPos.\nMaterial-Nr.\nMenge Bezeichnung\nE-Preis\nG-Preis\n1\nLM-520\n18 Stk Nussmischung, Größe M\n37,45\n674,10\nNettobetrag\n674,10 €\nUmsatzsteuer 7 %\n47,19 €\nRechnungsbetrag\n721,29 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nPlatzhalter Lebensmittel GmbH · Platzhalterweg 5, 00877 Platzhalten · USt-IdNr. DE999001078\nIBAN DE86000000000000070007 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.926
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.937
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.937
+  },
+  "InvoiceDate": {
+   "content": "09.11.2026",
+   "confidence": 0.972
+  },
+  "InvoiceId": {
+   "content": "LM-2026-62017",
+   "confidence": 0.958
+  },
+  "InvoiceTotal": {
+   "content": "721,29 €",
+   "confidence": 0.945
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "674,10",
+     "confidence": 0.956
+    },
+    "Description": {
+     "content": "Nussmischung, Größe M",
+     "confidence": 0.951
+    },
+    "ProductCode": {
+     "content": "LM-520",
+     "confidence": 0.934
+    },
+    "Quantity": {
+     "content": "18",
+     "confidence": 0.954
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.954
+    },
+    "UnitPrice": {
+     "content": "37,45",
+     "confidence": 0.956
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE86000000000000070007",
+     "confidence": 0.984
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.693
+  },
+  "PurchaseOrder": {
+   "content": "4500001888",
+   "confidence": 0.776
+  },
+  "SubTotal": {
+   "content": "674,10 €",
+   "confidence": 0.945
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "47,19 €",
+     "confidence": 0.946
+    },
+    "Rate": {
+     "content": "7 %",
+     "confidence": 0.944
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "47,19 €",
+   "confidence": 0.942
+  },
+  "VendorAddress": {
+   "content": "Platzhalterweg 5, 00877 Platzhalten",
+   "confidence": 0.926
+  },
+  "VendorAddressRecipient": {
+   "content": "Platzhalter Lebensmittel GmbH",
+   "confidence": 0.938
+  },
+  "VendorName": {
+   "content": "Platzhalter Lebensmittel GmbH",
+   "confidence": 0.935
+  },
+  "VendorTaxId": {
+   "content": "DE999001078",
+   "confidence": 0.957
+  }
+ }
+}

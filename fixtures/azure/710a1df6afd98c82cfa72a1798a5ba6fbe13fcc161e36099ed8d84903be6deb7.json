@@ -1,0 +1,110 @@
+{
+ "pages": 1,
+ "content": "Muster Metallbau GmbH\nMuster Metallbau GmbH . Musterstraße 12, 00211 Musterhausen\nMusterwerk Maschinenbau GmbH\nRechnungsnummer:\nMB-2026-88064\nMusterallee 1\nRechnungsdatum:\n20.10.2026\n00100 Musterstadt\nLieferdatum:\n16.10.2026\nBestellnummer:\n4500007253\nRechnung\nPos. Material-Nr.\nBezeichnung\nMenge\nEinzelpreis\nGesamt\n1\nMB-140\nStahlwinkel, Größe XL\n14 Stk\n125,58\n1.758,12\nNettobetrag\n1.758,12 €\nUmsatzsteuer 19 %\n334,04 €\nRechnungsbetrag\n2.101,16 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nMuster Metallbau GmbH . Musterstraße 12, 00211 Musterhausen . USt-IdNr. DE999001011\nIBAN DE54000000000000070001 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.93
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "InvoiceDate": {
+   "content": "20.10.2026",
+   "confidence": 0.975
+  },
+  "InvoiceId": {
+   "content": "MB-2026-88064",
+   "confidence": 0.975
+  },
+  "InvoiceTotal": {
+   "content": "2.101,16 €",
+   "confidence": 0.95
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "1.758,12",
+     "confidence": 0.852
+    },
+    "Description": {
+     "content": "Stahlwinkel, Größe XL",
+     "confidence": 0.824
+    },
+    "ProductCode": {
+     "content": "MB-140",
+     "confidence": 0.81
+    },
+    "Quantity": {
+     "content": "14",
+     "confidence": 0.852
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.845
+    },
+    "UnitPrice": {
+     "content": "125,58",
+     "confidence": 0.852
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE54000000000000070001",
+     "confidence": 0.984
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.88
+  },
+  "PurchaseOrder": {
+   "content": "4500007253",
+   "confidence": 0.971
+  },
+  "SubTotal": {
+   "content": "1.758,12 €",
+   "confidence": 0.95
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "334,04 €",
+     "confidence": 0.833
+    },
+    "Rate": {
+     "content": "19 %",
+     "confidence": 0.83
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "334,04 €",
+   "confidence": 0.95
+  },
+  "VendorAddress": {
+   "content": "Musterstraße 12, 00211 Musterhausen",
+   "confidence": 0.931
+  },
+  "VendorAddressRecipient": {
+   "content": "Muster Metallbau GmbH",
+   "confidence": 0.939
+  },
+  "VendorName": {
+   "content": "Muster Metallbau GmbH",
+   "confidence": 0.938
+  },
+  "VendorTaxId": {
+   "content": "DE999001011",
+   "confidence": 0.958
+  }
+ }
+}

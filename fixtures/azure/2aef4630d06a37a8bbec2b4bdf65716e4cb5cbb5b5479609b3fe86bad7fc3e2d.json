@@ -1,0 +1,350 @@
+{
+ "pages": 2,
+ "content": "Phantasie Werkzeuge GmbH & Co. KG\nPhantasie Werkzeuge GmbH & Co. KG · Phantasieweg 21, 00655 Phantasiehafen\nMusterwerk Maschinenbau GmbH\nRechnungs-Nr .:\nWZ-2026-49668\nMusterallee 1\nRechnungsdatum:\n20.11.2026\n00100 Musterstadt\nTag der Lieferung:\n18.11.2026\nBestellnummer:\n4500002147\nRechnung\nPos. Material-Nr.\nBezeichnung\nMenge\nEinzelpreis\nGesamt\n1\nWZ-540\nFeile, Größe XL\n18 Stk\n18,98\n341,64\n2\nWZ-440\nSägeblatt, Größe XL\n6 Stk\n56,16\n336,96\n3\nWZ-420\nSägeblatt, Größe M\n6 Stk\n30,24\n181,44\n4\nWZ-340\nDrehmomentschlüssel, Größe XL\n2 Stk\n348,40\n696,80\n5\nWZ-220\nWendeschneidplatte, Größe M\n4 Stk\n13,65\n54,60\n6\nWZ-510\nFeile, Größe S\n18 Stk\n7,30\n131,40\n7\nWZ-310\nDrehmomentschlüssel, Größe S\n2 Stk\n134,00\n268,00\n8\nWZ-110\nHartmetallbohrer, Größe S\n12 Stk\n42,80\n513,60\n9\nWZ-130\nHartmetallbohrer, Größe L\n4 Stk\n81,32\n325,28\nÜbertrag 2.849,72 €\nPhantasie Werkzeuge GmbH & Co. KG · Phantasieweg 21, 00655 Phantasiehafen · USt-IdNr. DE999001053\nIBAN DE43000000000000070005 · Seite 1\nPhantasie Werkzeuge GmbH & Co. KG . Rechnung WZ-2026-49668 · Seite 2\nÜbertrag 2.849,72 €\nPos.\nMaterial-Nr.\nBezeichnung\nMenge\nEinzelpreis\nGesamt\n10\nWZ-530\nFeile, Größe L\n12 Stk\n13,87\n166,44\nNettobetrag\n3.016,16 €\nUmsatzsteuer 19 %\n573,07 €\nRechnungsbetrag\n3.589,23 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nPhantasie Werkzeuge GmbH & Co. KG · Phantasieweg 21, 00655 Phantasiehafen · USt-IdNr. DE999001053\nIBAN DE43000000000000070005 · Seite 2",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.93
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "InvoiceDate": {
+   "content": "20.11.2026",
+   "confidence": 0.971
+  },
+  "InvoiceId": {
+   "content": "WZ-2026-49668",
+   "confidence": 0.971
+  },
+  "InvoiceTotal": {
+   "content": "3.589,23 €",
+   "confidence": 0.952
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "341,64",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Feile, Größe XL",
+     "confidence": 0.956
+    },
+    "ProductCode": {
+     "content": "WZ-540",
+     "confidence": 0.626
+    },
+    "Quantity": {
+     "content": "18",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.589
+    },
+    "UnitPrice": {
+     "content": "18,98",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "336,96",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Sägeblatt, Größe XL",
+     "confidence": 0.956
+    },
+    "ProductCode": {
+     "content": "WZ-440",
+     "confidence": 0.614
+    },
+    "Quantity": {
+     "content": "6",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.519
+    },
+    "UnitPrice": {
+     "content": "56,16",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "181,44",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Sägeblatt, Größe M",
+     "confidence": 0.956
+    },
+    "ProductCode": {
+     "content": "WZ-420",
+     "confidence": 0.626
+    },
+    "Quantity": {
+     "content": "6",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.514
+    },
+    "UnitPrice": {
+     "content": "30,24",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "696,80",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Drehmomentschlüssel, Größe XL",
+     "confidence": 0.956
+    },
+    "ProductCode": {
+     "content": "WZ-340",
+     "confidence": 0.613
+    },
+    "Quantity": {
+     "content": "2",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.489
+    },
+    "UnitPrice": {
+     "content": "348,40",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "54,60",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Wendeschneidplatte, Größe M",
+     "confidence": 0.956
+    },
+    "ProductCode": {
+     "content": "WZ-220",
+     "confidence": 0.609
+    },
+    "Quantity": {
+     "content": "4",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.513
+    },
+    "UnitPrice": {
+     "content": "13,65",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "131,40",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Feile, Größe S",
+     "confidence": 0.956
+    },
+    "ProductCode": {
+     "content": "WZ-510",
+     "confidence": 0.608
+    },
+    "Quantity": {
+     "content": "18",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.518
+    },
+    "UnitPrice": {
+     "content": "7,30",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "268,00",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Drehmomentschlüssel, Größe S",
+     "confidence": 0.956
+    },
+    "ProductCode": {
+     "content": "WZ-310",
+     "confidence": 0.603
+    },
+    "Quantity": {
+     "content": "2",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.5
+    },
+    "UnitPrice": {
+     "content": "134,00",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "513,60",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Hartmetallbohrer, Größe S",
+     "confidence": 0.956
+    },
+    "ProductCode": {
+     "content": "WZ-110",
+     "confidence": 0.614
+    },
+    "Quantity": {
+     "content": "12",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.591
+    },
+    "UnitPrice": {
+     "content": "42,80",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "325,28",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Hartmetallbohrer, Größe L",
+     "confidence": 0.956
+    },
+    "ProductCode": {
+     "content": "WZ-130",
+     "confidence": 0.628
+    },
+    "Quantity": {
+     "content": "4",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.373
+    },
+    "UnitPrice": {
+     "content": "81,32",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "166,44",
+     "confidence": 0.98
+    },
+    "Description": {
+     "content": "Feile, Größe L",
+     "confidence": 0.972
+    },
+    "ProductCode": {
+     "content": "WZ-530",
+     "confidence": 0.977
+    },
+    "Quantity": {
+     "content": "12",
+     "confidence": 0.98
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.977
+    },
+    "UnitPrice": {
+     "content": "13,87",
+     "confidence": 0.98
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE43000000000000070005",
+     "confidence": 0.977
+    }
+   },
+   {
+    "IBAN": {
+     "content": "DE43000000000000070005",
+     "confidence": 0.967
+    }
+   }
+  ],
+  "PurchaseOrder": {
+   "content": "4500002147",
+   "confidence": 0.967
+  },
+  "VendorAddress": {
+   "content": "Phantasieweg 21, 00655 Phantasiehafen",
+   "confidence": 0.927
+  },
+  "VendorAddressRecipient": {
+   "content": "Phantasie Werkzeuge GmbH & Co. KG",
+   "confidence": 0.916
+  },
+  "VendorName": {
+   "content": "Phantasie Werkzeuge GmbH & Co. KG",
+   "confidence": 0.915
+  },
+  "VendorTaxId": {
+   "content": "DE999001053",
+   "confidence": 0.956
+  },
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.648
+  },
+  "SubTotal": {
+   "content": "3.016,16 €",
+   "confidence": 0.951
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "573,07 €",
+     "confidence": 0.974
+    },
+    "Rate": {
+     "content": "19 %",
+     "confidence": 0.974
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "573,07 €",
+   "confidence": 0.95
+  }
+ }
+}

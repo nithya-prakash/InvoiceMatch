@@ -1,0 +1,110 @@
+{
+ "pages": 1,
+ "content": "Fiktiv Verpackungen KG\nFiktiv Verpackungen KG · Fiktivgasse 7, 00433 Fiktivdorf\nMusterwerk Maschinenbau GmbH\nRechnung Nr .:\nVP-2026-30428\nMusterallee 1\nDatum:\n14.11.2026\n00100 Musterstadt\nLeistungsdatum:\n10.11.2026\nIhre Bestellung:\n4500004922\nRechnung\nPos. Bezeichnung\nMaterial-Nr.\nMenge\nEinzelpreis\nBetrag\n1\nHolzkiste, Größe M\nVP-520\n3 Stk\n79,80\n239,40\nNettobetrag\n239,40 €\nUmsatzsteuer 19 %\n45,49 €\nRechnungsbetrag\n284,89 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nFiktiv Verpackungen KG · Fiktivgasse 7, 00433 Fiktivdorf · USt-IdNr. DE999001037\nIBAN DE97000000000000070003 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.93
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.939
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.939
+  },
+  "InvoiceDate": {
+   "content": "14.11.2026",
+   "confidence": 0.975
+  },
+  "InvoiceId": {
+   "content": "VP-2026-30428",
+   "confidence": 0.975
+  },
+  "InvoiceTotal": {
+   "content": "284,89 €",
+   "confidence": 0.95
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "239,40",
+     "confidence": 0.962
+    },
+    "Description": {
+     "content": "Holzkiste, Größe M",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "VP-520",
+     "confidence": 0.806
+    },
+    "Quantity": {
+     "content": "3",
+     "confidence": 0.961
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.959
+    },
+    "UnitPrice": {
+     "content": "79,80",
+     "confidence": 0.962
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE97000000000000070003",
+     "confidence": 0.987
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.877
+  },
+  "PurchaseOrder": {
+   "content": "4500004922",
+   "confidence": 0.958
+  },
+  "SubTotal": {
+   "content": "239,40 €",
+   "confidence": 0.951
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "45,49 €",
+     "confidence": 0.958
+    },
+    "Rate": {
+     "content": "19 %",
+     "confidence": 0.958
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "45,49 €",
+   "confidence": 0.95
+  },
+  "VendorAddress": {
+   "content": "Fiktivgasse 7, 00433 Fiktivdorf",
+   "confidence": 0.931
+  },
+  "VendorAddressRecipient": {
+   "content": "Fiktiv Verpackungen KG",
+   "confidence": 0.939
+  },
+  "VendorName": {
+   "content": "Fiktiv Verpackungen KG",
+   "confidence": 0.938
+  },
+  "VendorTaxId": {
+   "content": "DE999001037",
+   "confidence": 0.968
+  }
+ }
+}

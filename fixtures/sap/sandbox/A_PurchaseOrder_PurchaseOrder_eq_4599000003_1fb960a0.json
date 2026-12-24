@@ -1,0 +1,62 @@
+{
+ "d": {
+  "results": [
+   {
+    "__metadata": {
+     "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PURCHASEORDER_PROCESS_SRV/A_PurchaseOrder('4599000003')",
+     "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PURCHASEORDER_PROCESS_SRV/A_PurchaseOrder('4599000003')",
+     "type": "API_PURCHASEORDER_PROCESS_SRV.A_PurchaseOrderType"
+    },
+    "PurchaseOrder": "4599000003",
+    "Supplier": "DEMO_S03",
+    "DocumentCurrency": "USD",
+    "to_PurchaseOrderItem": {
+     "results": [
+      {
+       "__metadata": {
+        "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PURCHASEORDER_PROCESS_SRV/A_PurchaseOrderItem(PurchaseOrder='4599000003',PurchaseOrderItem='1')",
+        "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PURCHASEORDER_PROCESS_SRV/A_PurchaseOrderItem(PurchaseOrder='4599000003',PurchaseOrderItem='1')",
+        "type": "API_PURCHASEORDER_PROCESS_SRV.A_PurchaseOrderItemType"
+       },
+       "PurchaseOrderItem": "1",
+       "PurchaseOrderItemText": "Sample bracket",
+       "OrderQuantity": "12",
+       "NetPriceAmount": "8.40",
+       "NetPriceQuantity": "1",
+       "TaxCode": "I0",
+       "Material": "DEMO-PT-31"
+      },
+      {
+       "__metadata": {
+        "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PURCHASEORDER_PROCESS_SRV/A_PurchaseOrderItem(PurchaseOrder='4599000003',PurchaseOrderItem='2')",
+        "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PURCHASEORDER_PROCESS_SRV/A_PurchaseOrderItem(PurchaseOrder='4599000003',PurchaseOrderItem='2')",
+        "type": "API_PURCHASEORDER_PROCESS_SRV.A_PurchaseOrderItemType"
+       },
+       "PurchaseOrderItem": "2",
+       "PurchaseOrderItemText": "Sample cover",
+       "OrderQuantity": "12",
+       "NetPriceAmount": "5.10",
+       "NetPriceQuantity": "1",
+       "TaxCode": "I0",
+       "Material": "DEMO-PT-32"
+      },
+      {
+       "__metadata": {
+        "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PURCHASEORDER_PROCESS_SRV/A_PurchaseOrderItem(PurchaseOrder='4599000003',PurchaseOrderItem='3')",
+        "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PURCHASEORDER_PROCESS_SRV/A_PurchaseOrderItem(PurchaseOrder='4599000003',PurchaseOrderItem='3')",
+        "type": "API_PURCHASEORDER_PROCESS_SRV.A_PurchaseOrderItemType"
+       },
+       "PurchaseOrderItem": "3",
+       "PurchaseOrderItemText": "Sample bolt set",
+       "OrderQuantity": "24",
+       "NetPriceAmount": "1.95",
+       "NetPriceQuantity": "1",
+       "TaxCode": "I0",
+       "Material": "DEMO-PT-33"
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

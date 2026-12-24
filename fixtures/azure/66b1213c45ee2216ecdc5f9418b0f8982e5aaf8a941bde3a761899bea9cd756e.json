@@ -1,0 +1,136 @@
+{
+ "pages": 1,
+ "content": "Fantasia Reinigungsbedarf GmbH\nFantasia Reinigungsbedarf GmbH . Fantasiaring 16, 00988 Fantasiental\nMusterwerk Maschinenbau GmbH\nRechnung Nr .:\nRB-2026-56068\nMusterallee 1\nDatum:\n20.10.2026\n00100 Musterstadt\nLeistungsdatum:\n18.10.2026\nIhre Bestellung:\n4500005033\nRechnung\nPos.\nBezeichnung\nMaterial-Nr.\nMenge\nEinzelpreis\nBetrag\n1\nMüllsack, Größe L\nRB-430\n87 Stk\n0,67\n58,29\n2\nIndustriereiniger, Größe L\nRB-130\n4 Stk\n64,98\n259,92\nNettobetrag\n318,21 €\nUmsatzsteuer 19 %\n60,46 €\nRechnungsbetrag\n378,67 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nFantasia Reinigungsbedarf GmbH . Fantasiaring 16, 00988 Fantasiental . USt-IdNr. DE999001086\nIBAN DE59000000000000070008 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.93
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "InvoiceDate": {
+   "content": "20.10.2026",
+   "confidence": 0.974
+  },
+  "InvoiceId": {
+   "content": "RB-2026-56068",
+   "confidence": 0.974
+  },
+  "InvoiceTotal": {
+   "content": "378,67 €",
+   "confidence": 0.95
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "58,29",
+     "confidence": 0.923
+    },
+    "Description": {
+     "content": "Müllsack, Größe L",
+     "confidence": 0.886
+    },
+    "ProductCode": {
+     "content": "RB-430",
+     "confidence": 0.912
+    },
+    "Quantity": {
+     "content": "87",
+     "confidence": 0.922
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.477
+    },
+    "UnitPrice": {
+     "content": "0,67",
+     "confidence": 0.923
+    }
+   },
+   {
+    "Amount": {
+     "content": "259,92",
+     "confidence": 0.923
+    },
+    "Description": {
+     "content": "Industriereiniger, Größe L",
+     "confidence": 0.892
+    },
+    "ProductCode": {
+     "content": "RB-130",
+     "confidence": 0.911
+    },
+    "Quantity": {
+     "content": "4",
+     "confidence": 0.922
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.629
+    },
+    "UnitPrice": {
+     "content": "64,98",
+     "confidence": 0.923
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE59000000000000070008",
+     "confidence": 0.983
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.712
+  },
+  "PurchaseOrder": {
+   "content": "4500005033",
+   "confidence": 0.966
+  },
+  "SubTotal": {
+   "content": "318,21 €",
+   "confidence": 0.95
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "60,46 €",
+     "confidence": 0.903
+    },
+    "Rate": {
+     "content": "19 %",
+     "confidence": 0.899
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "60,46 €",
+   "confidence": 0.949
+  },
+  "VendorAddress": {
+   "content": "Fantasiaring 16, 00988 Fantasiental",
+   "confidence": 0.93
+  },
+  "VendorAddressRecipient": {
+   "content": "Fantasia Reinigungsbedarf GmbH",
+   "confidence": 0.938
+  },
+  "VendorName": {
+   "content": "Fantasia Reinigungsbedarf GmbH",
+   "confidence": 0.937
+  },
+  "VendorTaxId": {
+   "content": "DE999001086",
+   "confidence": 0.942
+  }
+ }
+}

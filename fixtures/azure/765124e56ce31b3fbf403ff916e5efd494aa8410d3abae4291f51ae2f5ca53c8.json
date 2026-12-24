@@ -1,0 +1,240 @@
+{
+ "pages": 1,
+ "content": "Fiktiv Verpackungen KG\nFiktiv Verpackungen KG · Fiktivgasse 7, 00433 Fiktivdorf\nMusterwerk Maschinenbau GmbH\nRechnung Nr .:\nVP-2026-52524\nMusterallee 1\nDatum:\n11.10.2026\n00100 Musterstadt\nLeistungsdatum:\n06.10.2026\nIhre Bestellung:\n4500004071\nRechnung\nPos.\nBezeichnung\nMaterial-Nr.\nMenge\nEinzelpreis\nBetrag\n1\nFaltkarton, Größe XL\nVP-140\n350 Stk\n2,21\n773,50\n2\nPalettenhaube, Größe L\nVP-330\n4 Stk\n60,04\n240,16\n3\nKlebeband, Größe S\nVP-410\n300 Stk\n2,15\n645,00\n4\nKlebeband, Größe M\nVP-420\n350 Stk\n3,01\n1.053,50\n5\nKlebeband, Größe L\nVP-430\n400 Stk\n4,09\n1.636,00\n6\nPalettenhaube, Größe M\nVP-320\n20 Stk\n44,24\n884,80\nNettobetrag\n5.232,96 €\nUmsatzsteuer 19 %\n994,26 €\nRechnungsbetrag\n6.227,22 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nFiktiv Verpackungen KG . Fiktivgasse 7, 00433 Fiktivdorf . USt-IdNr. DE999001037\nIBAN DE97000000000000070003 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.926
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "InvoiceDate": {
+   "content": "11.10.2026",
+   "confidence": 0.976
+  },
+  "InvoiceId": {
+   "content": "VP-2026-52524",
+   "confidence": 0.976
+  },
+  "InvoiceTotal": {
+   "content": "6.227,22 €",
+   "confidence": 0.945
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "773,50",
+     "confidence": 0.958
+    },
+    "Description": {
+     "content": "Faltkarton, Größe XL",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "VP-140",
+     "confidence": 0.957
+    },
+    "Quantity": {
+     "content": "350",
+     "confidence": 0.958
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.616
+    },
+    "UnitPrice": {
+     "content": "2,21",
+     "confidence": 0.958
+    }
+   },
+   {
+    "Amount": {
+     "content": "240,16",
+     "confidence": 0.958
+    },
+    "Description": {
+     "content": "Palettenhaube, Größe L",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "VP-330",
+     "confidence": 0.957
+    },
+    "Quantity": {
+     "content": "4",
+     "confidence": 0.958
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.516
+    },
+    "UnitPrice": {
+     "content": "60,04",
+     "confidence": 0.958
+    }
+   },
+   {
+    "Amount": {
+     "content": "645,00",
+     "confidence": 0.958
+    },
+    "Description": {
+     "content": "Klebeband, Größe S",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "VP-410",
+     "confidence": 0.957
+    },
+    "Quantity": {
+     "content": "300",
+     "confidence": 0.958
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.589
+    },
+    "UnitPrice": {
+     "content": "2,15",
+     "confidence": 0.958
+    }
+   },
+   {
+    "Amount": {
+     "content": "1.053,50",
+     "confidence": 0.958
+    },
+    "Description": {
+     "content": "Klebeband, Größe M",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "VP-420",
+     "confidence": 0.957
+    },
+    "Quantity": {
+     "content": "350",
+     "confidence": 0.958
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.589
+    },
+    "UnitPrice": {
+     "content": "3,01",
+     "confidence": 0.958
+    }
+   },
+   {
+    "Amount": {
+     "content": "1.636,00",
+     "confidence": 0.958
+    },
+    "Description": {
+     "content": "Klebeband, Größe L",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "VP-430",
+     "confidence": 0.957
+    },
+    "Quantity": {
+     "content": "400",
+     "confidence": 0.958
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.606
+    },
+    "UnitPrice": {
+     "content": "4,09",
+     "confidence": 0.958
+    }
+   },
+   {
+    "Amount": {
+     "content": "884,80",
+     "confidence": 0.958
+    },
+    "Description": {
+     "content": "Palettenhaube, Größe M",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "VP-320",
+     "confidence": 0.957
+    },
+    "Quantity": {
+     "content": "20",
+     "confidence": 0.958
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.526
+    },
+    "UnitPrice": {
+     "content": "44,24",
+     "confidence": 0.958
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE97000000000000070003",
+     "confidence": 0.986
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.71
+  },
+  "PurchaseOrder": {
+   "content": "4500004071",
+   "confidence": 0.969
+  },
+  "SubTotal": {
+   "content": "5.232,96 €",
+   "confidence": 0.944
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "994,26 €",
+     "confidence": 0.957
+    },
+    "Rate": {
+     "content": "19 %",
+     "confidence": 0.957
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "994,26 €",
+   "confidence": 0.943
+  },
+  "VendorAddress": {
+   "content": "Fiktivgasse 7, 00433 Fiktivdorf",
+   "confidence": 0.926
+  },
+  "VendorAddressRecipient": {
+   "content": "Fiktiv Verpackungen KG",
+   "confidence": 0.938
+  },
+  "VendorName": {
+   "content": "Fiktiv Verpackungen KG",
+   "confidence": 0.936
+  },
+  "VendorTaxId": {
+   "content": "DE999001037",
+   "confidence": 0.948
+  }
+ }
+}

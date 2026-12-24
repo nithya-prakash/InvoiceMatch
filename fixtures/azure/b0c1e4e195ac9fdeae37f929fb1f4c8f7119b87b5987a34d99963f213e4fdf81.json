@@ -1,0 +1,184 @@
+{
+ "pages": 1,
+ "content": "Fiktiv Verpackungen KG\nFiktiv Verpackungen KG · Fiktivgasse 7, 00433 Fiktivdorf\nMusterwerk Maschinenbau GmbH\nRechnung Nr .:\nVP-2026-75725\nMusterallee 1\nDatum:\n05.10.2026\n00100 Musterstadt\nLeistungsdatum:\n04.10.2026\nRechnung\nPos.\nBezeichnung\nMaterial-Nr.\nMenge\nEinzelpreis\nBetrag\n1\nPalettenhaube, Größe M\nVP-320\n12 Stk\n44,24\n530,88\n2\nPalettenhaube, Größe S\nVP-310\n20 Stk\n31,60\n632,00\n3\nHolzkiste, Größe S\nVP-510\n10 Stk\n57,00\n570,00\n4\nFaltkarton, Größe S\nVP-110\n500 Stk\n0,85\n425,00\nNettobetrag\n2.157,88 €\nUmsatzsteuer 19 %\n410,00 €\nRechnungsbetrag\n2.567,88 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nFiktiv Verpackungen KG . Fiktivgasse 7, 00433 Fiktivdorf . USt-IdNr. DE999001037\nIBAN DE97000000000000070003 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.931
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.94
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.94
+  },
+  "InvoiceDate": {
+   "content": "05.10.2026",
+   "confidence": 0.981
+  },
+  "InvoiceId": {
+   "content": "VP-2026-75725",
+   "confidence": 0.981
+  },
+  "InvoiceTotal": {
+   "content": "2.567,88 €",
+   "confidence": 0.957
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "530,88",
+     "confidence": 0.619
+    },
+    "Description": {
+     "content": "Palettenhaube, Größe M",
+     "confidence": 0.629
+    },
+    "ProductCode": {
+     "content": "VP-320",
+     "confidence": 0.602
+    },
+    "Quantity": {
+     "content": "12",
+     "confidence": 0.621
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.59
+    },
+    "UnitPrice": {
+     "content": "44,24",
+     "confidence": 0.623
+    }
+   },
+   {
+    "Amount": {
+     "content": "632,00",
+     "confidence": 0.623
+    },
+    "Description": {
+     "content": "Palettenhaube, Größe S",
+     "confidence": 0.63
+    },
+    "ProductCode": {
+     "content": "VP-310",
+     "confidence": 0.6
+    },
+    "Quantity": {
+     "content": "20",
+     "confidence": 0.62
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.589
+    },
+    "UnitPrice": {
+     "content": "31,60",
+     "confidence": 0.62
+    }
+   },
+   {
+    "Amount": {
+     "content": "570,00",
+     "confidence": 0.62
+    },
+    "Description": {
+     "content": "Holzkiste, Größe S",
+     "confidence": 0.629
+    },
+    "ProductCode": {
+     "content": "VP-510",
+     "confidence": 0.603
+    },
+    "Quantity": {
+     "content": "10",
+     "confidence": 0.62
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.231
+    },
+    "UnitPrice": {
+     "content": "57,00",
+     "confidence": 0.62
+    }
+   },
+   {
+    "Amount": {
+     "content": "425,00",
+     "confidence": 0.62
+    },
+    "Description": {
+     "content": "Faltkarton, Größe S",
+     "confidence": 0.633
+    },
+    "ProductCode": {
+     "content": "VP-110",
+     "confidence": 0.603
+    },
+    "Quantity": {
+     "content": "500",
+     "confidence": 0.62
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.231
+    },
+    "UnitPrice": {
+     "content": "0,85",
+     "confidence": 0.627
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE97000000000000070003",
+     "confidence": 0.988
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.664
+  },
+  "SubTotal": {
+   "content": "2.157,88 €",
+   "confidence": 0.958
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "410,00 €",
+     "confidence": 0.628
+    },
+    "Rate": {
+     "content": "19 %",
+     "confidence": 0.626
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "410,00 €",
+   "confidence": 0.952
+  },
+  "VendorAddress": {
+   "content": "Fiktivgasse 7, 00433 Fiktivdorf",
+   "confidence": 0.933
+  },
+  "VendorAddressRecipient": {
+   "content": "Fiktiv Verpackungen KG",
+   "confidence": 0.94
+  },
+  "VendorName": {
+   "content": "Fiktiv Verpackungen KG",
+   "confidence": 0.938
+  },
+  "VendorTaxId": {
+   "content": "DE999001037",
+   "confidence": 0.975
+  }
+ }
+}

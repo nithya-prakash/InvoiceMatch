@@ -1,0 +1,188 @@
+{
+ "pages": 1,
+ "content": "Probe Bürobedarf GmbH\nProbe Bürobedarf GmbH . Probeplatz 3, 00544 Probstadt\nMusterwerk Maschinenbau GmbH\nMusterallee 1\n00100 Musterstadt\nRechnung\nBeleg-Nr .:\nBB-2026-67244\nBelegdatum:\n30.10.2026\nLieferdatum:\n29.10.2026\nBestell-Nr .:\n4500001777\nPos.\nMaterial-Nr.\nMenge Bezeichnung\nE-Preis\nG-Preis\n1\nBB-140\n14 Stk Kopierpapier, Größe XL\n64,87\n908,18\n2\nBB-340\n10 Stk Ordner, Größe XL\n6,11\n61,10\n3\nBB-510\n12 Stk Whiteboard, Große S\n112,00\n1.344,00\n4\nBB-310\n50 Stk Ordner, Größe S\n2,35\n117,50\nNettobetrag\n2.430,78 €\nUmsatzsteuer 19 %\n461,85 €\nRechnungsbetrag\n2.892,63 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nProbe Bürobedarf GmbH . Probeplatz 3, 00544 Probstadt . USt-IdNr. DE999001045\nIBAN DE70000000000000070004 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.927
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.937
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.937
+  },
+  "InvoiceDate": {
+   "content": "30.10.2026",
+   "confidence": 0.969
+  },
+  "InvoiceId": {
+   "content": "BB-2026-67244",
+   "confidence": 0.947
+  },
+  "InvoiceTotal": {
+   "content": "2.892,63 €",
+   "confidence": 0.943
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "908,18",
+     "confidence": 0.968
+    },
+    "Description": {
+     "content": "Kopierpapier, Größe XL",
+     "confidence": 0.96
+    },
+    "ProductCode": {
+     "content": "BB-140",
+     "confidence": 0.82
+    },
+    "Quantity": {
+     "content": "14",
+     "confidence": 0.968
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.964
+    },
+    "UnitPrice": {
+     "content": "64,87",
+     "confidence": 0.968
+    }
+   },
+   {
+    "Amount": {
+     "content": "61,10",
+     "confidence": 0.968
+    },
+    "Description": {
+     "content": "Ordner, Größe XL",
+     "confidence": 0.962
+    },
+    "ProductCode": {
+     "content": "BB-340",
+     "confidence": 0.812
+    },
+    "Quantity": {
+     "content": "10",
+     "confidence": 0.968
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.962
+    },
+    "UnitPrice": {
+     "content": "6,11",
+     "confidence": 0.969
+    }
+   },
+   {
+    "Amount": {
+     "content": "1.344,00",
+     "confidence": 0.968
+    },
+    "Description": {
+     "content": "Whiteboard, Große S",
+     "confidence": 0.967
+    },
+    "ProductCode": {
+     "content": "BB-510",
+     "confidence": 0.807
+    },
+    "Quantity": {
+     "content": "12",
+     "confidence": 0.968
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.964
+    },
+    "UnitPrice": {
+     "content": "112,00",
+     "confidence": 0.968
+    }
+   },
+   {
+    "Amount": {
+     "content": "117,50",
+     "confidence": 0.968
+    },
+    "Description": {
+     "content": "Ordner, Größe S",
+     "confidence": 0.962
+    },
+    "ProductCode": {
+     "content": "BB-310",
+     "confidence": 0.812
+    },
+    "Quantity": {
+     "content": "50",
+     "confidence": 0.968
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.965
+    },
+    "UnitPrice": {
+     "content": "2,35",
+     "confidence": 0.969
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE70000000000000070004",
+     "confidence": 0.99
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.661
+  },
+  "PurchaseOrder": {
+   "content": "4500001777",
+   "confidence": 0.941
+  },
+  "SubTotal": {
+   "content": "2.430,78 €",
+   "confidence": 0.943
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "461,85 €",
+     "confidence": 0.959
+    },
+    "Rate": {
+     "content": "19 %",
+     "confidence": 0.959
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "461,85 €",
+   "confidence": 0.943
+  },
+  "VendorAddress": {
+   "content": "Probeplatz 3, 00544 Probstadt",
+   "confidence": 0.927
+  },
+  "VendorAddressRecipient": {
+   "content": "Probe Bürobedarf GmbH",
+   "confidence": 0.919
+  },
+  "VendorName": {
+   "content": "Probe Bürobedarf GmbH",
+   "confidence": 0.908
+  },
+  "VendorTaxId": {
+   "content": "DE999001045",
+   "confidence": 0.941
+  }
+ }
+}

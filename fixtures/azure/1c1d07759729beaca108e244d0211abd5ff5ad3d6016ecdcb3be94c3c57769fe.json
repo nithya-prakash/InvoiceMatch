@@ -1,0 +1,188 @@
+{
+ "pages": 1,
+ "content": "Probe Bürobedarf GmbH\nProbe Bürobedarf GmbH · Probeplatz 3, 00544 Probstadt\nMusterwerk Maschinenbau GmbH\nMusterallee 1\n00100 Musterstadt\nRechnung\nBeleg-Nr .:\nBB-2026-38324\nBelegdatum:\n05.11.2026\nLieferdatum:\n30.10.2026\nBestell-Nr .:\n4500005403\nPos.\nMaterial-Nr.\nMenge Bezeichnung\nE-Preis\nG-Preis\n1\nBB-130\n4 Stk Kopierpapier, Größe L\n49,78\n199,12\n2\nBB-240\n6 Stk Tonerkartusche, Größe XL\n203,84\n1.223,04\n3\nBB-340\n6 Stk Ordner, Größe XL\n6,11\n36,66\n4\nBB-210\n6 Stk Tonerkartusche, Größe S\n78,40\n470,40\nNettobetrag\n1.929,22 €\nUmsatzsteuer 19 %\n366,55 €\nRechnungsbetrag\n2.295,77 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nProbe Bürobedarf GmbH · Probeplatz 3, 00544 Probstadt · USt-IdNr. DE999001045\nIBAN DE70000000000000070004 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.93
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.939
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.939
+  },
+  "InvoiceDate": {
+   "content": "05.11.2026",
+   "confidence": 0.967
+  },
+  "InvoiceId": {
+   "content": "BB-2026-38324",
+   "confidence": 0.944
+  },
+  "InvoiceTotal": {
+   "content": "2.295,77 €",
+   "confidence": 0.956
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "199,12",
+     "confidence": 0.945
+    },
+    "Description": {
+     "content": "Kopierpapier, Größe L",
+     "confidence": 0.94
+    },
+    "ProductCode": {
+     "content": "BB-130",
+     "confidence": 0.619
+    },
+    "Quantity": {
+     "content": "4",
+     "confidence": 0.937
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.928
+    },
+    "UnitPrice": {
+     "content": "49,78",
+     "confidence": 0.938
+    }
+   },
+   {
+    "Amount": {
+     "content": "1.223,04",
+     "confidence": 0.938
+    },
+    "Description": {
+     "content": "Tonerkartusche, Größe XL",
+     "confidence": 0.94
+    },
+    "ProductCode": {
+     "content": "BB-240",
+     "confidence": 0.616
+    },
+    "Quantity": {
+     "content": "6",
+     "confidence": 0.937
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.926
+    },
+    "UnitPrice": {
+     "content": "203,84",
+     "confidence": 0.938
+    }
+   },
+   {
+    "Amount": {
+     "content": "36,66",
+     "confidence": 0.938
+    },
+    "Description": {
+     "content": "Ordner, Größe XL",
+     "confidence": 0.939
+    },
+    "ProductCode": {
+     "content": "BB-340",
+     "confidence": 0.611
+    },
+    "Quantity": {
+     "content": "6",
+     "confidence": 0.937
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.931
+    },
+    "UnitPrice": {
+     "content": "6,11",
+     "confidence": 0.938
+    }
+   },
+   {
+    "Amount": {
+     "content": "470,40",
+     "confidence": 0.938
+    },
+    "Description": {
+     "content": "Tonerkartusche, Größe S",
+     "confidence": 0.94
+    },
+    "ProductCode": {
+     "content": "BB-210",
+     "confidence": 0.614
+    },
+    "Quantity": {
+     "content": "6",
+     "confidence": 0.937
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.931
+    },
+    "UnitPrice": {
+     "content": "78,40",
+     "confidence": 0.944
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE70000000000000070004",
+     "confidence": 0.982
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.658
+  },
+  "PurchaseOrder": {
+   "content": "4500005403",
+   "confidence": 0.847
+  },
+  "SubTotal": {
+   "content": "1.929,22 €",
+   "confidence": 0.957
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "366,55 €",
+     "confidence": 0.938
+    },
+    "Rate": {
+     "content": "19 %",
+     "confidence": 0.938
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "366,55 €",
+   "confidence": 0.954
+  },
+  "VendorAddress": {
+   "content": "Probeplatz 3, 00544 Probstadt",
+   "confidence": 0.933
+  },
+  "VendorAddressRecipient": {
+   "content": "Probe Bürobedarf GmbH",
+   "confidence": 0.94
+  },
+  "VendorName": {
+   "content": "Probe Bürobedarf GmbH",
+   "confidence": 0.927
+  },
+  "VendorTaxId": {
+   "content": "DE999001045",
+   "confidence": 0.967
+  }
+ }
+}

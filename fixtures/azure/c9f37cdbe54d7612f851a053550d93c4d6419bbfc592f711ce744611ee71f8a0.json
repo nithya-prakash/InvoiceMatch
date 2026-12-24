@@ -1,0 +1,402 @@
+{
+ "pages": 2,
+ "content": "Beispiel Elektrotechnik GmbH\nBeispiel Elektrotechnik GmbH . Beispielweg 4, 00322 Beispielstadt\nMusterwerk Maschinenbau GmbH\nRechnungs-Nr .:\nEL-2026-45003\nMusterallee 1\nRechnungsdatum:\n16.09.2026\n00100 Musterstadt\nTag der Lieferung:\n11.09.2026\nBestellnummer:\n4500002369\nRechnung\nPos.\nMaterial-Nr.\nBezeichnung\nMenge\nEinzelpreis\nGesamt\n1\nEL-320\nSteuerleitung, Größe M\n4 Stk\n90,86\n363,44\n2\nEL-530\nNetzteil, Größe L\n16 Stk\n170,05\n2.720,80\n3\nEL-430\nKabelbinder, Größe L\n450 Stk\n0,15\n67,50\n4\nEL-410\nKabelbinder, Größe S\n450 Stk\n0,08\n36,00\n5\nEL-510\nNetzteil, Größe S\n8 Stk\n89,50\n716,00\n6\nEL-110\nSchütz, Größe S\n14 Stk\n38,75\n542,50\n7\nEL-310\nSteuerleitung, Größe S\n12 Stk\n64,90\n778,80\n8\nEL-340\nSteuerleitung, Größe XL\n12 Stk\n168,74\n2.024,88\n9\nEL-220\nSicherungsautomat, Größe M\n2 Stk\n15,68\n31,36\nÜbertrag 7.281,28 €\nBeispiel Elektrotechnik GmbH . Beispielweg 4, 00322 Beispielstadt · USt-IdNr. DE999001029\nIBAN DE27000000000000070002 · Seite 1\nBeispiel Elektrotechnik GmbH . Rechnung EL-2026-45003 . Seite 2\nÜbertrag 7.281,28 €\nPos.\nMaterial-Nr.\nBezeichnung\nMenge\nEinzelpreis\nGesamt\n10\nEL-330\nSteuerleitung, Größe L\n14 Stk\n123,31\n1.726,34\n11\nEL-230\nSicherungsautomat, Größe L\n6 Stk\n21,28\n127,68\n12\nEL-440\nKabelbinder, Größe XL\n50 Stk\n0,21\n10,50\nNettobetrag\n9.145,80 €\nUmsatzsteuer 19 %\n1.737,70 €\nRechnungsbetrag\n10.883,50 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nBeispiel Elektrotechnik GmbH . Beispielweg 4, 00322 Beispielstadt · USt-IdNr. DE999001029\nIBAN DE27000000000000070002 · Seite 2",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.928
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "InvoiceDate": {
+   "content": "16.09.2026",
+   "confidence": 0.975
+  },
+  "InvoiceId": {
+   "content": "EL-2026-45003",
+   "confidence": 0.975
+  },
+  "InvoiceTotal": {
+   "content": "10.883,50 €",
+   "confidence": 0.95
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "363,44",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Steuerleitung, Größe M",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "EL-320",
+     "confidence": 0.515
+    },
+    "Quantity": {
+     "content": "4",
+     "confidence": 0.958
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.679
+    },
+    "UnitPrice": {
+     "content": "90,86",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "2.720,80",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Netzteil, Größe L",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "EL-530",
+     "confidence": 0.499
+    },
+    "Quantity": {
+     "content": "16",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.629
+    },
+    "UnitPrice": {
+     "content": "170,05",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "67,50",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Kabelbinder, Größe L",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "EL-430",
+     "confidence": 0.509
+    },
+    "Quantity": {
+     "content": "450",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.674
+    },
+    "UnitPrice": {
+     "content": "0,15",
+     "confidence": 0.958
+    }
+   },
+   {
+    "Amount": {
+     "content": "36,00",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Kabelbinder, Größe S",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "EL-410",
+     "confidence": 0.504
+    },
+    "Quantity": {
+     "content": "450",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.722
+    },
+    "UnitPrice": {
+     "content": "0,08",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "716,00",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Netzteil, Größe S",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "EL-510",
+     "confidence": 0.38
+    },
+    "Quantity": {
+     "content": "8",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.632
+    },
+    "UnitPrice": {
+     "content": "89,50",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "542,50",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Schütz, Größe S",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "EL-110",
+     "confidence": 0.38
+    },
+    "Quantity": {
+     "content": "14",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.666
+    },
+    "UnitPrice": {
+     "content": "38,75",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "778,80",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Steuerleitung, Größe S",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "EL-310",
+     "confidence": 0.494
+    },
+    "Quantity": {
+     "content": "12",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.67
+    },
+    "UnitPrice": {
+     "content": "64,90",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "2.024,88",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Steuerleitung, Größe XL",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "EL-340",
+     "confidence": 0.518
+    },
+    "Quantity": {
+     "content": "12",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.721
+    },
+    "UnitPrice": {
+     "content": "168,74",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "31,36",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Sicherungsautomat, Größe M",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "EL-220",
+     "confidence": 0.518
+    },
+    "Quantity": {
+     "content": "2",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.508
+    },
+    "UnitPrice": {
+     "content": "15,68",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "1.726,34",
+     "confidence": 0.979
+    },
+    "Description": {
+     "content": "Steuerleitung, Größe L",
+     "confidence": 0.97
+    },
+    "ProductCode": {
+     "content": "EL-330",
+     "confidence": 0.918
+    },
+    "Quantity": {
+     "content": "14",
+     "confidence": 0.979
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.974
+    },
+    "UnitPrice": {
+     "content": "123,31",
+     "confidence": 0.979
+    }
+   },
+   {
+    "Amount": {
+     "content": "127,68",
+     "confidence": 0.979
+    },
+    "Description": {
+     "content": "Sicherungsautomat, Größe L",
+     "confidence": 0.971
+    },
+    "ProductCode": {
+     "content": "EL-230",
+     "confidence": 0.916
+    },
+    "Quantity": {
+     "content": "6",
+     "confidence": 0.979
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.975
+    },
+    "UnitPrice": {
+     "content": "21,28",
+     "confidence": 0.979
+    }
+   },
+   {
+    "Amount": {
+     "content": "10,50",
+     "confidence": 0.979
+    },
+    "Description": {
+     "content": "Kabelbinder, Größe XL",
+     "confidence": 0.971
+    },
+    "ProductCode": {
+     "content": "EL-440",
+     "confidence": 0.972
+    },
+    "Quantity": {
+     "content": "50",
+     "confidence": 0.979
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.932
+    },
+    "UnitPrice": {
+     "content": "0,21",
+     "confidence": 0.979
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE27000000000000070002",
+     "confidence": 0.992
+    }
+   },
+   {
+    "IBAN": {
+     "content": "DE27000000000000070002",
+     "confidence": 0.982
+    }
+   }
+  ],
+  "PurchaseOrder": {
+   "content": "4500002369",
+   "confidence": 0.972
+  },
+  "VendorAddress": {
+   "content": "Beispielweg 4, 00322 Beispielstadt",
+   "confidence": 0.928
+  },
+  "VendorAddressRecipient": {
+   "content": "Beispiel Elektrotechnik GmbH",
+   "confidence": 0.938
+  },
+  "VendorName": {
+   "content": "Beispiel Elektrotechnik GmbH",
+   "confidence": 0.938
+  },
+  "VendorTaxId": {
+   "content": "DE999001029",
+   "confidence": 0.941
+  },
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.879
+  },
+  "SubTotal": {
+   "content": "9.145,80 €",
+   "confidence": 0.95
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "1.737,70 €",
+     "confidence": 0.973
+    },
+    "Rate": {
+     "content": "19 %",
+     "confidence": 0.972
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "1.737,70 €",
+   "confidence": 0.95
+  }
+ }
+}

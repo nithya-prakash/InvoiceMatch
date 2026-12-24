@@ -1,0 +1,16 @@
+{
+ "d": {
+  "results": [
+   {
+    "__metadata": {
+     "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_Supplier('DEMO_S03')",
+     "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_Supplier('DEMO_S03')",
+     "type": "API_BUSINESS_PARTNER.A_SupplierType"
+    },
+    "Supplier": "DEMO_S03",
+    "SupplierName": "Fiktiv Parts Inc.",
+    "VATRegistration": ""
+   }
+  ]
+ }
+}

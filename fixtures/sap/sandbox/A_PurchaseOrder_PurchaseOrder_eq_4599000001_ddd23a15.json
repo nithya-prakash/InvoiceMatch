@@ -1,0 +1,34 @@
+{
+ "d": {
+  "results": [
+   {
+    "__metadata": {
+     "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PURCHASEORDER_PROCESS_SRV/A_PurchaseOrder('4599000001')",
+     "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PURCHASEORDER_PROCESS_SRV/A_PurchaseOrder('4599000001')",
+     "type": "API_PURCHASEORDER_PROCESS_SRV.A_PurchaseOrderType"
+    },
+    "PurchaseOrder": "4599000001",
+    "Supplier": "DEMO_S01",
+    "DocumentCurrency": "EUR",
+    "to_PurchaseOrderItem": {
+     "results": [
+      {
+       "__metadata": {
+        "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PURCHASEORDER_PROCESS_SRV/A_PurchaseOrderItem(PurchaseOrder='4599000001',PurchaseOrderItem='1')",
+        "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_PURCHASEORDER_PROCESS_SRV/A_PurchaseOrderItem(PurchaseOrder='4599000001',PurchaseOrderItem='1')",
+        "type": "API_PURCHASEORDER_PROCESS_SRV.A_PurchaseOrderItemType"
+       },
+       "PurchaseOrderItem": "1",
+       "PurchaseOrderItemText": "Zahnrad Muster",
+       "OrderQuantity": "80",
+       "NetPriceAmount": "24.50",
+       "NetPriceQuantity": "1",
+       "TaxCode": "V1",
+       "Material": "DEMO-ZR-10"
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

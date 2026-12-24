@@ -1,0 +1,136 @@
+{
+ "pages": 1,
+ "content": "Probe Bürobedarf GmbH\nProbe Bürobedarf GmbH . Probeplatz 3, 00544 Probstadt\nMusterwerk Maschinenbau GmbH\nMusterallee 1\n00100 Musterstadt\nRechnung\nBeleg-Nr .:\nBB-2026-34202\nBelegdatum:\n15.09.2026\nLieferdatum:\n12.09.2026\nBestell-Nr .:\n4500007068\nPos.\nMaterial-Nr.\nMenge Bezeichnung\nE-Preis\nG-Preis\n1\nBB-330\n500 Stk Ordner, Größe L\n4,47\n2.235,00\n2\nBB-240\n18 Stk Tonerkartusche, Größe XL\n203,84\n3.669,12\nNettobetrag\n5.904,12 €\nUmsatzsteuer 7 %\n413,29 €\nRechnungsbetrag\n6.317,41 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nProbe Bürobedarf GmbH . Probeplatz 3, 00544 Probstadt . USt-IdNr. DE999001045\nIBAN DE70000000000000070004 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.933
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.939
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.939
+  },
+  "InvoiceDate": {
+   "content": "15.09.2026",
+   "confidence": 0.972
+  },
+  "InvoiceId": {
+   "content": "BB-2026-34202",
+   "confidence": 0.968
+  },
+  "InvoiceTotal": {
+   "content": "6.317,41 €",
+   "confidence": 0.951
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "2.235,00",
+     "confidence": 0.965
+    },
+    "Description": {
+     "content": "Ordner, Größe L",
+     "confidence": 0.959
+    },
+    "ProductCode": {
+     "content": "BB-330",
+     "confidence": 0.806
+    },
+    "Quantity": {
+     "content": "500",
+     "confidence": 0.964
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.962
+    },
+    "UnitPrice": {
+     "content": "4,47",
+     "confidence": 0.965
+    }
+   },
+   {
+    "Amount": {
+     "content": "3.669,12",
+     "confidence": 0.965
+    },
+    "Description": {
+     "content": "Tonerkartusche, Größe XL",
+     "confidence": 0.962
+    },
+    "ProductCode": {
+     "content": "BB-240",
+     "confidence": 0.811
+    },
+    "Quantity": {
+     "content": "18",
+     "confidence": 0.964
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.96
+    },
+    "UnitPrice": {
+     "content": "203,84",
+     "confidence": 0.964
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE70000000000000070004",
+     "confidence": 0.983
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.722
+  },
+  "PurchaseOrder": {
+   "content": "4500007068",
+   "confidence": 0.949
+  },
+  "SubTotal": {
+   "content": "5.904,12 €",
+   "confidence": 0.951
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "413,29 €",
+     "confidence": 0.959
+    },
+    "Rate": {
+     "content": "7 %",
+     "confidence": 0.959
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "413,29 €",
+   "confidence": 0.95
+  },
+  "VendorAddress": {
+   "content": "Probeplatz 3, 00544 Probstadt",
+   "confidence": 0.935
+  },
+  "VendorAddressRecipient": {
+   "content": "Probe Bürobedarf GmbH",
+   "confidence": 0.93
+  },
+  "VendorName": {
+   "content": "Probe Bürobedarf GmbH",
+   "confidence": 0.917
+  },
+  "VendorTaxId": {
+   "content": "DE999001045",
+   "confidence": 0.949
+  }
+ }
+}

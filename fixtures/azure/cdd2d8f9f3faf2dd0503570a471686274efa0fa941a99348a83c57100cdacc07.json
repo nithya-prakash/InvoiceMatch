@@ -1,0 +1,106 @@
+{
+ "pages": 1,
+ "content": "Probe Bürobedarf GmbH\nProbe Bürobedarf GmbH . Probeplatz 3, 00544 Probstadt\nMusterwerk Maschinenbau GmbH\nMusterallee 1\n00100 Musterstadt\nRechnung\nBeleg-Nr .:\nBB-2026-45839\nBelegdatum:\n02.10.2026\nLieferdatum:\n30.09.2026\nPos.\nMaterial-Nr.\nMenge Bezeichnung\nE-Preis\nG-Preis\n1\nBB-520\n4 Stk Whiteboard, Große M\n156,80\n627,20\nNettobetrag\n627,20 €\nUmsatzsteuer 19 %\n119,17 €\nRechnungsbetrag\n746,37 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nProbe Bürobedarf GmbH . Probeplatz 3, 00544 Probstadt . USt-IdNr. DE999001045\nIBAN DE70000000000000070004 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.93
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "InvoiceDate": {
+   "content": "02.10.2026",
+   "confidence": 0.971
+  },
+  "InvoiceId": {
+   "content": "BB-2026-45839",
+   "confidence": 0.95
+  },
+  "InvoiceTotal": {
+   "content": "746,37 €",
+   "confidence": 0.95
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "627,20",
+     "confidence": 0.967
+    },
+    "Description": {
+     "content": "Whiteboard, Große M",
+     "confidence": 0.966
+    },
+    "ProductCode": {
+     "content": "BB-520",
+     "confidence": 0.958
+    },
+    "Quantity": {
+     "content": "4",
+     "confidence": 0.967
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.963
+    },
+    "UnitPrice": {
+     "content": "156,80",
+     "confidence": 0.967
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE70000000000000070004",
+     "confidence": 0.982
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.648
+  },
+  "SubTotal": {
+   "content": "627,20 €",
+   "confidence": 0.95
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "119,17 €",
+     "confidence": 0.959
+    },
+    "Rate": {
+     "content": "19 %",
+     "confidence": 0.959
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "119,17 €",
+   "confidence": 0.949
+  },
+  "VendorAddress": {
+   "content": "Probeplatz 3, 00544 Probstadt",
+   "confidence": 0.93
+  },
+  "VendorAddressRecipient": {
+   "content": "Probe Bürobedarf GmbH",
+   "confidence": 0.93
+  },
+  "VendorName": {
+   "content": "Probe Bürobedarf GmbH",
+   "confidence": 0.916
+  },
+  "VendorTaxId": {
+   "content": "DE999001045",
+   "confidence": 0.957
+  }
+ }
+}

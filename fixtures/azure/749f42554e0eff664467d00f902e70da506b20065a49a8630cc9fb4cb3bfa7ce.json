@@ -1,0 +1,240 @@
+{
+ "pages": 1,
+ "content": "Probe Bürobedarf GmbH\nProbe Bürobedarf GmbH · Probeplatz 3, 00544 Probstadt\nMusterwerk Maschinenbau GmbH\nMusterallee 1\n00100 Musterstadt\nRechnung\nBeleg-Nr .:\nBB-2026-30529\nBelegdatum:\n12.10.2026\nLieferdatum:\n08.10.2026\nBestell-Nr .:\n4500007105\nPos.\nMaterial-Nr.\nMenge Bezeichnung\nE-Preis\nG-Preis\n1\nBB-240\n18 Stk Tonerkartusche, Größe XL\n203,84\n3.669,12\n2\nBB-430\n50 Stk Kugelschreiber, Größe L\n0,93\n46,50\n3\nBB-120\n20 Stk Kopierpapier, Größe M\n34,93\n698,60\n4\nBB-440\n50 Stk Kugelschreiber, Größe XL\n1,27\n63,50\n5\nBB-230\n18 Stk Tonerkartusche, Größe L\n148,96\n2.681,28\n6\nBB-110\n14 Stk Kopierpapier, Größe S\n24,95\n349,30\nNettobetrag\n7.508,30 €\nUmsatzsteuer 16 %\n1.201,33 €\nRechnungsbetrag\n8.709,63 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nProbe Bürobedarf GmbH · Probeplatz 3, 00544 Probstadt · USt-IdNr. DE999001045\nIBAN DE70000000000000070004 · Seite 1 :unselected: :unselected: :selected: :selected:",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.924
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.936
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.936
+  },
+  "InvoiceDate": {
+   "content": "12.10.2026",
+   "confidence": 0.969
+  },
+  "InvoiceId": {
+   "content": "BB-2026-30529",
+   "confidence": 0.961
+  },
+  "InvoiceTotal": {
+   "content": "8.709,63 €",
+   "confidence": 0.941
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "3.669,12",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Tonerkartusche, Größe XL",
+     "confidence": 0.95
+    },
+    "ProductCode": {
+     "content": "BB-240",
+     "confidence": 0.935
+    },
+    "Quantity": {
+     "content": "18",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.954
+    },
+    "UnitPrice": {
+     "content": "203,84",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "46,50",
+     "confidence": 0.958
+    },
+    "Description": {
+     "content": "Kugelschreiber, Größe L",
+     "confidence": 0.949
+    },
+    "ProductCode": {
+     "content": "BB-430",
+     "confidence": 0.931
+    },
+    "Quantity": {
+     "content": "50",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.952
+    },
+    "UnitPrice": {
+     "content": "0,93",
+     "confidence": 0.96
+    }
+   },
+   {
+    "Amount": {
+     "content": "698,60",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Kopierpapier, Größe M",
+     "confidence": 0.95
+    },
+    "ProductCode": {
+     "content": "BB-120",
+     "confidence": 0.787
+    },
+    "Quantity": {
+     "content": "20",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.954
+    },
+    "UnitPrice": {
+     "content": "34,93",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "63,50",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Kugelschreiber, Größe XL",
+     "confidence": 0.949
+    },
+    "ProductCode": {
+     "content": "BB-440",
+     "confidence": 0.932
+    },
+    "Quantity": {
+     "content": "50",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.955
+    },
+    "UnitPrice": {
+     "content": "1,27",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "2.681,28",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Tonerkartusche, Größe L",
+     "confidence": 0.95
+    },
+    "ProductCode": {
+     "content": "BB-230",
+     "confidence": 0.783
+    },
+    "Quantity": {
+     "content": "18",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.954
+    },
+    "UnitPrice": {
+     "content": "148,96",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "349,30",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Kopierpapier, Größe S",
+     "confidence": 0.952
+    },
+    "ProductCode": {
+     "content": "BB-110",
+     "confidence": 0.788
+    },
+    "Quantity": {
+     "content": "14",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.952
+    },
+    "UnitPrice": {
+     "content": "24,95",
+     "confidence": 0.957
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE70000000000000070004",
+     "confidence": 0.981
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.569
+  },
+  "PurchaseOrder": {
+   "content": "4500007105",
+   "confidence": 0.93
+  },
+  "SubTotal": {
+   "content": "7.508,30 €",
+   "confidence": 0.941
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "1.201,33 €",
+     "confidence": 0.95
+    },
+    "Rate": {
+     "content": "16 %",
+     "confidence": 0.949
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "1.201,33 €",
+   "confidence": 0.941
+  },
+  "VendorAddress": {
+   "content": "Probeplatz 3, 00544 Probstadt",
+   "confidence": 0.92
+  },
+  "VendorAddressRecipient": {
+   "content": "Probe Bürobedarf GmbH",
+   "confidence": 0.936
+  },
+  "VendorName": {
+   "content": "Probe Bürobedarf GmbH",
+   "confidence": 0.927
+  },
+  "VendorTaxId": {
+   "content": "DE999001045",
+   "confidence": 0.942
+  }
+ }
+}

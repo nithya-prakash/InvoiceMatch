@@ -1,0 +1,220 @@
+{
+ "pages": 1,
+ "content": "Erika Beispiel Schilderwerkstatt\nErika Beispiel Schilderwerkstatt · Hinterhof 2, 00288 Beispielheim\nMusterwerk Maschinenbau GmbH\nRechnungsnummer:\nSW-2026-62630\nMusterallee 1\nRechnungsdatum:\n05.09.2026\n00100 Musterstadt\nLieferdatum:\n04.09.2026\nBestellnummer:\n4500005181\nRechnung\nPos.\nMaterial-Nr.\nBezeichnung\nMenge\nEinzelpreis\nGesamt\n1\nSW-210\nTypenschild, Größe S\n4 Stk\n5,40\n21,60\n2\nSW-120\nWarnschild, Größe M\n6 Stk\n31,50\n189,00\n3\nSW-340\nTürschild, Größe XL\n4 Stk\n72,80\n291,20\n4\nSW-320\nTürschild, Größe M\n8 Stk\n39,20\n313,60\n5\nSW-230\nTypenschild, Größe L\n18 Stk\n10,26\n184,68\n6\nSW-330\nTürschild, Größe L\n12 Stk\n53,20\n638,40\nNettobetrag\n1.638,48 €\nRechnungsbetrag\n1.638,48 €\nGemäß § 19 UStG wird keine Umsatzsteuer berechnet.\nErika Beispiel Schilderwerkstatt · Hinterhof 2, 00288 Beispielheim · Steuernummer 000/000/00010\nIBAN DE05000000000000070010 - Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.926
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "InvoiceDate": {
+   "content": "05.09.2026",
+   "confidence": 0.972
+  },
+  "InvoiceId": {
+   "content": "SW-2026-62630",
+   "confidence": 0.972
+  },
+  "InvoiceTotal": {
+   "content": "1.638,48 €",
+   "confidence": 0.938
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "21,60",
+     "confidence": 0.959
+    },
+    "Description": {
+     "content": "Typenschild, Größe S",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "SW-210",
+     "confidence": 0.698
+    },
+    "Quantity": {
+     "content": "4",
+     "confidence": 0.959
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.631
+    },
+    "UnitPrice": {
+     "content": "5,40",
+     "confidence": 0.959
+    }
+   },
+   {
+    "Amount": {
+     "content": "189,00",
+     "confidence": 0.959
+    },
+    "Description": {
+     "content": "Warnschild, Größe M",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "SW-120",
+     "confidence": 0.629
+    },
+    "Quantity": {
+     "content": "6",
+     "confidence": 0.959
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.616
+    },
+    "UnitPrice": {
+     "content": "31,50",
+     "confidence": 0.959
+    }
+   },
+   {
+    "Amount": {
+     "content": "291,20",
+     "confidence": 0.959
+    },
+    "Description": {
+     "content": "Türschild, Größe XL",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "SW-340",
+     "confidence": 0.716
+    },
+    "Quantity": {
+     "content": "4",
+     "confidence": 0.959
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.594
+    },
+    "UnitPrice": {
+     "content": "72,80",
+     "confidence": 0.959
+    }
+   },
+   {
+    "Amount": {
+     "content": "313,60",
+     "confidence": 0.959
+    },
+    "Description": {
+     "content": "Türschild, Größe M",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "SW-320",
+     "confidence": 0.715
+    },
+    "Quantity": {
+     "content": "8",
+     "confidence": 0.959
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.623
+    },
+    "UnitPrice": {
+     "content": "39,20",
+     "confidence": 0.959
+    }
+   },
+   {
+    "Amount": {
+     "content": "184,68",
+     "confidence": 0.959
+    },
+    "Description": {
+     "content": "Typenschild, Größe L",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "SW-230",
+     "confidence": 0.701
+    },
+    "Quantity": {
+     "content": "18",
+     "confidence": 0.959
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.631
+    },
+    "UnitPrice": {
+     "content": "10,26",
+     "confidence": 0.959
+    }
+   },
+   {
+    "Amount": {
+     "content": "638,40",
+     "confidence": 0.959
+    },
+    "Description": {
+     "content": "Türschild, Größe L",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "SW-330",
+     "confidence": 0.722
+    },
+    "Quantity": {
+     "content": "12",
+     "confidence": 0.959
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.631
+    },
+    "UnitPrice": {
+     "content": "53,20",
+     "confidence": 0.959
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE05000000000000070010",
+     "confidence": 0.983
+    }
+   }
+  ],
+  "PurchaseOrder": {
+   "content": "4500005181",
+   "confidence": 0.97
+  },
+  "SubTotal": {
+   "content": "1.638,48 €",
+   "confidence": 0.938
+  },
+  "VendorAddress": {
+   "content": "Hinterhof 2, 00288 Beispielheim",
+   "confidence": 0.926
+  },
+  "VendorAddressRecipient": {
+   "content": "Erika Beispiel Schilderwerkstatt",
+   "confidence": 0.938
+  },
+  "VendorName": {
+   "content": "Erika Beispiel Schilderwerkstatt",
+   "confidence": 0.918
+  },
+  "VendorTaxId": {
+   "content": "000/000/00010",
+   "confidence": 0.569
+  }
+ }
+}

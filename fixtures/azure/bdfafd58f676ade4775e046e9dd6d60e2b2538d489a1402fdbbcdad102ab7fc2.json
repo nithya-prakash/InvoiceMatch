@@ -1,0 +1,396 @@
+{
+ "pages": 1,
+ "content": "Fiktiv Verpackungen KG\nFiktiv Verpackungen KG · Fiktivgasse 7, 00433 Fiktivdorf\nMusterwerk Maschinenbau GmbH\nRechnung Nr .:\nVP-2026-38293\nMusterallee 1\nDatum:\n30.10.2026\n00100 Musterstadt\nLeistungsdatum:\n25.10.2026\nIhre Bestellung:\n4500007660\nRechnung\nPos.\nBezeichnung\nMaterial-Nr.\nMenge\nEinzelpreis\nBetrag\n1\nGriffschale, Größe XL\nKT-540\n16 Stk\n12,61\n201,76\n2\nFührungsschiene, Größe S\nKT-410\n4 Stk\n52,10\n208,40\n3\nDichtring, Größe M\nKT-220\n450 Stk\n0,38\n171,00\n4\nDichtring, Größe S\nKT-210\n250 Stk\n0,27\n67,50\n5\nAbdeckhaube, Größe M\nKT-320\n18 Stk\n50,96\n917,28\n6\nGriffschale, Größe M\nKT-520\n2 Stk\n6,79\n13,58\n7\nAbdeckhaube, Größe XL\nKT-340\n16 Stk\n94,64\n1.514,24\n8\nAbdeckhaube, Größe L\nKT-330\n18 Stk\n69,16\n1.244,88\n9\nFührungsschiene, Größe XL\nKT-440\n6 Stk\n135,46\n812,76\n10\nSpritzgussgehäuse, Größe S\nKT-110\n14 Stk\n25,60\n358,40\n11\nGriffschale, Größe L\nKT-530\n20 Stk\n9,22\n184,40\n12\nGriffschale, Größe S\nKT-510\n300 Stk\n4,85\n1.455,00\nNettobetrag\n7.149,20 €\nUmsatzsteuer 19 %\n1.358,35 €\nRechnungsbetrag\n8.507,55 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nFiktiv Verpackungen KG · Fiktivgasse 7, 00433 Fiktivdorf . USt-IdNr. DE999001037\nIBAN DE97000000000000070003 · Seite 1 :selected: :selected: :selected: :selected:",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.926
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.937
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.937
+  },
+  "InvoiceDate": {
+   "content": "30.10.2026",
+   "confidence": 0.965
+  },
+  "InvoiceId": {
+   "content": "VP-2026-38293",
+   "confidence": 0.965
+  },
+  "InvoiceTotal": {
+   "content": "8.507,55 €",
+   "confidence": 0.941
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "201,76",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Griffschale, Größe XL",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "KT-540",
+     "confidence": 0.953
+    },
+    "Quantity": {
+     "content": "16",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.63
+    },
+    "UnitPrice": {
+     "content": "12,61",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "208,40",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Führungsschiene, Größe S",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "KT-410",
+     "confidence": 0.952
+    },
+    "Quantity": {
+     "content": "4",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.592
+    },
+    "UnitPrice": {
+     "content": "52,10",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "171,00",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Dichtring, Größe M",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "KT-220",
+     "confidence": 0.952
+    },
+    "Quantity": {
+     "content": "450",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.632
+    },
+    "UnitPrice": {
+     "content": "0,38",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "67,50",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Dichtring, Größe S",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "KT-210",
+     "confidence": 0.95
+    },
+    "Quantity": {
+     "content": "250",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.591
+    },
+    "UnitPrice": {
+     "content": "0,27",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "917,28",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Abdeckhaube, Größe M",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "KT-320",
+     "confidence": 0.951
+    },
+    "Quantity": {
+     "content": "18",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.62
+    },
+    "UnitPrice": {
+     "content": "50,96",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "13,58",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Griffschale, Größe M",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "KT-520",
+     "confidence": 0.953
+    },
+    "Quantity": {
+     "content": "2",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.517
+    },
+    "UnitPrice": {
+     "content": "6,79",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "1.514,24",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Abdeckhaube, Größe XL",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "KT-340",
+     "confidence": 0.951
+    },
+    "Quantity": {
+     "content": "16",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.628
+    },
+    "UnitPrice": {
+     "content": "94,64",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "1.244,88",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Abdeckhaube, Größe L",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "KT-330",
+     "confidence": 0.953
+    },
+    "Quantity": {
+     "content": "18",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.663
+    },
+    "UnitPrice": {
+     "content": "69,16",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "812,76",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Führungsschiene, Größe XL",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "KT-440",
+     "confidence": 0.952
+    },
+    "Quantity": {
+     "content": "6",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.588
+    },
+    "UnitPrice": {
+     "content": "135,46",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "358,40",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Spritzgussgehäuse, Größe S",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "KT-110",
+     "confidence": 0.95
+    },
+    "Quantity": {
+     "content": "14",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.517
+    },
+    "UnitPrice": {
+     "content": "25,60",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "184,40",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Griffschale, Größe L",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "KT-530",
+     "confidence": 0.952
+    },
+    "Quantity": {
+     "content": "20",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.525
+    },
+    "UnitPrice": {
+     "content": "9,22",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "1.455,00",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Griffschale, Größe S",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "KT-510",
+     "confidence": 0.948
+    },
+    "Quantity": {
+     "content": "300",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.626
+    },
+    "UnitPrice": {
+     "content": "4,85",
+     "confidence": 0.957
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE97000000000000070003",
+     "confidence": 0.984
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.723
+  },
+  "PurchaseOrder": {
+   "content": "4500007660",
+   "confidence": 0.938
+  },
+  "SubTotal": {
+   "content": "7.149,20 €",
+   "confidence": 0.943
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "1.358,35 €",
+     "confidence": 0.957
+    },
+    "Rate": {
+     "content": "19 %",
+     "confidence": 0.957
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "1.358,35 €",
+   "confidence": 0.942
+  },
+  "VendorAddress": {
+   "content": "Fiktivgasse 7, 00433 Fiktivdorf",
+   "confidence": 0.926
+  },
+  "VendorAddressRecipient": {
+   "content": "Fiktiv Verpackungen KG",
+   "confidence": 0.937
+  },
+  "VendorName": {
+   "content": "Fiktiv Verpackungen KG",
+   "confidence": 0.93
+  },
+  "VendorTaxId": {
+   "content": "DE999001037",
+   "confidence": 0.94
+  }
+ }
+}

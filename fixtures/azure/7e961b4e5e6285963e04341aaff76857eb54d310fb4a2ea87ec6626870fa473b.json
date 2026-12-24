@@ -1,0 +1,188 @@
+{
+ "pages": 1,
+ "content": "Fantasia Reinigungsbedarf GmbH\nFantasia Reinigungsbedarf GmbH . Fantasiaring 16, 00988 Fantasiental\nMusterwerk Maschinenbau GmbH\nRechnung Nr .:\nRB-2026-49250\nMusterallee 1\nDatum:\n27.10.2026\n00100 Musterstadt\nLeistungsdatum:\n23.10.2026\nIhre Bestellung:\n4500005884\nRechnung\nPos.\nBezeichnung\nMaterial-Nr.\nMenge\nEinzelpreis\nBetrag\n1\nBodenwischer, Größe XL\nRB-540\n5 Stk\n106,60\n533,00\n2\nPutztuchrolle, Größe M\nRB-220\n12 Stk\n30,94\n371,28\n3\nIndustriereiniger, Größe L\nRB-130\n8 Stk\n64,98\n519,84\n4\nHandschuhe, Größe M\nRB-320\n10 Stk\n12,46\n124,60\nNettobetrag\n1.548,72 €\nUmsatzsteuer 19 %\n294,26 €\nRechnungsbetrag\n1.842,98 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nFantasia Reinigungsbedarf GmbH . Fantasiaring 16, 00988 Fantasiental . USt-IdNr. DE999001086\nIBAN DE59000000000000070008 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.93
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.939
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.939
+  },
+  "InvoiceDate": {
+   "content": "27.10.2026",
+   "confidence": 0.974
+  },
+  "InvoiceId": {
+   "content": "RB-2026-49250",
+   "confidence": 0.974
+  },
+  "InvoiceTotal": {
+   "content": "1.842,98 €",
+   "confidence": 0.95
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "533,00",
+     "confidence": 0.526
+    },
+    "Description": {
+     "content": "Bodenwischer, Größe XL",
+     "confidence": 0.719
+    },
+    "ProductCode": {
+     "content": "RB-540",
+     "confidence": 0.539
+    },
+    "Quantity": {
+     "content": "5",
+     "confidence": 0.526
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.429
+    },
+    "UnitPrice": {
+     "content": "106,60",
+     "confidence": 0.525
+    }
+   },
+   {
+    "Amount": {
+     "content": "371,28",
+     "confidence": 0.525
+    },
+    "Description": {
+     "content": "Putztuchrolle, Größe M",
+     "confidence": 0.716
+    },
+    "ProductCode": {
+     "content": "RB-220",
+     "confidence": 0.542
+    },
+    "Quantity": {
+     "content": "12",
+     "confidence": 0.531
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.449
+    },
+    "UnitPrice": {
+     "content": "30,94",
+     "confidence": 0.525
+    }
+   },
+   {
+    "Amount": {
+     "content": "519,84",
+     "confidence": 0.525
+    },
+    "Description": {
+     "content": "Industriereiniger, Größe L",
+     "confidence": 0.717
+    },
+    "ProductCode": {
+     "content": "RB-130",
+     "confidence": 0.547
+    },
+    "Quantity": {
+     "content": "8",
+     "confidence": 0.526
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.465
+    },
+    "UnitPrice": {
+     "content": "64,98",
+     "confidence": 0.525
+    }
+   },
+   {
+    "Amount": {
+     "content": "124,60",
+     "confidence": 0.525
+    },
+    "Description": {
+     "content": "Handschuhe, Größe M",
+     "confidence": 0.716
+    },
+    "ProductCode": {
+     "content": "RB-320",
+     "confidence": 0.548
+    },
+    "Quantity": {
+     "content": "10",
+     "confidence": 0.535
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.45
+    },
+    "UnitPrice": {
+     "content": "12,46",
+     "confidence": 0.526
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE59000000000000070008",
+     "confidence": 0.986
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.723
+  },
+  "PurchaseOrder": {
+   "content": "4500005884",
+   "confidence": 0.968
+  },
+  "SubTotal": {
+   "content": "1.548,72 €",
+   "confidence": 0.95
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "294,26 €",
+     "confidence": 0.645
+    },
+    "Rate": {
+     "content": "19 %",
+     "confidence": 0.639
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "294,26 €",
+   "confidence": 0.95
+  },
+  "VendorAddress": {
+   "content": "Fantasiaring 16, 00988 Fantasiental",
+   "confidence": 0.93
+  },
+  "VendorAddressRecipient": {
+   "content": "Fantasia Reinigungsbedarf GmbH",
+   "confidence": 0.938
+  },
+  "VendorName": {
+   "content": "Fantasia Reinigungsbedarf GmbH",
+   "confidence": 0.938
+  },
+  "VendorTaxId": {
+   "content": "DE999001086",
+   "confidence": 0.94
+  }
+ }
+}

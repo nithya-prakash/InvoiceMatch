@@ -1,0 +1,214 @@
+{
+ "pages": 1,
+ "content": "Muster Metallbau GmbH\nMuster Metallbau GmbH · Musterstraße 12, 00211 Musterhausen\nMusterwerk Maschinenbau GmbH\nRechnungsnummer:\nMB-2026-43168\nMusterallee 1\nRechnungsdatum:\n13.11.2026\n00100 Musterstadt\nLieferdatum:\n12.11.2026\nBestellnummer:\n4500003997\nRechnung\nPos.\nMaterial-Nr.\nBezeichnung\nMenge\nEinzelpreis\nGesamt\n1\nMB-310\nVierkantrohr, Größe S\n20 Stk\n33,15\n663,00\n2\nMB-330\nVierkantrohr, Größe L\n18 Stk\n62,99\n1.133,82\n3\nMB-420\nUnterlegscheibe, Größe M\n150 Stk\n0,17\n25,50\n4\nMB-320\nVierkantrohr, Größe M\n18 Stk\n46,41\n835,38\n5\nMB-240\nLochblech, Größe XL\n14 Stk\n72,54\n1.015,56\nNettobetrag\n3.673,26 €\nUmsatzsteuer 19 %\n697,92 €\nRechnungsbetrag\n4.371,18 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nMuster Metallbau GmbH · Musterstraße 12, 00211 Musterhausen · USt-IdNr. DE999001011\nIBAN DE54000000000000070001 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.926
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.937
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.937
+  },
+  "InvoiceDate": {
+   "content": "13.11.2026",
+   "confidence": 0.973
+  },
+  "InvoiceId": {
+   "content": "MB-2026-43168",
+   "confidence": 0.972
+  },
+  "InvoiceTotal": {
+   "content": "4.371,18 €",
+   "confidence": 0.945
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "663,00",
+     "confidence": 0.958
+    },
+    "Description": {
+     "content": "Vierkantrohr, Größe S",
+     "confidence": 0.956
+    },
+    "ProductCode": {
+     "content": "MB-310",
+     "confidence": 0.732
+    },
+    "Quantity": {
+     "content": "20",
+     "confidence": 0.958
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.95
+    },
+    "UnitPrice": {
+     "content": "33,15",
+     "confidence": 0.958
+    }
+   },
+   {
+    "Amount": {
+     "content": "1.133,82",
+     "confidence": 0.958
+    },
+    "Description": {
+     "content": "Vierkantrohr, Größe L",
+     "confidence": 0.956
+    },
+    "ProductCode": {
+     "content": "MB-330",
+     "confidence": 0.747
+    },
+    "Quantity": {
+     "content": "18",
+     "confidence": 0.958
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.951
+    },
+    "UnitPrice": {
+     "content": "62,99",
+     "confidence": 0.958
+    }
+   },
+   {
+    "Amount": {
+     "content": "25,50",
+     "confidence": 0.958
+    },
+    "Description": {
+     "content": "Unterlegscheibe, Größe M",
+     "confidence": 0.956
+    },
+    "ProductCode": {
+     "content": "MB-420",
+     "confidence": 0.743
+    },
+    "Quantity": {
+     "content": "150",
+     "confidence": 0.958
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.952
+    },
+    "UnitPrice": {
+     "content": "0,17",
+     "confidence": 0.958
+    }
+   },
+   {
+    "Amount": {
+     "content": "835,38",
+     "confidence": 0.958
+    },
+    "Description": {
+     "content": "Vierkantrohr, Größe M",
+     "confidence": 0.956
+    },
+    "ProductCode": {
+     "content": "MB-320",
+     "confidence": 0.719
+    },
+    "Quantity": {
+     "content": "18",
+     "confidence": 0.958
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.945
+    },
+    "UnitPrice": {
+     "content": "46,41",
+     "confidence": 0.958
+    }
+   },
+   {
+    "Amount": {
+     "content": "1.015,56",
+     "confidence": 0.958
+    },
+    "Description": {
+     "content": "Lochblech, Größe XL",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "MB-240",
+     "confidence": 0.727
+    },
+    "Quantity": {
+     "content": "14",
+     "confidence": 0.958
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.802
+    },
+    "UnitPrice": {
+     "content": "72,54",
+     "confidence": 0.958
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE54000000000000070001",
+     "confidence": 0.988
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.722
+  },
+  "PurchaseOrder": {
+   "content": "4500003997",
+   "confidence": 0.969
+  },
+  "SubTotal": {
+   "content": "3.673,26 €",
+   "confidence": 0.946
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "697,92 €",
+     "confidence": 0.956
+    },
+    "Rate": {
+     "content": "19 %",
+     "confidence": 0.956
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "697,92 €",
+   "confidence": 0.942
+  },
+  "VendorAddress": {
+   "content": "Musterstraße 12, 00211 Musterhausen",
+   "confidence": 0.926
+  },
+  "VendorAddressRecipient": {
+   "content": "Muster Metallbau GmbH",
+   "confidence": 0.938
+  },
+  "VendorName": {
+   "content": "Muster Metallbau GmbH",
+   "confidence": 0.937
+  },
+  "VendorTaxId": {
+   "content": "DE999001011",
+   "confidence": 0.96
+  }
+ }
+}

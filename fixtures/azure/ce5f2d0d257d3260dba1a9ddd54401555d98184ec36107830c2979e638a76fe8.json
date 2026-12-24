@@ -1,0 +1,240 @@
+{
+ "pages": 1,
+ "content": "Fiktiv Verpackungen KG\nFiktiv Verpackungen KG · Fiktivgasse 7, 00433 Fiktivdorf\nMusterwerk Maschinenbau GmbH\nRechnung Nr .:\nVP-2026-25263\nMusterallee 1\nDatum:\n22.11.2026\n00100 Musterstadt\nLeistungsdatum:\n18.11.2026\nIhre Bestellung:\n4500001074\nRechnung\nPos.\nBezeichnung\nMaterial-Nr.\nMenge\nEinzelpreis\nBetrag\n1\nHolzkiste, Größe L\nVP-530\n14 Stk\n108,30\n1.516,20\n2\nPalettenhaube, Größe M\nVP-320\n4 Stk\n44,24\n176,96\n3\nFaltkarton, Größe S\nVP-110\n350 Stk\n0,85\n297,50\n4\nPalettenhaube, Größe XL\nVP-340\n20 Stk\n82,16\n1.643,20\n5\nHolzkiste, Größe S\nVP-510\n18 Stk\n57,00\n1.026,00\n6\nStretchfolie, Größe XL\nVP-240\n16 Stk\n60,84\n973,44\nNettobetrag\n5.633,30 €\nUmsatzsteuer 19 %\n1.070,33 €\nRechnungsbetrag\n6.703,63 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nFiktiv Verpackungen KG . Fiktivgasse 7, 00433 Fiktivdorf . USt-IdNr. DE999001037\nIBAN DE97000000000000070003 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.93
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.939
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.939
+  },
+  "InvoiceDate": {
+   "content": "22.11.2026",
+   "confidence": 0.975
+  },
+  "InvoiceId": {
+   "content": "VP-2026-25263",
+   "confidence": 0.975
+  },
+  "InvoiceTotal": {
+   "content": "6.703,63 €",
+   "confidence": 0.95
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "1.516,20",
+     "confidence": 0.852
+    },
+    "Description": {
+     "content": "Holzkiste, Größe L",
+     "confidence": 0.842
+    },
+    "ProductCode": {
+     "content": "VP-530",
+     "confidence": 0.85
+    },
+    "Quantity": {
+     "content": "14",
+     "confidence": 0.852
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.61
+    },
+    "UnitPrice": {
+     "content": "108,30",
+     "confidence": 0.852
+    }
+   },
+   {
+    "Amount": {
+     "content": "176,96",
+     "confidence": 0.852
+    },
+    "Description": {
+     "content": "Palettenhaube, Größe M",
+     "confidence": 0.839
+    },
+    "ProductCode": {
+     "content": "VP-320",
+     "confidence": 0.848
+    },
+    "Quantity": {
+     "content": "4",
+     "confidence": 0.852
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.527
+    },
+    "UnitPrice": {
+     "content": "44,24",
+     "confidence": 0.852
+    }
+   },
+   {
+    "Amount": {
+     "content": "297,50",
+     "confidence": 0.852
+    },
+    "Description": {
+     "content": "Faltkarton, Größe S",
+     "confidence": 0.841
+    },
+    "ProductCode": {
+     "content": "VP-110",
+     "confidence": 0.848
+    },
+    "Quantity": {
+     "content": "350",
+     "confidence": 0.852
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.63
+    },
+    "UnitPrice": {
+     "content": "0,85",
+     "confidence": 0.852
+    }
+   },
+   {
+    "Amount": {
+     "content": "1.643,20",
+     "confidence": 0.852
+    },
+    "Description": {
+     "content": "Palettenhaube, Größe XL",
+     "confidence": 0.839
+    },
+    "ProductCode": {
+     "content": "VP-340",
+     "confidence": 0.848
+    },
+    "Quantity": {
+     "content": "20",
+     "confidence": 0.852
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.589
+    },
+    "UnitPrice": {
+     "content": "82,16",
+     "confidence": 0.852
+    }
+   },
+   {
+    "Amount": {
+     "content": "1.026,00",
+     "confidence": 0.852
+    },
+    "Description": {
+     "content": "Holzkiste, Größe S",
+     "confidence": 0.84
+    },
+    "ProductCode": {
+     "content": "VP-510",
+     "confidence": 0.847
+    },
+    "Quantity": {
+     "content": "18",
+     "confidence": 0.852
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.119
+    },
+    "UnitPrice": {
+     "content": "57,00",
+     "confidence": 0.852
+    }
+   },
+   {
+    "Amount": {
+     "content": "973,44",
+     "confidence": 0.852
+    },
+    "Description": {
+     "content": "Stretchfolie, Größe XL",
+     "confidence": 0.841
+    },
+    "ProductCode": {
+     "content": "VP-240",
+     "confidence": 0.849
+    },
+    "Quantity": {
+     "content": "16",
+     "confidence": 0.852
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.589
+    },
+    "UnitPrice": {
+     "content": "60,84",
+     "confidence": 0.852
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE97000000000000070003",
+     "confidence": 0.984
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.72
+  },
+  "PurchaseOrder": {
+   "content": "4500001074",
+   "confidence": 0.966
+  },
+  "SubTotal": {
+   "content": "5.633,30 €",
+   "confidence": 0.95
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "1.070,33 €",
+     "confidence": 0.848
+    },
+    "Rate": {
+     "content": "19 %",
+     "confidence": 0.847
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "1.070,33 €",
+   "confidence": 0.95
+  },
+  "VendorAddress": {
+   "content": "Fiktivgasse 7, 00433 Fiktivdorf",
+   "confidence": 0.93
+  },
+  "VendorAddressRecipient": {
+   "content": "Fiktiv Verpackungen KG",
+   "confidence": 0.939
+  },
+  "VendorName": {
+   "content": "Fiktiv Verpackungen KG",
+   "confidence": 0.938
+  },
+  "VendorTaxId": {
+   "content": "DE999001037",
+   "confidence": 0.964
+  }
+ }
+}

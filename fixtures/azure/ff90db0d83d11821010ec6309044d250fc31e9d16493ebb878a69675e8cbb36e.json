@@ -1,0 +1,162 @@
+{
+ "pages": 1,
+ "content": "Probe Bürobedarf GmbH\nProbe Bürobedarf GmbH · Probeplatz 3, 00544 Probstadt\nMusterwerk Maschinenbau GmbH\nMusterallee 1\n00100 Musterstadt\nRechnung\nBeleg-Nr .:\nBB-2026-11313\nBelegdatum:\n19.10.2026\nLieferdatum:\n16.10.2026\nBestell-Nr .:\n4500004108\nPos.\nMaterial-Nr.\nMenge Bezeichnung\nE-Preis\nG-Preis\n1\nBB-110\n12 Stk Kopierpapier, Größe S\n24,95\n299,40\n2\nBB-340\n10 Stk Ordner, Größe XL\n6,11\n61,10\n3\nBB-410\n400 Stk Kugelschreiber, Größe S\n0,49\n196,00\nNettobetrag\n556,50 €\nUmsatzsteuer 19 %\n105,74 €\nRechnungsbetrag\n662,24 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nProbe Bürobedarf GmbH · Probeplatz 3, 00544 Probstadt · USt-IdNr. DE999001045\nIBAN DE70000000000000070004 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.929
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "InvoiceDate": {
+   "content": "19.10.2026",
+   "confidence": 0.973
+  },
+  "InvoiceId": {
+   "content": "BB-2026-11313",
+   "confidence": 0.97
+  },
+  "InvoiceTotal": {
+   "content": "662,24 €",
+   "confidence": 0.95
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "299,40",
+     "confidence": 0.955
+    },
+    "Description": {
+     "content": "Kopierpapier, Größe S",
+     "confidence": 0.952
+    },
+    "ProductCode": {
+     "content": "BB-110",
+     "confidence": 0.713
+    },
+    "Quantity": {
+     "content": "12",
+     "confidence": 0.954
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.944
+    },
+    "UnitPrice": {
+     "content": "24,95",
+     "confidence": 0.955
+    }
+   },
+   {
+    "Amount": {
+     "content": "61,10",
+     "confidence": 0.956
+    },
+    "Description": {
+     "content": "Ordner, Größe XL",
+     "confidence": 0.952
+    },
+    "ProductCode": {
+     "content": "BB-340",
+     "confidence": 0.703
+    },
+    "Quantity": {
+     "content": "10",
+     "confidence": 0.954
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.941
+    },
+    "UnitPrice": {
+     "content": "6,11",
+     "confidence": 0.955
+    }
+   },
+   {
+    "Amount": {
+     "content": "196,00",
+     "confidence": 0.954
+    },
+    "Description": {
+     "content": "Kugelschreiber, Größe S",
+     "confidence": 0.952
+    },
+    "ProductCode": {
+     "content": "BB-410",
+     "confidence": 0.702
+    },
+    "Quantity": {
+     "content": "400",
+     "confidence": 0.953
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.946
+    },
+    "UnitPrice": {
+     "content": "0,49",
+     "confidence": 0.955
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE70000000000000070004",
+     "confidence": 0.985
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.576
+  },
+  "PurchaseOrder": {
+   "content": "4500004108",
+   "confidence": 0.822
+  },
+  "SubTotal": {
+   "content": "556,50 €",
+   "confidence": 0.95
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "105,74 €",
+     "confidence": 0.952
+    },
+    "Rate": {
+     "content": "19 %",
+     "confidence": 0.951
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "105,74 €",
+   "confidence": 0.948
+  },
+  "VendorAddress": {
+   "content": "Probeplatz 3, 00544 Probstadt",
+   "confidence": 0.929
+  },
+  "VendorAddressRecipient": {
+   "content": "Probe Bürobedarf GmbH",
+   "confidence": 0.938
+  },
+  "VendorName": {
+   "content": "Probe Bürobedarf GmbH",
+   "confidence": 0.93
+  },
+  "VendorTaxId": {
+   "content": "DE999001045",
+   "confidence": 0.966
+  }
+ }
+}

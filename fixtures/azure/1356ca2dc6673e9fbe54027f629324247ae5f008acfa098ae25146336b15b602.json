@@ -1,0 +1,162 @@
+{
+ "pages": 1,
+ "content": "Platzhalter Lebensmittel GmbH\nPlatzhalter Lebensmittel GmbH · Platzhalterweg 5, 00877 Platzhalten\nMusterwerk Maschinenbau GmbH\nMusterallee 1\n00100 Musterstadt\nRechnung\nBeleg-Nr .:\nLM-2026-51230\nBelegdatum:\n28.09.2026\nLieferdatum:\n27.09.2026\nBestell-Nr .:\n4500006069\nPos.\nMaterial-Nr.\nMenge Bezeichnung\nE-Preis\nG-Preis\n1\nLM-330\n2 Stk Haferkekse, Größe L\n5,89\n11,78\n2\nLM-210\n14 Stk Teebeutel Karton, Größe S\n21,45\n300,30\n3\nLM-420\n10 Stk Vollmilch Karton, Größe M\n18,48\n184,80\nNettobetrag\n496,88 €\nUmsatzsteuer 7 %\n34,78 €\nRechnungsbetrag\n531,66 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nPlatzhalter Lebensmittel GmbH · Platzhalterweg 5, 00877 Platzhalten · USt-IdNr. DE999001078\nIBAN DE86000000000000070007 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.932
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.939
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.939
+  },
+  "InvoiceDate": {
+   "content": "28.09.2026",
+   "confidence": 0.967
+  },
+  "InvoiceId": {
+   "content": "LM-2026-51230",
+   "confidence": 0.965
+  },
+  "InvoiceTotal": {
+   "content": "531,66 €",
+   "confidence": 0.956
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "11,78",
+     "confidence": 0.948
+    },
+    "Description": {
+     "content": "Haferkekse, Größe L",
+     "confidence": 0.952
+    },
+    "ProductCode": {
+     "content": "LM-330",
+     "confidence": 0.704
+    },
+    "Quantity": {
+     "content": "2",
+     "confidence": 0.943
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.938
+    },
+    "UnitPrice": {
+     "content": "5,89",
+     "confidence": 0.944
+    }
+   },
+   {
+    "Amount": {
+     "content": "300,30",
+     "confidence": 0.968
+    },
+    "Description": {
+     "content": "Teebeutel Karton, Größe S",
+     "confidence": 0.955
+    },
+    "ProductCode": {
+     "content": "LM-210",
+     "confidence": 0.681
+    },
+    "Quantity": {
+     "content": "14",
+     "confidence": 0.943
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.937
+    },
+    "UnitPrice": {
+     "content": "21,45",
+     "confidence": 0.944
+    }
+   },
+   {
+    "Amount": {
+     "content": "184,80",
+     "confidence": 0.944
+    },
+    "Description": {
+     "content": "Vollmilch Karton, Größe M",
+     "confidence": 0.955
+    },
+    "ProductCode": {
+     "content": "LM-420",
+     "confidence": 0.681
+    },
+    "Quantity": {
+     "content": "10",
+     "confidence": 0.943
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.938
+    },
+    "UnitPrice": {
+     "content": "18,48",
+     "confidence": 0.944
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE86000000000000070007",
+     "confidence": 0.989
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.647
+  },
+  "PurchaseOrder": {
+   "content": "4500006069",
+   "confidence": 0.844
+  },
+  "SubTotal": {
+   "content": "496,88 €",
+   "confidence": 0.955
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "34,78 €",
+     "confidence": 0.957
+    },
+    "Rate": {
+     "content": "7 %",
+     "confidence": 0.947
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "34,78 €",
+   "confidence": 0.938
+  },
+  "VendorAddress": {
+   "content": "Platzhalterweg 5, 00877 Platzhalten",
+   "confidence": 0.936
+  },
+  "VendorAddressRecipient": {
+   "content": "Platzhalter Lebensmittel GmbH",
+   "confidence": 0.941
+  },
+  "VendorName": {
+   "content": "Platzhalter Lebensmittel GmbH",
+   "confidence": 0.938
+  },
+  "VendorTaxId": {
+   "content": "DE999001078",
+   "confidence": 0.966
+  }
+ }
+}

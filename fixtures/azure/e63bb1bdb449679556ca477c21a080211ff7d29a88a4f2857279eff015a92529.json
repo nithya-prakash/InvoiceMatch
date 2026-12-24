@@ -1,0 +1,162 @@
+{
+ "pages": 1,
+ "content": "Fantasia Reinigungsbedarf GmbH\nFantasia Reinigungsbedarf GmbH · Fantasiaring 16, 00988 Fantasiental\nMusterwerk Maschinenbau GmbH\nRechnung Nr .:\nRB-2026-64349\nMusterallee 1\nDatum:\n04.09.2026\n00100 Musterstadt\nLeistungsdatum:\n01.09.2026\nIhre Bestellung:\n4500004256\nRechnung\nPos. Bezeichnung\nMaterial-Nr.\nMenge\nEinzelpreis\nBetrag\n1\nMüllsack, Größe M\nRB-420\n400 Stk\n0,49\n196,00\n2\nHandschuhe, Größe XL\nRB-340\n8 Stk\n23,14\n185,12\n3\nBodenwischer, Größe M\nRB-520\n2 Stk\n57,40\n114,80\nNettobetrag\n495,92 €\nUmsatzsteuer 19 %\n94,22 €\nRechnungsbetrag\n590,14 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nFantasia Reinigungsbedarf GmbH · Fantasiaring 16, 00988 Fantasiental · USt-IdNr. DE999001086\nIBAN DE59000000000000070008 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.927
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "InvoiceDate": {
+   "content": "04.09.2026",
+   "confidence": 0.974
+  },
+  "InvoiceId": {
+   "content": "RB-2026-64349",
+   "confidence": 0.974
+  },
+  "InvoiceTotal": {
+   "content": "590,14 €",
+   "confidence": 0.945
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "196,00",
+     "confidence": 0.96
+    },
+    "Description": {
+     "content": "Müllsack, Größe M",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "RB-420",
+     "confidence": 0.958
+    },
+    "Quantity": {
+     "content": "400",
+     "confidence": 0.96
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.639
+    },
+    "UnitPrice": {
+     "content": "0,49",
+     "confidence": 0.96
+    }
+   },
+   {
+    "Amount": {
+     "content": "185,12",
+     "confidence": 0.96
+    },
+    "Description": {
+     "content": "Handschuhe, Größe XL",
+     "confidence": 0.958
+    },
+    "ProductCode": {
+     "content": "RB-340",
+     "confidence": 0.958
+    },
+    "Quantity": {
+     "content": "8",
+     "confidence": 0.96
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.616
+    },
+    "UnitPrice": {
+     "content": "23,14",
+     "confidence": 0.96
+    }
+   },
+   {
+    "Amount": {
+     "content": "114,80",
+     "confidence": 0.96
+    },
+    "Description": {
+     "content": "Bodenwischer, Größe M",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "RB-520",
+     "confidence": 0.958
+    },
+    "Quantity": {
+     "content": "2",
+     "confidence": 0.96
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.613
+    },
+    "UnitPrice": {
+     "content": "57,40",
+     "confidence": 0.96
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE59000000000000070008",
+     "confidence": 0.981
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.717
+  },
+  "PurchaseOrder": {
+   "content": "4500004256",
+   "confidence": 0.946
+  },
+  "SubTotal": {
+   "content": "495,92 €",
+   "confidence": 0.947
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "94,22 €",
+     "confidence": 0.958
+    },
+    "Rate": {
+     "content": "19 %",
+     "confidence": 0.958
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "94,22 €",
+   "confidence": 0.944
+  },
+  "VendorAddress": {
+   "content": "Fantasiaring 16, 00988 Fantasiental",
+   "confidence": 0.928
+  },
+  "VendorAddressRecipient": {
+   "content": "Fantasia Reinigungsbedarf GmbH",
+   "confidence": 0.938
+  },
+  "VendorName": {
+   "content": "Fantasia Reinigungsbedarf GmbH",
+   "confidence": 0.935
+  },
+  "VendorTaxId": {
+   "content": "DE999001086",
+   "confidence": 0.95
+  }
+ }
+}

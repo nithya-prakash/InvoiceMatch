@@ -1,0 +1,188 @@
+{
+ "pages": 1,
+ "content": "Fiktiv Verpackungen KG\nFiktiv Verpackungen KG · Fiktivgasse 7, 00433 Fiktivdorf\nMusterwerk Maschinenbau GmbH\nRechnung Nr .:\nVP-2026-82078\nMusterallee 1\nDatum:\n21.10.2026\n00100 Musterstadt\nLeistungsdatum:\n20.10.2026\nIhre Bestellung:\n4500004737\nRechnung\nPos.\nBezeichnung\nMaterial-Nr.\nMenge\nEinzelpreis\nBetrag\n1\nPalettenhaube, Größe XL\nVP-340\n10 Stk\n82,16\n821,60\n2\nStretchfolie, Größe L\nVP-230\n12 Stk\n44,46\n533,52\n3\nHolzkiste, Größe M\nVP-520\n8 Stk\n79,80\n638,40\n4\nKlebeband, Größe XL\nVP-440\n12 Stk\n5,59\n67,08\nNettobetrag\n2.060,60 €\nUmsatzsteuer 19 %\n391,51 €\nRechnungsbetrag\n2.452,11 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nFiktiv Verpackungen KG · Fiktivgasse 7, 00433 Fiktivdorf · USt-IdNr. DE999001037\nIBAN DE97000000000000070003 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.927
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "InvoiceDate": {
+   "content": "21.10.2026",
+   "confidence": 0.972
+  },
+  "InvoiceId": {
+   "content": "VP-2026-82078",
+   "confidence": 0.972
+  },
+  "InvoiceTotal": {
+   "content": "2.452,11 €",
+   "confidence": 0.947
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "821,60",
+     "confidence": 0.952
+    },
+    "Description": {
+     "content": "Palettenhaube, Größe XL",
+     "confidence": 0.945
+    },
+    "ProductCode": {
+     "content": "VP-340",
+     "confidence": 0.923
+    },
+    "Quantity": {
+     "content": "10",
+     "confidence": 0.951
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.724
+    },
+    "UnitPrice": {
+     "content": "82,16",
+     "confidence": 0.952
+    }
+   },
+   {
+    "Amount": {
+     "content": "533,52",
+     "confidence": 0.952
+    },
+    "Description": {
+     "content": "Stretchfolie, Größe L",
+     "confidence": 0.945
+    },
+    "ProductCode": {
+     "content": "VP-230",
+     "confidence": 0.922
+    },
+    "Quantity": {
+     "content": "12",
+     "confidence": 0.952
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.718
+    },
+    "UnitPrice": {
+     "content": "44,46",
+     "confidence": 0.952
+    }
+   },
+   {
+    "Amount": {
+     "content": "638,40",
+     "confidence": 0.952
+    },
+    "Description": {
+     "content": "Holzkiste, Größe M",
+     "confidence": 0.945
+    },
+    "ProductCode": {
+     "content": "VP-520",
+     "confidence": 0.922
+    },
+    "Quantity": {
+     "content": "8",
+     "confidence": 0.952
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.714
+    },
+    "UnitPrice": {
+     "content": "79,80",
+     "confidence": 0.952
+    }
+   },
+   {
+    "Amount": {
+     "content": "67,08",
+     "confidence": 0.952
+    },
+    "Description": {
+     "content": "Klebeband, Größe XL",
+     "confidence": 0.945
+    },
+    "ProductCode": {
+     "content": "VP-440",
+     "confidence": 0.923
+    },
+    "Quantity": {
+     "content": "12",
+     "confidence": 0.952
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.715
+    },
+    "UnitPrice": {
+     "content": "5,59",
+     "confidence": 0.952
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE97000000000000070003",
+     "confidence": 0.991
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.712
+  },
+  "PurchaseOrder": {
+   "content": "4500004737",
+   "confidence": 0.937
+  },
+  "SubTotal": {
+   "content": "2.060,60 €",
+   "confidence": 0.948
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "391,51 €",
+     "confidence": 0.946
+    },
+    "Rate": {
+     "content": "19 %",
+     "confidence": 0.945
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "391,51 €",
+   "confidence": 0.946
+  },
+  "VendorAddress": {
+   "content": "Fiktivgasse 7, 00433 Fiktivdorf",
+   "confidence": 0.926
+  },
+  "VendorAddressRecipient": {
+   "content": "Fiktiv Verpackungen KG",
+   "confidence": 0.938
+  },
+  "VendorName": {
+   "content": "Fiktiv Verpackungen KG",
+   "confidence": 0.938
+  },
+  "VendorTaxId": {
+   "content": "DE999001037",
+   "confidence": 0.95
+  }
+ }
+}

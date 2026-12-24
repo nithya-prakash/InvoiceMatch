@@ -1,0 +1,90 @@
+{
+ "pages": 1,
+ "content": "Erika Beispiel Schilderwerkstatt\nErika Beispiel Schilderwerkstatt · Hinterhof 2, 00288 Beispielheim\nMusterwerk Maschinenbau GmbH\nRechnungsnummer:\nSW-2026-54947\nMusterallee 1\nRechnungsdatum:\n07.09.2026\n00100 Musterstadt\nLieferdatum:\n05.09.2026\nBestellnummer:\n4500005107\nRechnung\nPos. Material-Nr.\nBezeichnung\nMenge\nEinzelpreis\nGesamt\n1\nSW-140\nWarnschild, Größe XL\n6 Stk\n58,50\n351,00\nNettobetrag\n351,00 €\nRechnungsbetrag\n351,00 €\nGemäß § 19 UStG wird keine Umsatzsteuer berechnet.\nErika Beispiel Schilderwerkstatt · Hinterhof 2, 00288 Beispielheim · Steuernummer 000/000/00010\nIBAN DE05000000000000070010 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.937
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.943
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.943
+  },
+  "InvoiceDate": {
+   "content": "07.09.2026",
+   "confidence": 0.982
+  },
+  "InvoiceId": {
+   "content": "SW-2026-54947",
+   "confidence": 0.982
+  },
+  "InvoiceTotal": {
+   "content": "351,00 €",
+   "confidence": 0.95
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "351,00",
+     "confidence": 0.897
+    },
+    "Description": {
+     "content": "Warnschild, Größe XL",
+     "confidence": 0.936
+    },
+    "ProductCode": {
+     "content": "SW-140",
+     "confidence": 0.852
+    },
+    "Quantity": {
+     "content": "6",
+     "confidence": 0.898
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.871
+    },
+    "UnitPrice": {
+     "content": "58,50",
+     "confidence": 0.898
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE05000000000000070010",
+     "confidence": 0.972
+    }
+   }
+  ],
+  "PurchaseOrder": {
+   "content": "4500005107",
+   "confidence": 0.978
+  },
+  "SubTotal": {
+   "content": "351,00 €",
+   "confidence": 0.951
+  },
+  "VendorAddress": {
+   "content": "2, 00288 Beispielheim",
+   "confidence": 0.938
+  },
+  "VendorAddressRecipient": {
+   "content": "Erika Beispiel Schilderwerkstatt\nHinterhof",
+   "confidence": 0.916
+  },
+  "VendorName": {
+   "content": "Erika Beispiel Schilderwerkstatt",
+   "confidence": 0.933
+  },
+  "VendorTaxId": {
+   "content": "000/000/00010",
+   "confidence": 0.588
+  }
+ }
+}

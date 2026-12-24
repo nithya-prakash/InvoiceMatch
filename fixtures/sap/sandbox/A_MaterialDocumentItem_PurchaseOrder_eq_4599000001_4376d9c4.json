@@ -1,0 +1,17 @@
+{
+ "d": {
+  "results": [
+   {
+    "__metadata": {
+     "id": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_DOCUMENT_SRV/A_MaterialDocumentItem(MaterialDocumentYear='2026',MaterialDocument='5599000001',MaterialDocumentItem='1')",
+     "uri": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_MATERIAL_DOCUMENT_SRV/A_MaterialDocumentItem(MaterialDocumentYear='2026',MaterialDocument='5599000001',MaterialDocumentItem='1')",
+     "type": "API_MATERIAL_DOCUMENT_SRV.A_MaterialDocumentItemType"
+    },
+    "GoodsMovementType": "101",
+    "PurchaseOrder": "4599000001",
+    "PurchaseOrderItem": "1",
+    "QuantityInEntryUnit": "72"
+   }
+  ]
+ }
+}

@@ -1,0 +1,194 @@
+{
+ "pages": 1,
+ "content": "Erika Beispiel Schilderwerkstatt\nErika Beispiel Schilderwerkstatt . Hinterhof 2, 00288 Beispielheim\nMusterwerk Maschinenbau GmbH\nRechnungsnummer:\nSW-2026-61893\nMusterallee 1\nRechnungsdatum:\n20.10.2026\n00100 Musterstadt\nLieferdatum:\n14.10.2026\nBestellnummer:\n4500005144\nRechnung\nPos.\nMaterial-Nr.\nBezeichnung\nMenge\nEinzelpreis\nGesamt\n1\nSW-340\nTürschild, Größe XL\n8 Stk\n72,80\n582,40\n2\nSW-430\nAufkleber, Größe L\n400 Stk\n1,81\n724,00\n3\nSW-440\nAufkleber, Größe XL\n450 Stk\n2,47\n1.111,50\n4\nSW-230\nTypenschild, Größe L\n6 Stk\n10,26\n61,56\n5\nSW-420\nAufkleber, Größe M\n400 Stk\n1,33\n532,00\nNettobetrag\n3.011,46 €\nRechnungsbetrag\n3.011,46 €\nGemäß § 19 UStG wird keine Umsatzsteuer berechnet.\nErika Beispiel Schilderwerkstatt . Hinterhof 2, 00288 Beispielheim . Steuernummer 000/000/00010\nIBAN DE05000000000000070010 · Seite 1 :unselected: :unselected: :selected: :selected:",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.93
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "InvoiceDate": {
+   "content": "20.10.2026",
+   "confidence": 0.972
+  },
+  "InvoiceId": {
+   "content": "SW-2026-61893",
+   "confidence": 0.972
+  },
+  "InvoiceTotal": {
+   "content": "3.011,46 €",
+   "confidence": 0.931
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "582,40",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Türschild, Größe XL",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "SW-340",
+     "confidence": 0.714
+    },
+    "Quantity": {
+     "content": "8",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.615
+    },
+    "UnitPrice": {
+     "content": "72,80",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "724,00",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Aufkleber, Größe L",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "SW-430",
+     "confidence": 0.63
+    },
+    "Quantity": {
+     "content": "400",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.517
+    },
+    "UnitPrice": {
+     "content": "1,81",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "1.111,50",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Aufkleber, Größe XL",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "SW-440",
+     "confidence": 0.714
+    },
+    "Quantity": {
+     "content": "450",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.609
+    },
+    "UnitPrice": {
+     "content": "2,47",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "61,56",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Typenschild, Größe L",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "SW-230",
+     "confidence": 0.629
+    },
+    "Quantity": {
+     "content": "6",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.508
+    },
+    "UnitPrice": {
+     "content": "10,26",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "532,00",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Aufkleber, Größe M",
+     "confidence": 0.957
+    },
+    "ProductCode": {
+     "content": "SW-420",
+     "confidence": 0.628
+    },
+    "Quantity": {
+     "content": "400",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.629
+    },
+    "UnitPrice": {
+     "content": "1,33",
+     "confidence": 0.957
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE05000000000000070010",
+     "confidence": 0.989
+    }
+   }
+  ],
+  "PurchaseOrder": {
+   "content": "4500005144",
+   "confidence": 0.97
+  },
+  "SubTotal": {
+   "content": "3.011,46 €",
+   "confidence": 0.943
+  },
+  "VendorAddress": {
+   "content": "2, 00288 Beispielheim",
+   "confidence": 0.938
+  },
+  "VendorAddressRecipient": {
+   "content": "Erika Beispiel Schilderwerkstatt\nHinterhof",
+   "confidence": 0.906
+  },
+  "VendorName": {
+   "content": "Erika Beispiel Schilderwerkstatt",
+   "confidence": 0.93
+  },
+  "VendorTaxId": {
+   "content": "000/000/00010",
+   "confidence": 0.646
+  }
+ }
+}

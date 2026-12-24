@@ -1,0 +1,240 @@
+{
+ "pages": 1,
+ "content": "Muster Metallbau GmbH\nMuster Metallbau GmbH · Musterstraße 12, 00211 Musterhausen\nMusterwerk Maschinenbau GmbH\nRechnungsnummer:\nMB-2026-90194\nMusterallee 1\nRechnungsdatum:\n05.09.2026\n00100 Musterstadt\nLieferdatum:\n02.09.2026\nBestellnummer:\n4500003664\nRechnung\nPos.\nMaterial-Nr.\nBezeichnung\nMenge\nEinzelpreis\nGesamt\n1\nMB-540\nGewindestange, Größe XL\n20 Stk\n16,77\n335,40\n2\nMB-230\nLochblech, Größe L\n6 Stk\n53,01\n318,06\n3\nMB-320\nVierkantrohr, Größe M\n16 Stk\n46,41\n742,56\n4\nMB-220\nLochblech, Größe M\n14 Stk\n39,06\n546,84\n5\nMB-420\nUnterlegscheibe, Größe M\n400 Stk\n0,17\n68,00\n6\nMB-330\nVierkantrohr, Größe L\n2 Stk\n62,99\n125,98\nNettobetrag\n2.136,84 €\nUmsatzsteuer 19 %\n406,00 €\nRechnungsbetrag\n2.542,84 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nMuster Metallbau GmbH · Musterstraße 12, 00211 Musterhausen · USt-IdNr. DE999001011\nIBAN DE54000000000000070001 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.93
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "InvoiceDate": {
+   "content": "05.09.2026",
+   "confidence": 0.975
+  },
+  "InvoiceId": {
+   "content": "MB-2026-90194",
+   "confidence": 0.975
+  },
+  "InvoiceTotal": {
+   "content": "2.542,84 €",
+   "confidence": 0.95
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "335,40",
+     "confidence": 0.922
+    },
+    "Description": {
+     "content": "Gewindestange, Größe XL",
+     "confidence": 0.945
+    },
+    "ProductCode": {
+     "content": "MB-540",
+     "confidence": 0.493
+    },
+    "Quantity": {
+     "content": "20",
+     "confidence": 0.922
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.887
+    },
+    "UnitPrice": {
+     "content": "16,77",
+     "confidence": 0.922
+    }
+   },
+   {
+    "Amount": {
+     "content": "318,06",
+     "confidence": 0.922
+    },
+    "Description": {
+     "content": "Lochblech, Größe L",
+     "confidence": 0.946
+    },
+    "ProductCode": {
+     "content": "MB-230",
+     "confidence": 0.491
+    },
+    "Quantity": {
+     "content": "6",
+     "confidence": 0.922
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.876
+    },
+    "UnitPrice": {
+     "content": "53,01",
+     "confidence": 0.922
+    }
+   },
+   {
+    "Amount": {
+     "content": "742,56",
+     "confidence": 0.922
+    },
+    "Description": {
+     "content": "Vierkantrohr, Größe M",
+     "confidence": 0.946
+    },
+    "ProductCode": {
+     "content": "MB-320",
+     "confidence": 0.494
+    },
+    "Quantity": {
+     "content": "16",
+     "confidence": 0.922
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.717
+    },
+    "UnitPrice": {
+     "content": "46,41",
+     "confidence": 0.922
+    }
+   },
+   {
+    "Amount": {
+     "content": "546,84",
+     "confidence": 0.922
+    },
+    "Description": {
+     "content": "Lochblech, Größe M",
+     "confidence": 0.945
+    },
+    "ProductCode": {
+     "content": "MB-220",
+     "confidence": 0.488
+    },
+    "Quantity": {
+     "content": "14",
+     "confidence": 0.922
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.717
+    },
+    "UnitPrice": {
+     "content": "39,06",
+     "confidence": 0.922
+    }
+   },
+   {
+    "Amount": {
+     "content": "68,00",
+     "confidence": 0.922
+    },
+    "Description": {
+     "content": "Unterlegscheibe, Größe M",
+     "confidence": 0.946
+    },
+    "ProductCode": {
+     "content": "MB-420",
+     "confidence": 0.487
+    },
+    "Quantity": {
+     "content": "400",
+     "confidence": 0.922
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.885
+    },
+    "UnitPrice": {
+     "content": "0,17",
+     "confidence": 0.923
+    }
+   },
+   {
+    "Amount": {
+     "content": "125,98",
+     "confidence": 0.922
+    },
+    "Description": {
+     "content": "Vierkantrohr, Größe L",
+     "confidence": 0.946
+    },
+    "ProductCode": {
+     "content": "MB-330",
+     "confidence": 0.495
+    },
+    "Quantity": {
+     "content": "2",
+     "confidence": 0.922
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.72
+    },
+    "UnitPrice": {
+     "content": "62,99",
+     "confidence": 0.922
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE54000000000000070001",
+     "confidence": 0.987
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.717
+  },
+  "PurchaseOrder": {
+   "content": "4500003664",
+   "confidence": 0.972
+  },
+  "SubTotal": {
+   "content": "2.136,84 €",
+   "confidence": 0.95
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "406,00 €",
+     "confidence": 0.948
+    },
+    "Rate": {
+     "content": "19 %",
+     "confidence": 0.948
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "406,00 €",
+   "confidence": 0.95
+  },
+  "VendorAddress": {
+   "content": "Musterstraße 12, 00211 Musterhausen",
+   "confidence": 0.927
+  },
+  "VendorAddressRecipient": {
+   "content": "Muster Metallbau GmbH",
+   "confidence": 0.938
+  },
+  "VendorName": {
+   "content": "Muster Metallbau GmbH",
+   "confidence": 0.938
+  },
+  "VendorTaxId": {
+   "content": "DE999001011",
+   "confidence": 0.95
+  }
+ }
+}

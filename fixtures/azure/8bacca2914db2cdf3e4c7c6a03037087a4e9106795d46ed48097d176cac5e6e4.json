@@ -1,0 +1,184 @@
+{
+ "pages": 1,
+ "content": "Exempel Fachbuch GmbH\nExempel Fachbuch GmbH · Exempelstraße 9, 00766 Exempelburg\nMusterwerk Maschinenbau GmbH\nRechnungsnummer:\nFB-2026-94744\nMusterallee 1\nRechnungsdatum:\n03.09.2026\n00100 Musterstadt\nLieferdatum:\n31.08.2026\nRechnung\nPos.\nMaterial-Nr.\nBezeichnung\nMenge\nEinzelpreis\nGesamt\n1\nFB-320\nNormensammlung, Größe M\n14 Stk\n137,20\n1.920,80\n2\nFB-130\nTabellenbuch Metall, Größe L\n20 Stk\n56,62\n1.132,40\n3\nFB-230\nFachkunde Mechatronik, Größe L\n18 Stk\n88,35\n1.590,30\n4\nFB-330\nNormensammlung, Größe L\n4 Stk\n186,20\n744,80\nNettobetrag\n5.388,30 €\nUmsatzsteuer 7 %\n377,18 €\nRechnungsbetrag\n5.765,48 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nExempel Fachbuch GmbH · Exempelstraße 9, 00766 Exempelburg · USt-IdNr. DE999001060\nIBAN DE16000000000000070006 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.93
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.939
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.939
+  },
+  "InvoiceDate": {
+   "content": "03.09.2026",
+   "confidence": 0.982
+  },
+  "InvoiceId": {
+   "content": "FB-2026-94744",
+   "confidence": 0.982
+  },
+  "InvoiceTotal": {
+   "content": "5.765,48 €",
+   "confidence": 0.95
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "1.920,80",
+     "confidence": 0.951
+    },
+    "Description": {
+     "content": "Normensammlung, Größe M",
+     "confidence": 0.945
+    },
+    "ProductCode": {
+     "content": "FB-320",
+     "confidence": 0.923
+    },
+    "Quantity": {
+     "content": "14",
+     "confidence": 0.95
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.939
+    },
+    "UnitPrice": {
+     "content": "137,20",
+     "confidence": 0.951
+    }
+   },
+   {
+    "Amount": {
+     "content": "1.132,40",
+     "confidence": 0.951
+    },
+    "Description": {
+     "content": "Tabellenbuch Metall, Größe L",
+     "confidence": 0.946
+    },
+    "ProductCode": {
+     "content": "FB-130",
+     "confidence": 0.923
+    },
+    "Quantity": {
+     "content": "20",
+     "confidence": 0.951
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.934
+    },
+    "UnitPrice": {
+     "content": "56,62",
+     "confidence": 0.951
+    }
+   },
+   {
+    "Amount": {
+     "content": "1.590,30",
+     "confidence": 0.951
+    },
+    "Description": {
+     "content": "Fachkunde Mechatronik, Größe L",
+     "confidence": 0.946
+    },
+    "ProductCode": {
+     "content": "FB-230",
+     "confidence": 0.922
+    },
+    "Quantity": {
+     "content": "18",
+     "confidence": 0.95
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.937
+    },
+    "UnitPrice": {
+     "content": "88,35",
+     "confidence": 0.951
+    }
+   },
+   {
+    "Amount": {
+     "content": "744,80",
+     "confidence": 0.951
+    },
+    "Description": {
+     "content": "Normensammlung, Größe L",
+     "confidence": 0.945
+    },
+    "ProductCode": {
+     "content": "FB-330",
+     "confidence": 0.894
+    },
+    "Quantity": {
+     "content": "4",
+     "confidence": 0.951
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.931
+    },
+    "UnitPrice": {
+     "content": "186,20",
+     "confidence": 0.951
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE16000000000000070006",
+     "confidence": 0.988
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.723
+  },
+  "SubTotal": {
+   "content": "5.388,30 €",
+   "confidence": 0.956
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "377,18 €",
+     "confidence": 0.944
+    },
+    "Rate": {
+     "content": "7 %",
+     "confidence": 0.944
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "377,18 €",
+   "confidence": 0.95
+  },
+  "VendorAddress": {
+   "content": "Exempelstraße 9, 00766 Exempelburg",
+   "confidence": 0.93
+  },
+  "VendorAddressRecipient": {
+   "content": "Exempel Fachbuch GmbH",
+   "confidence": 0.939
+  },
+  "VendorName": {
+   "content": "Exempel Fachbuch GmbH",
+   "confidence": 0.938
+  },
+  "VendorTaxId": {
+   "content": "DE999001060",
+   "confidence": 0.976
+  }
+ }
+}

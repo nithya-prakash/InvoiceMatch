@@ -1,0 +1,428 @@
+{
+ "pages": 2,
+ "content": "Phantasie Werkzeuge GmbH & Co. KG\nPhantasie Werkzeuge GmbH & Co. KG · Phantasieweg 21, 00655 Phantasiehafen\nMusterwerk Maschinenbau GmbH\nRechnungs-Nr .:\nWZ-2026-96702\nMusterallee 1\nRechnungsdatum:\n12.09.2026\n00100 Musterstadt\nTag der Lieferung:\n08.09.2026\nBestellnummer:\n4500007031\nRechnung\nPos.\nMaterial-Nr.\nBezeichnung\nMenge\nEinzelpreis\nGesamt\n1\nWZ-120\nHartmetallbohrer, Größe M\n6 Stk\n59,92\n359,52\n2\nWZ-230\nWendeschneidplatte, Größe L\n14 Stk\n18,53\n259,42\n3\nWZ-420\nSägeblatt, Größe M\n18 Stk\n30,24\n544,32\n4\nWZ-130\nHartmetallbohrer, Größe L\n2 Stk\n81,32\n162,64\n5\nWZ-530\nFeile, Größe L\n12 Stk\n13,87\n166,44\n6\nWZ-340\nDrehmomentschlüssel, Größe XL\n16 Stk\n348,40\n5.574,40\n7\nWZ-310\nDrehmomentschlüssel, Größe S\n18 Stk\n134,00\n2.412,00\n8\nWZ-240\nWendeschneidplatte, Größe XL\n14 Stk\n25,35\n354,90\n9\nWZ-140\nHartmetallbohrer, Größe XL\n2 Stk\n111,28\n222,56\nÜbertrag 10.056,20 €\nPhantasie Werkzeuge GmbH & Co. KG · Phantasieweg 21, 00655 Phantasiehafen · USt-IdNr. DE999001053\nIBAN DE43000000000000070005 · Seite 1\nPhantasie Werkzeuge GmbH & Co. KG . Rechnung WZ-2026-96702 · Seite 2\nÜbertrag 10.056,20 €\nPos.\nMaterial-Nr.\nBezeichnung\nMenge\nEinzelpreis\nGesamt\n10\nWZ-110\nHartmetallbohrer, Größe S\n12 Stk\n42,80\n513,60\n11\nWZ-430\nSägeblatt, Größe L\n4 Stk\n41,04\n164,16\n12\nWZ-410\nSägeblatt, Größe S\n18 Stk\n21,60\n388,80\n13\nWZ-220\nWendeschneidplatte, Größe M\n8 Stk\n13,65\n109,20\nNettobetrag\n11.231,96 €\nUmsatzsteuer 19 %\n2.141,47 €\nRechnungsbetrag\n13.373,43 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nPhantasie Werkzeuge GmbH & Co. KG · Phantasieweg 21, 00655 Phantasiehafen · USt-IdNr. DE999001053\nIBAN DE43000000000000070005 · Seite 2",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.923
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.936
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.936
+  },
+  "InvoiceDate": {
+   "content": "12.09.2026",
+   "confidence": 0.976
+  },
+  "InvoiceId": {
+   "content": "WZ-2026-96702",
+   "confidence": 0.976
+  },
+  "InvoiceTotal": {
+   "content": "13.373,43 €",
+   "confidence": 0.952
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "359,52",
+     "confidence": 0.966
+    },
+    "Description": {
+     "content": "Hartmetallbohrer, Größe M",
+     "confidence": 0.958
+    },
+    "ProductCode": {
+     "content": "WZ-120",
+     "confidence": 0.798
+    },
+    "Quantity": {
+     "content": "6",
+     "confidence": 0.966
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.742
+    },
+    "UnitPrice": {
+     "content": "59,92",
+     "confidence": 0.966
+    }
+   },
+   {
+    "Amount": {
+     "content": "259,42",
+     "confidence": 0.966
+    },
+    "Description": {
+     "content": "Wendeschneidplatte, Größe L",
+     "confidence": 0.958
+    },
+    "ProductCode": {
+     "content": "WZ-230",
+     "confidence": 0.779
+    },
+    "Quantity": {
+     "content": "14",
+     "confidence": 0.966
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.668
+    },
+    "UnitPrice": {
+     "content": "18,53",
+     "confidence": 0.966
+    }
+   },
+   {
+    "Amount": {
+     "content": "544,32",
+     "confidence": 0.966
+    },
+    "Description": {
+     "content": "Sägeblatt, Größe M",
+     "confidence": 0.958
+    },
+    "ProductCode": {
+     "content": "WZ-420",
+     "confidence": 0.778
+    },
+    "Quantity": {
+     "content": "18",
+     "confidence": 0.966
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.703
+    },
+    "UnitPrice": {
+     "content": "30,24",
+     "confidence": 0.966
+    }
+   },
+   {
+    "Amount": {
+     "content": "162,64",
+     "confidence": 0.966
+    },
+    "Description": {
+     "content": "Hartmetallbohrer, Größe L",
+     "confidence": 0.958
+    },
+    "ProductCode": {
+     "content": "WZ-130",
+     "confidence": 0.761
+    },
+    "Quantity": {
+     "content": "2",
+     "confidence": 0.966
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.641
+    },
+    "UnitPrice": {
+     "content": "81,32",
+     "confidence": 0.966
+    }
+   },
+   {
+    "Amount": {
+     "content": "166,44",
+     "confidence": 0.966
+    },
+    "Description": {
+     "content": "Feile, Größe L",
+     "confidence": 0.958
+    },
+    "ProductCode": {
+     "content": "WZ-530",
+     "confidence": 0.753
+    },
+    "Quantity": {
+     "content": "12",
+     "confidence": 0.966
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.757
+    },
+    "UnitPrice": {
+     "content": "13,87",
+     "confidence": 0.966
+    }
+   },
+   {
+    "Amount": {
+     "content": "5.574,40",
+     "confidence": 0.966
+    },
+    "Description": {
+     "content": "Drehmomentschlüssel, Größe XL",
+     "confidence": 0.958
+    },
+    "ProductCode": {
+     "content": "WZ-340",
+     "confidence": 0.761
+    },
+    "Quantity": {
+     "content": "16",
+     "confidence": 0.966
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.669
+    },
+    "UnitPrice": {
+     "content": "348,40",
+     "confidence": 0.966
+    }
+   },
+   {
+    "Amount": {
+     "content": "2.412,00",
+     "confidence": 0.966
+    },
+    "Description": {
+     "content": "Drehmomentschlüssel, Größe S",
+     "confidence": 0.958
+    },
+    "ProductCode": {
+     "content": "WZ-310",
+     "confidence": 0.754
+    },
+    "Quantity": {
+     "content": "18",
+     "confidence": 0.966
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.68
+    },
+    "UnitPrice": {
+     "content": "134,00",
+     "confidence": 0.966
+    }
+   },
+   {
+    "Amount": {
+     "content": "354,90",
+     "confidence": 0.966
+    },
+    "Description": {
+     "content": "Wendeschneidplatte, Größe XL",
+     "confidence": 0.958
+    },
+    "ProductCode": {
+     "content": "WZ-240",
+     "confidence": 0.745
+    },
+    "Quantity": {
+     "content": "14",
+     "confidence": 0.966
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.665
+    },
+    "UnitPrice": {
+     "content": "25,35",
+     "confidence": 0.966
+    }
+   },
+   {
+    "Amount": {
+     "content": "222,56",
+     "confidence": 0.966
+    },
+    "Description": {
+     "content": "Hartmetallbohrer, Größe XL",
+     "confidence": 0.958
+    },
+    "ProductCode": {
+     "content": "WZ-140",
+     "confidence": 0.759
+    },
+    "Quantity": {
+     "content": "2",
+     "confidence": 0.966
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.568
+    },
+    "UnitPrice": {
+     "content": "111,28",
+     "confidence": 0.967
+    }
+   },
+   {
+    "Amount": {
+     "content": "513,60",
+     "confidence": 0.117
+    },
+    "Description": {
+     "content": "Hartmetallbohrer, Größe S",
+     "confidence": 0.095
+    },
+    "ProductCode": {
+     "content": "WZ-110",
+     "confidence": 0.086
+    },
+    "Quantity": {
+     "content": "12",
+     "confidence": 0.117
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.021
+    },
+    "UnitPrice": {
+     "content": "42,80",
+     "confidence": 0.117
+    }
+   },
+   {
+    "Amount": {
+     "content": "164,16",
+     "confidence": 0.117
+    },
+    "Description": {
+     "content": "Sägeblatt, Größe L",
+     "confidence": 0.094
+    },
+    "ProductCode": {
+     "content": "WZ-430",
+     "confidence": 0.09
+    },
+    "Quantity": {
+     "content": "4",
+     "confidence": 0.117
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.021
+    },
+    "UnitPrice": {
+     "content": "41,04",
+     "confidence": 0.118
+    }
+   },
+   {
+    "Amount": {
+     "content": "388,80",
+     "confidence": 0.116
+    },
+    "Description": {
+     "content": "Sägeblatt, Größe S",
+     "confidence": 0.094
+    },
+    "ProductCode": {
+     "content": "WZ-410",
+     "confidence": 0.089
+    },
+    "Quantity": {
+     "content": "18",
+     "confidence": 0.116
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.021
+    },
+    "UnitPrice": {
+     "content": "21,60",
+     "confidence": 0.117
+    }
+   },
+   {
+    "Amount": {
+     "content": "109,20",
+     "confidence": 0.118
+    },
+    "Description": {
+     "content": "Wendeschneidplatte, Größe M",
+     "confidence": 0.094
+    },
+    "ProductCode": {
+     "content": "WZ-220",
+     "confidence": 0.089
+    },
+    "Quantity": {
+     "content": "8",
+     "confidence": 0.118
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.021
+    },
+    "UnitPrice": {
+     "content": "13,65",
+     "confidence": 0.117
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE43000000000000070005",
+     "confidence": 0.977
+    }
+   },
+   {
+    "IBAN": {
+     "content": "DE43000000000000070005",
+     "confidence": 0.973
+    }
+   }
+  ],
+  "PurchaseOrder": {
+   "content": "4500007031",
+   "confidence": 0.975
+  },
+  "VendorAddress": {
+   "content": "Phantasieweg 21, 00655 Phantasiehafen",
+   "confidence": 0.924
+  },
+  "VendorAddressRecipient": {
+   "content": "Phantasie Werkzeuge GmbH & Co. KG",
+   "confidence": 0.893
+  },
+  "VendorName": {
+   "content": "Phantasie Werkzeuge GmbH & Co. KG",
+   "confidence": 0.892
+  },
+  "VendorTaxId": {
+   "content": "DE999001053",
+   "confidence": 0.974
+  },
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.72
+  },
+  "SubTotal": {
+   "content": "11.231,96 €",
+   "confidence": 0.953
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "2.141,47 €",
+     "confidence": 0.093
+    },
+    "Rate": {
+     "content": "19 %",
+     "confidence": 0.092
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "2.141,47 €",
+   "confidence": 0.95
+  }
+ }
+}

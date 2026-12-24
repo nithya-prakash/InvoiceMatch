@@ -1,0 +1,240 @@
+{
+ "pages": 1,
+ "content": "Platzhalter Lebensmittel GmbH\nPlatzhalter Lebensmittel GmbH · Platzhalterweg 5, 00877 Platzhalten\nMusterwerk Maschinenbau GmbH\nMusterallee 1\n00100 Musterstadt\nRechnung\nBeleg-Nr .:\nLM-2026-24322\nBelegdatum:\n04.10.2026\nLieferdatum:\n03.10.2026\nBestell-Nr .:\n4500005551\nPos.\nMaterial-Nr.\nMenge Bezeichnung\nE-Preis\nG-Preis\n1\nLM-240\n20 Stk Teebeutel Karton, Größe XL\n58,56\n1.171,20\n2\nLM-540\n6 Stk Nussmischung, Größe XL\n69,55\n417,30\n3\nLM-230\n14 Stk Teebeutel Karton, Größe L\n40,76\n570,64\n4\nLM-510\n18 Stk Nussmischung, Größe S\n26,75\n481,50\n5\nLM-430\n16 Stk Vollmilch Karton, Größe L\n25,08\n401,28\n6\nLM-440\n16 Stk Vollmilch Karton, Größe XL\n34,32\n549,12\nNettobetrag\n3.591,04 €\nUmsatzsteuer 7 %\n251,37 €\nRechnungsbetrag\n3.842,41 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nPlatzhalter Lebensmittel GmbH · Platzhalterweg 5, 00877 Platzhalten · USt-IdNr. DE999001078\nIBAN DE86000000000000070007 · Seite 1 :unselected: :selected:",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.919
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.93
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.93
+  },
+  "InvoiceDate": {
+   "content": "04.10.2026",
+   "confidence": 0.968
+  },
+  "InvoiceId": {
+   "content": "LM-2026-24322",
+   "confidence": 0.964
+  },
+  "InvoiceTotal": {
+   "content": "3.842,41 €",
+   "confidence": 0.94
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "1.171,20",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Teebeutel Karton, Größe XL",
+     "confidence": 0.95
+    },
+    "ProductCode": {
+     "content": "LM-240",
+     "confidence": 0.721
+    },
+    "Quantity": {
+     "content": "20",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.953
+    },
+    "UnitPrice": {
+     "content": "58,56",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "417,30",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Nussmischung, Größe XL",
+     "confidence": 0.95
+    },
+    "ProductCode": {
+     "content": "LM-540",
+     "confidence": 0.719
+    },
+    "Quantity": {
+     "content": "6",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.952
+    },
+    "UnitPrice": {
+     "content": "69,55",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "570,64",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Teebeutel Karton, Größe L",
+     "confidence": 0.95
+    },
+    "ProductCode": {
+     "content": "LM-230",
+     "confidence": 0.601
+    },
+    "Quantity": {
+     "content": "14",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.954
+    },
+    "UnitPrice": {
+     "content": "40,76",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "481,50",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Nussmischung, Größe S",
+     "confidence": 0.951
+    },
+    "ProductCode": {
+     "content": "LM-510",
+     "confidence": 0.714
+    },
+    "Quantity": {
+     "content": "18",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.954
+    },
+    "UnitPrice": {
+     "content": "26,75",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "401,28",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Vollmilch Karton, Größe L",
+     "confidence": 0.95
+    },
+    "ProductCode": {
+     "content": "LM-430",
+     "confidence": 0.714
+    },
+    "Quantity": {
+     "content": "16",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.952
+    },
+    "UnitPrice": {
+     "content": "25,08",
+     "confidence": 0.957
+    }
+   },
+   {
+    "Amount": {
+     "content": "549,12",
+     "confidence": 0.957
+    },
+    "Description": {
+     "content": "Vollmilch Karton, Größe XL",
+     "confidence": 0.951
+    },
+    "ProductCode": {
+     "content": "LM-440",
+     "confidence": 0.631
+    },
+    "Quantity": {
+     "content": "16",
+     "confidence": 0.957
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.953
+    },
+    "UnitPrice": {
+     "content": "34,32",
+     "confidence": 0.957
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE86000000000000070007",
+     "confidence": 0.987
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.654
+  },
+  "PurchaseOrder": {
+   "content": "4500005551",
+   "confidence": 0.929
+  },
+  "SubTotal": {
+   "content": "3.591,04 €",
+   "confidence": 0.939
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "251,37 €",
+     "confidence": 0.951
+    },
+    "Rate": {
+     "content": "7 %",
+     "confidence": 0.95
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "251,37 €",
+   "confidence": 0.939
+  },
+  "VendorAddress": {
+   "content": "Platzhalterweg 5, 00877 Platzhalten",
+   "confidence": 0.922
+  },
+  "VendorAddressRecipient": {
+   "content": "Platzhalter Lebensmittel GmbH",
+   "confidence": 0.934
+  },
+  "VendorName": {
+   "content": "Platzhalter Lebensmittel GmbH",
+   "confidence": 0.928
+  },
+  "VendorTaxId": {
+   "content": "DE999001078",
+   "confidence": 0.95
+  }
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "pages": 1,
+ "content": "Muster Metallbau GmbH\nMuster Metallbau GmbH . Musterstraße 12, 00211 Musterhausen\nMusterwerk Maschinenbau GmbH\nRechnungsnummer:\nMB-2026-46495\nMusterallee 1\nRechnungsdatum:\n23.10.2026\n00100 Musterstadt\nLieferdatum:\n19.10.2026\nBestellnummer:\n4500004848\nRechnung\nPos.\nMaterial-Nr.\nBezeichnung\nMenge\nEinzelpreis\nGesamt\n1\nMB-310\nVierkantrohr, Größe S\n1 Stk\n33,15\n33,15\n2\nMB-540\nGewindestange, Größe XL\n8 Stk\n16,77\n134,16\nNettobetrag\n167,31 €\nUmsatzsteuer 19 %\n31,79 €\nRechnungsbetrag\n199,10 €\nZahlbar innerhalb von 30 Tagen ohne Abzug.\nMuster Metallbau GmbH . Musterstraße 12, 00211 Musterhausen . USt-IdNr. DE999001011\nIBAN DE54000000000000070001 · Seite 1",
+ "fields": {
+  "CustomerAddress": {
+   "content": "Musterallee 1\n00100 Musterstadt",
+   "confidence": 0.929
+  },
+  "CustomerAddressRecipient": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "CustomerName": {
+   "content": "Musterwerk Maschinenbau GmbH",
+   "confidence": 0.938
+  },
+  "InvoiceDate": {
+   "content": "23.10.2026",
+   "confidence": 0.974
+  },
+  "InvoiceId": {
+   "content": "MB-2026-46495",
+   "confidence": 0.974
+  },
+  "InvoiceTotal": {
+   "content": "199,10 €",
+   "confidence": 0.95
+  },
+  "Items": [
+   {
+    "Amount": {
+     "content": "33,15",
+     "confidence": 0.852
+    },
+    "Description": {
+     "content": "Vierkantrohr, Größe S",
+     "confidence": 0.838
+    },
+    "ProductCode": {
+     "content": "MB-310",
+     "confidence": 0.299
+    },
+    "Quantity": {
+     "content": "1",
+     "confidence": 0.852
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.852
+    },
+    "UnitPrice": {
+     "content": "33,15",
+     "confidence": 0.852
+    }
+   },
+   {
+    "Amount": {
+     "content": "134,16",
+     "confidence": 0.852
+    },
+    "Description": {
+     "content": "Gewindestange, Größe XL",
+     "confidence": 0.839
+    },
+    "ProductCode": {
+     "content": "MB-540",
+     "confidence": 0.299
+    },
+    "Quantity": {
+     "content": "8",
+     "confidence": 0.852
+    },
+    "Unit": {
+     "content": "Stk",
+     "confidence": 0.852
+    },
+    "UnitPrice": {
+     "content": "16,77",
+     "confidence": 0.852
+    }
+   }
+  ],
+  "PaymentDetails": [
+   {
+    "IBAN": {
+     "content": "DE54000000000000070001",
+     "confidence": 0.98
+    }
+   }
+  ],
+  "PaymentTerm": {
+   "content": "Zahlbar innerhalb von 30 Tagen ohne Abzug.",
+   "confidence": 0.722
+  },
+  "PurchaseOrder": {
+   "content": "4500004848",
+   "confidence": 0.971
+  },
+  "SubTotal": {
+   "content": "167,31 €",
+   "confidence": 0.95
+  },
+  "TaxDetails": [
+   {
+    "Amount": {
+     "content": "31,79 €",
+     "confidence": 0.847
+    },
+    "Rate": {
+     "content": "19 %",
+     "confidence": 0.846
+    }
+   }
+  ],
+  "TotalTax": {
+   "content": "31,79 €",
+   "confidence": 0.95
+  },
+  "VendorAddress": {
+   "content": "Musterstraße 12, 00211 Musterhausen",
+   "confidence": 0.93
+  },
+  "VendorAddressRecipient": {
+   "content": "Muster Metallbau GmbH",
+   "confidence": 0.939
+  },
+  "VendorName": {
+   "content": "Muster Metallbau GmbH",
+   "confidence": 0.938
+  },
+  "VendorTaxId": {
+   "content": "DE999001011",
+   "confidence": 0.966
+  }
+ }
+}
