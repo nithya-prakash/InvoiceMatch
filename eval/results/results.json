@@ -1,0 +1,414 @@
+{
+  "invoices": 200,
+  "false_approvals": {
+    "correct": 0,
+    "total": 80,
+    "share": 0.0
+  },
+  "approval_precision": {
+    "correct": 117,
+    "total": 117,
+    "share": 1.0
+  },
+  "clean_invoices_approved": {
+    "correct": 117,
+    "total": 120,
+    "share": 0.975
+  },
+  "clean_invoices_approved_by_type": {
+    "e_invoice": {
+      "correct": 36,
+      "total": 36,
+      "share": 1.0
+    },
+    "digital_pdf": {
+      "correct": 40,
+      "total": 42,
+      "share": 0.9524
+    },
+    "scanned_pdf": {
+      "correct": 41,
+      "total": 42,
+      "share": 0.9762
+    }
+  },
+  "straight_through_rate": {
+    "correct": 117,
+    "total": 200,
+    "share": 0.585
+  },
+  "exact_decision_and_codes": {
+    "correct": 195,
+    "total": 200,
+    "share": 0.975
+  },
+  "recall_by_exception": {
+    "DUPLICATE": {
+      "correct": 12,
+      "total": 12,
+      "share": 1.0
+    },
+    "MISSING_MANDATORY_FIELD": {
+      "correct": 6,
+      "total": 6,
+      "share": 1.0
+    },
+    "NO_PO": {
+      "correct": 18,
+      "total": 18,
+      "share": 1.0
+    },
+    "PRICE_VARIANCE": {
+      "correct": 12,
+      "total": 12,
+      "share": 1.0
+    },
+    "QTY_OVER": {
+      "correct": 12,
+      "total": 12,
+      "share": 1.0
+    },
+    "SUPPLIER_MISMATCH": {
+      "correct": 4,
+      "total": 4,
+      "share": 1.0
+    },
+    "TOTAL_MISMATCH": {
+      "correct": 6,
+      "total": 6,
+      "share": 1.0
+    },
+    "VAT_MISMATCH": {
+      "correct": 10,
+      "total": 10,
+      "share": 1.0
+    }
+  },
+  "field_accuracy": {
+    "supplier_name": {
+      "e_invoice": {
+        "correct": 60,
+        "total": 60,
+        "share": 1.0
+      },
+      "digital_pdf": {
+        "correct": 70,
+        "total": 70,
+        "share": 1.0
+      },
+      "scanned_pdf": {
+        "correct": 70,
+        "total": 70,
+        "share": 1.0
+      }
+    },
+    "supplier_address": {
+      "e_invoice": {
+        "correct": 60,
+        "total": 60,
+        "share": 1.0
+      },
+      "digital_pdf": {
+        "correct": 69,
+        "total": 70,
+        "share": 0.9857
+      },
+      "scanned_pdf": {
+        "correct": 69,
+        "total": 70,
+        "share": 0.9857
+      }
+    },
+    "vat_id": {
+      "e_invoice": {
+        "correct": 60,
+        "total": 60,
+        "share": 1.0
+      },
+      "digital_pdf": {
+        "correct": 70,
+        "total": 70,
+        "share": 1.0
+      },
+      "scanned_pdf": {
+        "correct": 70,
+        "total": 70,
+        "share": 1.0
+      }
+    },
+    "tax_number": {
+      "e_invoice": {
+        "correct": 60,
+        "total": 60,
+        "share": 1.0
+      },
+      "digital_pdf": {
+        "correct": 70,
+        "total": 70,
+        "share": 1.0
+      },
+      "scanned_pdf": {
+        "correct": 70,
+        "total": 70,
+        "share": 1.0
+      }
+    },
+    "buyer_name": {
+      "e_invoice": {
+        "correct": 60,
+        "total": 60,
+        "share": 1.0
+      },
+      "digital_pdf": {
+        "correct": 70,
+        "total": 70,
+        "share": 1.0
+      },
+      "scanned_pdf": {
+        "correct": 70,
+        "total": 70,
+        "share": 1.0
+      }
+    },
+    "buyer_address": {
+      "e_invoice": {
+        "correct": 60,
+        "total": 60,
+        "share": 1.0
+      },
+      "digital_pdf": {
+        "correct": 70,
+        "total": 70,
+        "share": 1.0
+      },
+      "scanned_pdf": {
+        "correct": 70,
+        "total": 70,
+        "share": 1.0
+      }
+    },
+    "invoice_number": {
+      "e_invoice": {
+        "correct": 60,
+        "total": 60,
+        "share": 1.0
+      },
+      "digital_pdf": {
+        "correct": 70,
+        "total": 70,
+        "share": 1.0
+      },
+      "scanned_pdf": {
+        "correct": 70,
+        "total": 70,
+        "share": 1.0
+      }
+    },
+    "invoice_date": {
+      "e_invoice": {
+        "correct": 60,
+        "total": 60,
+        "share": 1.0
+      },
+      "digital_pdf": {
+        "correct": 70,
+        "total": 70,
+        "share": 1.0
+      },
+      "scanned_pdf": {
+        "correct": 70,
+        "total": 70,
+        "share": 1.0
+      }
+    },
+    "delivery_date": {
+      "e_invoice": {
+        "correct": 60,
+        "total": 60,
+        "share": 1.0
+      },
+      "digital_pdf": {
+        "correct": 70,
+        "total": 70,
+        "share": 1.0
+      },
+      "scanned_pdf": {
+        "correct": 70,
+        "total": 70,
+        "share": 1.0
+      }
+    },
+    "po_number": {
+      "e_invoice": {
+        "correct": 60,
+        "total": 60,
+        "share": 1.0
+      },
+      "digital_pdf": {
+        "correct": 70,
+        "total": 70,
+        "share": 1.0
+      },
+      "scanned_pdf": {
+        "correct": 70,
+        "total": 70,
+        "share": 1.0
+      }
+    },
+    "net": {
+      "e_invoice": {
+        "correct": 60,
+        "total": 60,
+        "share": 1.0
+      },
+      "digital_pdf": {
+        "correct": 70,
+        "total": 70,
+        "share": 1.0
+      },
+      "scanned_pdf": {
+        "correct": 70,
+        "total": 70,
+        "share": 1.0
+      }
+    },
+    "vat_rate": {
+      "e_invoice": {
+        "correct": 60,
+        "total": 60,
+        "share": 1.0
+      },
+      "digital_pdf": {
+        "correct": 70,
+        "total": 70,
+        "share": 1.0
+      },
+      "scanned_pdf": {
+        "correct": 70,
+        "total": 70,
+        "share": 1.0
+      }
+    },
+    "vat_amount": {
+      "e_invoice": {
+        "correct": 60,
+        "total": 60,
+        "share": 1.0
+      },
+      "digital_pdf": {
+        "correct": 70,
+        "total": 70,
+        "share": 1.0
+      },
+      "scanned_pdf": {
+        "correct": 70,
+        "total": 70,
+        "share": 1.0
+      }
+    },
+    "gross": {
+      "e_invoice": {
+        "correct": 60,
+        "total": 60,
+        "share": 1.0
+      },
+      "digital_pdf": {
+        "correct": 70,
+        "total": 70,
+        "share": 1.0
+      },
+      "scanned_pdf": {
+        "correct": 70,
+        "total": 70,
+        "share": 1.0
+      }
+    },
+    "exemption_note": {
+      "e_invoice": {
+        "correct": 60,
+        "total": 60,
+        "share": 1.0
+      },
+      "digital_pdf": {
+        "correct": 70,
+        "total": 70,
+        "share": 1.0
+      },
+      "scanned_pdf": {
+        "correct": 70,
+        "total": 70,
+        "share": 1.0
+      }
+    },
+    "line_material": {
+      "e_invoice": {
+        "correct": 371,
+        "total": 371,
+        "share": 1.0
+      },
+      "digital_pdf": {
+        "correct": 431,
+        "total": 443,
+        "share": 0.9729
+      },
+      "scanned_pdf": {
+        "correct": 371,
+        "total": 371,
+        "share": 1.0
+      }
+    },
+    "line_description": {
+      "e_invoice": {
+        "correct": 371,
+        "total": 371,
+        "share": 1.0
+      },
+      "digital_pdf": {
+        "correct": 434,
+        "total": 443,
+        "share": 0.9797
+      },
+      "scanned_pdf": {
+        "correct": 371,
+        "total": 371,
+        "share": 1.0
+      }
+    },
+    "line_quantity": {
+      "e_invoice": {
+        "correct": 371,
+        "total": 371,
+        "share": 1.0
+      },
+      "digital_pdf": {
+        "correct": 443,
+        "total": 443,
+        "share": 1.0
+      },
+      "scanned_pdf": {
+        "correct": 371,
+        "total": 371,
+        "share": 1.0
+      }
+    },
+    "line_unit_price": {
+      "e_invoice": {
+        "correct": 371,
+        "total": 371,
+        "share": 1.0
+      },
+      "digital_pdf": {
+        "correct": 443,
+        "total": 443,
+        "share": 1.0
+      },
+      "scanned_pdf": {
+        "correct": 371,
+        "total": 371,
+        "share": 1.0
+      }
+    }
+  },
+  "azure_pages": 179,
+  "median_seconds_per_invoice_without_service_calls": 0.0013
+}
