@@ -1,0 +1,25 @@
+# Every threshold and account the pipeline uses.
+buyer_name = "Musterwerk Maschinenbau GmbH"
+max_file_mb = 10
+
+[matching]
+name_score = 90            # rapidfuzz ratio, supplier name when a VAT ID is missing
+description_score = 90     # rapidfuzz ratio, lines without a material number
+price_percent = 2          # unit price tolerance in percent ...
+price_line_amount = 1.00   # ... or at most this many euros on the whole line
+amount_tolerance = 0.02    # euros, for all totals
+duplicate_days = 30
+
+[confidence]
+minimum = 0.80
+key_fields = ["supplier_name", "vat_id", "invoice_number", "invoice_date", "po_number", "net", "vat_amount", "gross", "lines"]
+
+[tax_codes]                # SAP tax code on the order line -> VAT rate
+V1 = 19
+V2 = 7
+V0 = 0
+
+[datev]
+consultant = 1001
+client = 1
+accounts = { 19 = 3400, 7 = 3300, 0 = 3200 }   # SKR03 goods accounts; the rates listed here are the allowed ones
