@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InvoiceMatch: results on 200 sample invoices</title>
+<style>
+  :root { --fg: #1d1d1f; --muted: #5f6368; --bg: #fff; --card: #f6f7f9; --line: #d9dce1; --ok: #1a7f37; --warn: #9a6700; --bad: #b42318; --accent: #0b57d0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fg: #e8eaed; --muted: #9aa0a6; --bg: #17181a; --card: #222326; --line: #3a3c40; --ok: #4ac26b; --warn: #d4a72c; --bad: #f97066; --accent: #8ab4f8; }
+  }
+  * { box-sizing: border-box }
+  body { margin: 0; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--fg); background: var(--bg) }
+  main { max-width: 1180px; margin: 0 auto; padding: 28px 20px 60px }
+  h1 { font-size: 26px; margin: 0 0 6px }
+  h2 { font-size: 17px; margin: 22px 0 8px }
+  p { margin: 6px 0 }
+  a { color: var(--accent) }
+  .muted { color: var(--muted) }
+  .note { background: var(--card); border-left: 3px solid var(--warn); padding: 8px 12px; margin: 14px 0; font-size: 14px }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; margin: 16px 0 }
+  .stat { background: var(--card); border-radius: 8px; padding: 12px 14px }
+  .stat b { display: block; font-size: 24px }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 16px 0 10px }
+  .bar button { border: 1px solid var(--line); background: var(--bg); color: var(--fg); border-radius: 16px; padding: 4px 12px; cursor: pointer; font: inherit; font-size: 14px }
+  .bar button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--bg) }
+  .bar input { border: 1px solid var(--line); background: var(--bg); color: var(--fg); border-radius: 6px; padding: 5px 10px; font: inherit; min-width: 220px }
+  .layout { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 18px; align-items: start }
+  @media (max-width: 900px) { .layout { grid-template-columns: 1fr } }
+  .list { max-height: 78vh; overflow: auto; border: 1px solid var(--line); border-radius: 8px }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px }
+  th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top }
+  th { position: sticky; top: 0; background: var(--card); font-weight: 600 }
+  .list tbody tr { cursor: pointer }
+  .list tbody tr:hover, .list tbody tr.sel { background: var(--card) }
+  .num { text-align: right; font-variant-numeric: tabular-nums }
+  .tag { display: inline-block; border-radius: 4px; padding: 0 6px; font-size: 12px; font-weight: 600; white-space: nowrap }
+  .t-auto_approve, .t-approved { background: #1a7f3722; color: var(--ok) }
+  .t-review { background: #9a670022; color: var(--warn) }
+  .t-rejected, .t-skipped { background: #b4231822; color: var(--bad) }
+  .detail { border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px }
+  .detail img { width: 100%; border: 1px solid var(--line); border-radius: 4px; margin: 8px 0 }
+  .detail ul { margin: 4px 0 8px 18px; padding: 0 }
+  .bad { color: var(--bad); font-weight: 600 }
+  .ok { color: var(--ok); font-weight: 600 }
+  footer { margin-top: 30px; font-size: 13px }
+</style>
+</head>
+<body>
+<main>
+  <h1>InvoiceMatch</h1>
+  <p>Checks German supplier invoices against the purchase order and the goods receipt, books the clean ones into a DATEV file and sends the doubtful ones to a person.
+    This page shows what the pipeline decided for every one of its 200 sample invoices. <a href="https://github.com/nithya-prakash/InvoiceMatch">Code and method on GitHub</a>.</p>
+  <div class="note">All companies, people and invoices are made up. 80 invoices carry exactly one error that I planted on purpose.
+    The PDFs were read once with Azure Document Intelligence and those answers are stored in the repository, so this page is rebuilt from the code on every change without any cloud calls.</div>
+
+  <div class="stats" id="stats"></div>
+
+  <div class="bar" id="filters"></div>
+
+  <div class="layout">
+    <div class="list"><table><thead><tr><th>ID</th><th>Type</th><th>Supplier</th><th class="num">Gross €</th><th>Decision</th><th>Planted error</th></tr></thead><tbody id="rows"></tbody></table></div>
+    <div class="detail" id="detail"><p class="muted">Pick an invoice on the left to see what was read, what it was compared with and why it was decided that way.</p></div>
+  </div>
+
+  <footer class="muted">Built by <code>eval/build_demo.py</code>, which runs the same pipeline as <code>invoicematch run</code>. Numbers here are measured on synthetic data with errors I planted; they show the rules work as designed, not that every error in real invoices would be found.</footer>
+</main>
+<script>
+"use strict";
+const DECISIONS = { auto_approve: "Approved automatically", review: "Sent to a person", approved: "Approved by a person", rejected: "Rejected", skipped: "Already processed" };
+const CODES = {
+  NO_PO: "No matching purchase order", PRICE_VARIANCE: "Price differs from the order", QTY_OVER: "More than ordered or received",
+  VAT_MISMATCH: "VAT does not add up", TOTAL_MISMATCH: "Totals do not add up", DUPLICATE: "Already invoiced",
+  MISSING_MANDATORY_FIELD: "A field § 14 UStG requires is missing", LOW_CONFIDENCE: "Text read with low confidence",
+  SUPPLIER_MISMATCH: "Supplier does not match the order", PROCESSING_ERROR: "Could not be processed"
+};
+const CHANNELS = { digital: "PDF", scan: "Scanned PDF", zugferd: "ZUGFeRD", xrechnung_ubl: "XRechnung UBL", xrechnung_cii: "XRechnung CII" };
+const FIELD_NAMES = { supplier_name: "Supplier", vat_id: "VAT ID", tax_number: "Tax number", invoice_number: "Invoice number",
+  invoice_date: "Invoice date", delivery_date: "Delivery date", po_number: "Order number", net: "Net", vat_rate: "VAT %",
+  vat_amount: "VAT", gross: "Gross", currency: "Currency" };
+const FILTERS = [
+  ["All", () => true],
+  ["Approved automatically", e => e.decision === "auto_approve"],
+  ["Sent to a person", e => e.decision !== "auto_approve"],
+  ["With a planted error", e => !!e.planted],
+  ["Clean", e => !e.planted],
+  ["E-invoices", e => e.channel !== "digital" && e.channel !== "scan"]
+];
+
+let data, filter = FILTERS[0][1], query = "", selected = null;
+
+// All invoice text is treated as untrusted: it only ever goes into textContent, never into HTML.
+function el(tag, attrs, ...children) {
+  const node = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (k === "class") node.className = v; else node.setAttribute(k, v);
+  }
+  for (const c of children) node.append(c instanceof Node ? c : document.createTextNode(c ?? "–"));
+  return node;
+}
+const SHORT = { auto_approve: "Auto-approved", review: "To a person" };
+const tag = (d, short) => el("span", { class: "tag t-" + d }, (short && SHORT[d]) || DECISIONS[d] || d);
+const planted = p => p ? (p.type + (p.variant ? " (" + p.variant.replaceAll("_", " ") + ")" : "")) : "–";
+const euro = v => v == null ? "–" : Number(v).toLocaleString("de-DE", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+function stats(s) {
+  const box = document.getElementById("stats");
+  const items = [
+    [`${s.false_approvals} of ${s.faulty}`, "invoices with a planted error approved without a person (false approvals)"],
+    [`${s.clean_approved} of ${s.clean}`, "clean invoices approved without a person"],
+    [`${s.exact} of ${s.invoices}`, "decisions and error codes exactly as expected"]
+  ];
+  for (const [big, text] of items) box.append(el("div", { class: "stat" }, el("b", {}, big), text));
+}
+
+function filters() {
+  const bar = document.getElementById("filters");
+  FILTERS.forEach(([name, fn], i) => {
+    const b = el("button", { type: "button", "aria-pressed": i === 0 ? "true" : "false" }, name);
+    b.onclick = () => { filter = fn; bar.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", "false")); b.setAttribute("aria-pressed", "true"); rows(); };
+    bar.append(b);
+  });
+  const input = el("input", { type: "search", placeholder: "Search supplier, invoice or code", "aria-label": "Search" });
+  input.oninput = () => { query = input.value.trim().toLowerCase(); rows(); };
+  bar.append(input);
+}
+
+function rows() {
+  const body = document.getElementById("rows");
+  body.replaceChildren();
+  const shown = data.invoices.filter(filter).filter(e => !query ||
+    [e.id, e.fields.supplier_name, e.fields.invoice_number, ...e.codes].join(" ").toLowerCase().includes(query));
+  for (const e of shown) {
+    const tr = el("tr", { class: e.id === selected ? "sel" : "" },
+      el("td", {}, e.id), el("td", {}, CHANNELS[e.channel] || e.channel), el("td", {}, e.fields.supplier_name),
+      el("td", { class: "num" }, euro(e.fields.gross)), el("td", {}, tag(e.decision, true)), el("td", {}, planted(e.planted)));
+    tr.onclick = () => { selected = e.id; rows(); detail(e); };
+    body.append(tr);
+  }
+  if (!shown.length) body.append(el("tr", {}, el("td", { colspan: "6", class: "muted" }, "No invoice matches.")));
+}
+
+function table(head, rowsData) {
+  return el("table", {}, el("thead", {}, el("tr", {}, ...head.map(h => el("th", {}, h)))),
+    el("tbody", {}, ...rowsData.map(r => el("tr", {}, ...r.map(c => c instanceof Node ? el("td", {}, c) : el("td", {}, c))))));
+}
+
+function detail(e) {
+  const box = document.getElementById("detail");
+  const expectedOk = e.decision === e.expected.decision && e.codes.join() === [...e.expected.codes].sort().join();
+  const parts = [
+    el("h2", {}, `Invoice ${e.id} · ${CHANNELS[e.channel] || e.channel}`),
+    el("p", {}, "Decision: ", tag(e.decision), "  ",
+      el("span", { class: expectedOk ? "ok" : "bad" }, expectedOk ? "as expected" : `expected: ${DECISIONS[e.expected.decision]} ${e.expected.codes.join(", ")}`)),
+    el("p", { class: "muted" }, "Planted error: " + planted(e.planted))
+  ];
+  if (e.findings.length) {
+    parts.push(el("h2", {}, "Why"), el("ul", {}, ...e.findings.map(f =>
+      el("li", {}, el("b", {}, CODES[f.code] || f.code), (f.line ? ` (line ${f.line})` : "") + ": " + f.message))));
+  } else {
+    parts.push(el("h2", {}, "Why"), el("p", {}, "Every check passed, so it was booked without a person."));
+  }
+  parts.push(el("h2", {}, "What was read"),
+    table(["Field", "Value"], Object.entries(FIELD_NAMES).map(([k, name]) => [name, e.fields[k]])));
+  if (e.lines.length) {
+    parts.push(el("h2", {}, "Invoice lines"), table(["Material", "Description", "Qty", "Unit price"],
+      e.lines.map(l => [l.material, l.description, l.quantity, euro(l.unit_price)])));
+  }
+  if (e.order) {
+    parts.push(el("h2", {}, `Purchase order ${e.order.number} (SAP-shaped data)`), table(["Material", "Description", "Ordered", "Received", "Unit price"],
+      e.order.items.map(i => [i.material, i.description, i.ordered, i.received, euro(i.unit_price)])));
+  }
+  if (e.image) parts.push(el("h2", {}, "First page"), el("img", { src: e.image, alt: `First page of invoice ${e.id}`, loading: "lazy" }));
+  else parts.push(el("p", { class: "muted" }, "An e-invoice: structured XML, so nothing had to be read from an image."));
+  box.replaceChildren(...parts);
+}
+
+fetch("data.json").then(r => r.json()).then(d => { data = d; stats(d.summary); filters(); rows(); });
+</script>
+</body>
+</html>
