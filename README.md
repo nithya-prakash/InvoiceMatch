@@ -12,6 +12,8 @@ InvoiceMatch checks German supplier invoices against purchase orders. It reads P
 
 *The review screen, driven by a script. The person in it is made up.*
 
+**Live demo page:** [nithya-prakash.github.io/InvoiceMatch](https://nithya-prakash.github.io/InvoiceMatch/) shows the decision, the reasons, the invoice lines next to the order and goods receipt, and the first page for all 200 sample invoices. GitHub Actions rebuilds it from the pipeline on every push (`eval/build_demo.py`), with the recorded Azure answers, so it costs nothing and always matches the code. It is read-only: the review screen itself runs locally.
+
 ## Results
 
 The most important number is false approvals: wrong invoices approved without a person looking. Measured on 200 synthetic invoices, 80 of them with exactly one planted error, using recorded Azure Document Intelligence answers for the PDFs and local purchase orders.
