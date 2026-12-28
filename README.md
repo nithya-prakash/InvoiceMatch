@@ -66,6 +66,27 @@ LOW_CONFIDENCE and PROCESSING_ERROR are not planted; unit tests cover them.
 
 The numbers come from `invoicematch eval`, which writes [eval/results/results.json](eval/results/results.json); a test fails when that file is out of date. Two exceptions: the KoSIT result comes from `scripts/check_kosit.py`, and the recording speed was measured once.
 
+### At 10,000 invoices
+
+`eval/scale_eval.py` generates the same mix 50 times over and runs the pipeline on it, with orders from the generated SAP file. All 10,000 are e-invoices (ZUGFeRD, XRechnung CII and UBL): Azure answers are recorded for the 200 PDFs only, so OCR is not part of this run. One run on my laptop (Apple silicon), written to [eval/results/scale.json](eval/results/scale.json):
+
+| What | Result |
+|---|---|
+| **False approvals** | **0 of 4,000** faulty invoices |
+| Clean invoices approved without a person | 6,000 of 6,000 |
+| Decision and error codes exactly right | 10,000 of 10,000 |
+| Decisions per second | 508 (median 1.7 ms per invoice, 95th percentile 3.9 ms) |
+| Full run with DATEV files, Excel report and audit log | 39 s |
+| Generating the 10,000 files (about 500 MB) | 109 s |
+
+The first run at this size found three problems that the 200 invoices had hidden:
+
+- **The duplicate check slowed down as invoices piled up.** It compared each invoice with every earlier one, with a fuzzy name match per pair, and the local SAP lookup scanned every goods receipt on each call. That gave 89 invoices a second, and the last thousand took 4 to 5 times as long per invoice as the first. Earlier invoices are now grouped by VAT ID and supplier name, and receipts by order. The decisions stayed the same on both data sets. The check still grows with the number of invoices from one supplier (median 1.3 ms for the first thousand, 2.4 ms for the last).
+- **All 200 small-business invoices (§ 19 UStG, no VAT) went to review.** My generator wrote their e-invoices without the tax number and the exemption reason that a real one carries. The reader already handled both, so the generator now writes them (VAT category E). These invoices weren't checked with the KoSIT validator.
+- **11 invoices were labelled clean but looked like duplicates:** the same supplier and amount within 30 days, for example the two halves of a split delivery coming out identical. The pipeline was right to stop them. The generator now avoids such clashes, and its expected results agree with the independent test checker on all 10,000.
+
+One case from the 200 can't exist as an e-invoice: the XML schema rejects an invoice without an invoice number. So the larger set uses the other two missing-field cases instead.
+
 ## How it works
 
 ```mermaid
@@ -120,10 +141,11 @@ uv sync
 uv run invoicematch run data/inbox    # writes output/: DATEV files, report.xlsx, audit.db
 uv run invoicematch review            # review screen on http://localhost:7860, no login
 uv run invoicematch eval              # compare with the ground truth
+uv run python eval/scale_eval.py --scale 50   # 10,000 e-invoices: speed and false approvals, about 3 min
 uv run pytest
 ```
 
-Only new PDFs need Azure. Put `AZURE_DI_ENDPOINT` and `AZURE_DI_KEY` into a git-ignored `.env`; the free F0 tier is enough. `--sap sandbox` reads orders from the SAP S/4HANA Cloud sandbox and needs `SAP_API_KEY`. `uv run python scripts/make_invoices.py` rebuilds the data set.
+Only new PDFs need Azure. Put `AZURE_DI_ENDPOINT` and `AZURE_DI_KEY` into a git-ignored `.env`; the free F0 tier is enough. `--sap sandbox` reads orders from the SAP S/4HANA Cloud sandbox and needs `SAP_API_KEY`. `uv run python scripts/make_invoices.py` rebuilds the data set; `--scale 50 --root DIR` writes 10,000 e-invoices to another folder.
 
 ## Design decisions
 
