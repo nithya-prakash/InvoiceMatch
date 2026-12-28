@@ -49,17 +49,13 @@ def field_accuracy(results: list[Result], truths: dict[str, Any]) -> dict[str, d
     return {name: {group: _share(hits[name, group], totals[name, group]) for group in groups} for name in fields}
 
 
-def evaluate() -> dict[str, Any]:
-    inbox = ROOT / "data/inbox"
-    truths = {t["file"]: t for t in (json.loads(p.read_text("utf-8")) for p in (ROOT / "data/truth").glob("*.json"))}
-    results = Pipeline(load_config(), LocalOrders(ROOT / "fixtures/sap/local.json"), AzureExtractor()).run(inbox)
+def score(results: list[Result], truths: dict[str, Any]) -> dict[str, Any]:
+    """Decisions against the ground truth: false approvals first."""
     expected = {file: truth["expected"] for file, truth in truths.items()}
     clean = {file for file, e in expected.items() if e["decision"] == "auto_approve"}
     approved = {r.file for r in results if r.decision is Decision.AUTO_APPROVE}
     codes = Counter(code for e in expected.values() for code in e["codes"])
     caught = Counter(code for r in results for code in expected[r.file]["codes"] if code in r.codes)
-    pdfs = [r for r in results if r.channel == "scan"]
-    answers = [json.loads(fixture((inbox / r.file).read_bytes()).read_text("utf-8")) for r in pdfs]
     straight = {}
     for group in ("e_invoice", *GROUPS.values()):
         files = {f for f in clean if GROUPS.get(truths[f]["channel"], "e_invoice") == group}
@@ -75,6 +71,17 @@ def evaluate() -> dict[str, Any]:
             sum(r.decision == expected[r.file]["decision"] and r.codes == sorted(expected[r.file]["codes"])
                 for r in results), len(results)),
         "recall_by_exception": {code: _share(caught[code], total) for code, total in sorted(codes.items())},
+    }  # fmt: skip
+
+
+def evaluate() -> dict[str, Any]:
+    inbox = ROOT / "data/inbox"
+    truths = {t["file"]: t for t in (json.loads(p.read_text("utf-8")) for p in (ROOT / "data/truth").glob("*.json"))}
+    results = Pipeline(load_config(), LocalOrders(ROOT / "fixtures/sap/local.json"), AzureExtractor()).run(inbox)
+    pdfs = [r for r in results if r.channel == "scan"]
+    answers = [json.loads(fixture((inbox / r.file).read_bytes()).read_text("utf-8")) for r in pdfs]
+    return {
+        **score(results, truths),
         "field_accuracy": field_accuracy(results, truths),
         "azure_pages": sum(a["pages"] for a in answers),
         "median_seconds_per_invoice_without_service_calls": round(median(r.seconds for r in results), 4),

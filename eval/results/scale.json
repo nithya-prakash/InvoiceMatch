@@ -1,0 +1,96 @@
+{
+  "scale": 50,
+  "generation_seconds": 109.1,
+  "invoices": 10000,
+  "false_approvals": {
+    "correct": 0,
+    "total": 4000,
+    "share": 0.0
+  },
+  "approval_precision": {
+    "correct": 6000,
+    "total": 6000,
+    "share": 1.0
+  },
+  "clean_invoices_approved": {
+    "correct": 6000,
+    "total": 6000,
+    "share": 1.0
+  },
+  "clean_invoices_approved_by_type": {
+    "e_invoice": {
+      "correct": 6000,
+      "total": 6000,
+      "share": 1.0
+    },
+    "digital_pdf": {
+      "correct": 0,
+      "total": 0,
+      "share": null
+    },
+    "scanned_pdf": {
+      "correct": 0,
+      "total": 0,
+      "share": null
+    }
+  },
+  "straight_through_rate": {
+    "correct": 6000,
+    "total": 10000,
+    "share": 0.6
+  },
+  "exact_decision_and_codes": {
+    "correct": 10000,
+    "total": 10000,
+    "share": 1.0
+  },
+  "recall_by_exception": {
+    "DUPLICATE": {
+      "correct": 600,
+      "total": 600,
+      "share": 1.0
+    },
+    "MISSING_MANDATORY_FIELD": {
+      "correct": 300,
+      "total": 300,
+      "share": 1.0
+    },
+    "NO_PO": {
+      "correct": 900,
+      "total": 900,
+      "share": 1.0
+    },
+    "PRICE_VARIANCE": {
+      "correct": 600,
+      "total": 600,
+      "share": 1.0
+    },
+    "QTY_OVER": {
+      "correct": 600,
+      "total": 600,
+      "share": 1.0
+    },
+    "SUPPLIER_MISMATCH": {
+      "correct": 200,
+      "total": 200,
+      "share": 1.0
+    },
+    "TOTAL_MISMATCH": {
+      "correct": 300,
+      "total": 300,
+      "share": 1.0
+    },
+    "VAT_MISMATCH": {
+      "correct": 500,
+      "total": 500,
+      "share": 1.0
+    }
+  },
+  "pipeline_seconds": 19.7,
+  "invoices_per_second": 508.1,
+  "median_seconds_per_invoice": 0.0017,
+  "p95_seconds_per_invoice": 0.0039,
+  "median_seconds_first_tenth": 0.0013,
+  "median_seconds_last_tenth": 0.0024,
+  "desk_seconds_with_audit_datev_excel": 39.1
+}
