@@ -6,7 +6,7 @@ from decimal import Decimal
 from pathlib import Path
 from time import perf_counter
 
-from app.checks import check_confidence, check_duplicate, check_mandatory, check_totals, check_vat
+from app.checks import Seen, check_confidence, check_duplicate, check_mandatory, check_totals, check_vat
 from app.config import Config
 from app.datev import check_booking
 from app.decide import decide
@@ -24,7 +24,7 @@ class Pipeline:
     def __init__(self, config: Config, orders: OrderSource, extractor: Extractor | None = None) -> None:
         self.config, self.orders, self.extractor = config, orders, extractor
         self.hashes: dict[str, str] = {}
-        self.seen: list[tuple[str, Invoice]] = []
+        self.seen = Seen()
         self.unread: dict[str, str] = {}  # files whose content is unknown, so later duplicates of them are too
         self.billed: Billed = {}
 

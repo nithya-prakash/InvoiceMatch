@@ -1,6 +1,7 @@
 """Purchase orders in SAP S/4HANA OData shape, behind one interface for local files and the sandbox."""
 
 import json
+from collections import defaultdict
 from dataclasses import dataclass
 from decimal import Decimal
 from pathlib import Path
@@ -80,7 +81,9 @@ class LocalOrders:
         data = json.loads(path.read_text(encoding="utf-8"))
         self._suppliers = [parse_supplier(row) for row in data["A_Supplier"]]
         self._orders = {row["PurchaseOrder"]: parse_order(row) for row in data["A_PurchaseOrder"]}
-        self._receipts: list[dict[str, Any]] = data["A_MaterialDocumentItem"]
+        self._receipts: dict[str, list[dict[str, Any]]] = defaultdict(list)  # by order, not scanned per call
+        for row in data["A_MaterialDocumentItem"]:
+            self._receipts[row["PurchaseOrder"]].append(row)
 
     def supplier(self, supplier_id: str) -> Supplier | None:
         return next((s for s in self._suppliers if s.id == supplier_id), None)
@@ -95,4 +98,4 @@ class LocalOrders:
         return [order for order in self._orders.values() if order.supplier_id == supplier_id]
 
     def received(self, number: str) -> dict[str, Decimal] | None:
-        return sum_receipts([row for row in self._receipts if row["PurchaseOrder"] == number])
+        return sum_receipts(self._receipts.get(number, []))

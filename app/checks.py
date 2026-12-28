@@ -1,7 +1,10 @@
 """Checks that need only the invoice itself and the invoices seen before it."""
 
 import re
+from collections import defaultdict
+from collections.abc import Iterator
 from decimal import Decimal
+from functools import cache
 
 from rapidfuzz import fuzz
 
@@ -92,13 +95,43 @@ def check_totals(invoice: Invoice, config: Config) -> list[Finding]:
     return found
 
 
-def check_duplicate(
-    invoice: Invoice, seen: list[tuple[str, Invoice]], unread: list[str], config: Config
-) -> list[Finding]:
-    """Compares with every earlier invoice, whatever was decided about it. Unread files leave the answer open."""
-    for file, old in seen:
-        if not _same_supplier(invoice, old, config):
-            continue
+class Seen:
+    """Every earlier invoice, whatever was decided about it, grouped by VAT ID and supplier name, so that
+    the duplicate check compares an invoice with the same supplier's instead of with every earlier one."""
+
+    def __init__(self) -> None:
+        self.clear()
+
+    def clear(self) -> None:
+        self._invoices: list[tuple[str, Invoice]] = []
+        self._by_vat_id: dict[str, list[int]] = defaultdict(list)
+        self._by_name: dict[str | None, list[int]] = defaultdict(list)
+
+    def append(self, item: tuple[str, Invoice]) -> None:
+        i, invoice = len(self._invoices), item[1]
+        self._invoices.append(item)
+        if invoice.vat_id:
+            self._by_vat_id[invoice.vat_id].append(i)
+        self._by_name[invoice.supplier_name].append(i)
+
+    def __iter__(self) -> Iterator[tuple[str, Invoice]]:
+        return iter(self._invoices)
+
+    def __len__(self) -> int:
+        return len(self._invoices)
+
+    def same_supplier(self, invoice: Invoice, config: Config) -> list[tuple[str, Invoice]]:
+        """The earlier invoices with the same VAT ID or a matching supplier name, in arrival order."""
+        found = set(self._by_vat_id.get(invoice.vat_id, ())) if invoice.vat_id else set()
+        for name, ids in self._by_name.items():  # one fuzzy match per name, not per invoice
+            if same_name(invoice.supplier_name, name, config):
+                found.update(ids)
+        return [self._invoices[i] for i in sorted(found)]
+
+
+def check_duplicate(invoice: Invoice, seen: Seen, unread: list[str], config: Config) -> list[Finding]:
+    """Compares with every earlier invoice of the supplier. Unread files leave the answer open."""
+    for file, old in seen.same_supplier(invoice, config):
         same_number = bool(invoice.invoice_number) and _key(invoice.invoice_number) == _key(old.invoice_number)
         same_amount = (
             invoice.gross is not None and invoice.gross == old.gross
@@ -118,9 +151,6 @@ def same_name(a: str | None, b: str | None, config: Config) -> bool:
     return bool(a and b) and fuzz.ratio(str(a).casefold(), str(b).casefold()) >= config.matching.name_score
 
 
-def _same_supplier(a: Invoice, b: Invoice, config: Config) -> bool:
-    return bool(a.vat_id and a.vat_id == b.vat_id) or same_name(a.supplier_name, b.supplier_name, config)
-
-
+@cache
 def _key(number: str | None) -> str:
     return re.sub(r"\W|_", "", number or "").casefold()
