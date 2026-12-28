@@ -38,6 +38,9 @@ def render_cii(inv: Invoice, xrechnung: bool) -> bytes:
         party.electronic_address.uri_ID = ("EM", EMAIL if source is inv.supplier else "ap@musterwerk.example")
         if source.vat_id:
             party.tax_registrations.add(TaxRegistration(id=("VA", source.vat_id)))
+        elif source.tax_number:  # a small business (§ 19 UStG) gives its tax number instead
+            party.tax_registrations.add(TaxRegistration(id=("FC", source.tax_number)))
+    category = "S" if inv.vat_rate else "E"  # standard rate, or exempt with a reason
     contact = agreement.seller.contact
     contact.person_name, contact.telephone.number, contact.email.address = CONTACT, PHONE, EMAIL
     if inv.po_number:
@@ -52,7 +55,7 @@ def render_cii(inv: Invoice, xrechnung: bool) -> bytes:
         item.agreement.net.amount = line.unit_price
         item.delivery.billed_quantity = (Decimal(line.quantity), "H87")
         tax = item.settlement.trade_tax
-        tax.type_code, tax.category_code, tax.rate_applicable_percent = "VAT", "S", rate
+        tax.type_code, tax.category_code, tax.rate_applicable_percent = "VAT", category, rate
         item.settlement.monetary_summation.total_amount = line.total
         doc.trade.items.add(item)
 
@@ -61,8 +64,10 @@ def render_cii(inv: Invoice, xrechnung: bool) -> bytes:
     means = PaymentMeans(type_code="58")
     means.payee_account.iban = inv.supplier.iban
     settlement.payment_means.add(means)
-    tax = ApplicableTradeTax(type_code="VAT", category_code="S", rate_applicable_percent=rate)
+    tax = ApplicableTradeTax(type_code="VAT", category_code=category, rate_applicable_percent=rate)
     tax.basis_amount, tax.calculated_amount = inv.net, inv.vat
+    if inv.note:
+        tax.exemption_reason = inv.note
     settlement.trade_tax.add(tax)
     settlement.terms.add(PaymentTerms(description=TERMS))
     totals = settlement.monetary_summation
@@ -107,20 +112,22 @@ def render_ubl(inv: Invoice) -> bytes:
         for name, value in (("StreetName", source.street), ("CityName", city), ("PostalZone", postcode)):
             add(address, name, value)
         add(address, ".Country/IdentificationCode", "DE")
-        if source.vat_id:
+        if source.vat_id or source.tax_number:  # a small business gives its tax number instead
             scheme = add(party, ".PartyTaxScheme")
-            add(scheme, "CompanyID", source.vat_id)
-            add(scheme, ".TaxScheme/ID", "VAT")
+            add(scheme, "CompanyID", source.vat_id or source.tax_number)
+            add(scheme, ".TaxScheme/ID", "VAT" if source.vat_id else "FC")
         add(party, ".PartyLegalEntity/RegistrationName", source.name)
         if seller:
             contact = add(party, ".Contact")
             for name, value in (("Name", CONTACT), ("Telephone", PHONE), ("ElectronicMail", EMAIL)):
                 add(contact, name, value)
 
-    def add_tax(parent: Any, tag: str) -> None:
+    def add_tax(parent: Any, tag: str, reason: bool = False) -> None:
         category = add(parent, tag)
-        add(category, "ID", "S")
+        add(category, "ID", "S" if inv.vat_rate else "E")
         add(category, "Percent", inv.vat_rate)
+        if reason and inv.note:
+            add(category, "TaxExemptionReason", inv.note)
         add(category, ".TaxScheme/ID", "VAT")
 
     for name, value in (
@@ -143,7 +150,7 @@ def render_ubl(inv: Invoice) -> bytes:
     subtotal = add(total, ".TaxSubtotal")
     add(subtotal, "TaxableAmount", inv.net, currencyID="EUR")
     add(subtotal, "TaxAmount", inv.vat, currencyID="EUR")
-    add_tax(subtotal, ".TaxCategory")
+    add_tax(subtotal, ".TaxCategory", reason=True)
     totals = add(root, ".LegalMonetaryTotal")
     for name, amount in (("LineExtensionAmount", inv.net), ("TaxExclusiveAmount", inv.net),
                          ("TaxInclusiveAmount", inv.gross), ("PayableAmount", inv.gross)):  # fmt: skip

@@ -4,7 +4,7 @@ import hashlib
 import io
 import json
 import re
-from collections import Counter
+from collections import Counter, defaultdict
 from datetime import date
 from decimal import ROUND_HALF_UP, Decimal
 from pathlib import Path
@@ -22,6 +22,17 @@ TRUTHS = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((ROOT / "dat
 SAP = json.loads((ROOT / "fixtures/sap/local.json").read_text(encoding="utf-8"))
 SUPPLIERS = {s["SupplierName"]: s for s in SAP["A_Supplier"]}
 ORDERS = {o["PurchaseOrder"]: o for o in SAP["A_PurchaseOrder"]}
+
+
+def index(sap: dict[str, Any]) -> dict[str, Any]:
+    received: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for receipt in sap["A_MaterialDocumentItem"]:
+        received[receipt["PurchaseOrder"]].append(receipt)
+    return {"suppliers": {s["SupplierName"]: s for s in sap["A_Supplier"]},
+            "orders": {o["PurchaseOrder"]: o for o in sap["A_PurchaseOrder"]}, "received": received}  # fmt: skip
+
+
+SAP_INDEX = index(SAP)
 RATES = {"V1": 19, "V2": 7, "V0": 0}
 D = Decimal
 
@@ -30,7 +41,7 @@ def cents(value: Decimal) -> Decimal:
     return value.quantize(D("0.01"), ROUND_HALF_UP)
 
 
-def problems(truth: dict[str, Any], seen: list[dict[str, Any]]) -> set[str]:
+def problems(truth: dict[str, Any], seen: list[dict[str, Any]], sap: dict[str, Any] = SAP_INDEX) -> set[str]:
     """Everything wrong with an invoice, judged only from its printed fields, the POs and earlier invoices."""
     f, found = truth["fields"], set()
     net, vat, gross, rate = (D(f[k]) for k in ("net", "vat_amount", "gross", "vat_rate"))
@@ -48,14 +59,13 @@ def problems(truth: dict[str, Any], seen: list[dict[str, Any]]) -> set[str]:
         if same_number or (old["gross"] == f["gross"] and days <= 30):
             found.add("DUPLICATE")
 
-    order = ORDERS.get(f["po_number"])
+    order = sap["orders"].get(f["po_number"])
     if not order:
         return found | {"NO_PO"}
-    if order["Supplier"] != SUPPLIERS[f["supplier_name"]]["Supplier"]:
+    if order["Supplier"] != sap["suppliers"][f["supplier_name"]]["Supplier"]:
         found.add("SUPPLIER_MISMATCH")
     items = {i["Material"]: i for i in order["to_PurchaseOrderItem"]["results"]}
-    received = {r["Material"]: D(r["QuantityInEntryUnit"]) for r in SAP["A_MaterialDocumentItem"]
-                if r["PurchaseOrder"] == f["po_number"]}  # fmt: skip
+    received = {r["Material"]: D(r["QuantityInEntryUnit"]) for r in sap["received"][f["po_number"]]}
     for line in f["lines"]:
         item, price, quantity = items[line["material"]], D(line["unit_price"]), D(line["quantity"])
         ordered = D(item["NetPriceAmount"])
